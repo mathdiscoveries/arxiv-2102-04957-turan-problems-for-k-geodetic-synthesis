@@ -1181,7 +1181,7 @@ private lemma all_reach_first_clean_chain [Fintype V] [DecidableEq V] {G : Digra
 
 /-- Proof of Theorem 1(3) (`C3`: `extremal_strongly_connected_and_div_unique`):
     Every extremal `k`-geodetic digraph (`n ≥ N(k)`, `δ⁺, δ⁻ ≥ 1`) is strongly connected,
-    and when `k ∣ n` it is uniquely isomorphic to `G_kr (n / k) k`. -/
+    and when `k ∣ n` it is isomorphic to `G_kr (n / k) k`. -/
 theorem extremal_strongly_connected_and_div_unique {V : Type} [Fintype V] (G : Digraph V) {k : ℕ}
     (hk : 2 ≤ k) (hn : thresholdN k ≤ Fintype.card V)
     (hgeo : G.IsKGeodetic k) (hdeg : G.NoSourceNoSink)

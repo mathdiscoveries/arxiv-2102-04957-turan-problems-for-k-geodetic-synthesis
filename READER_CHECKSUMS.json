@@ -19,6 +19,148 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "KGeodeticTuran/RouteSpace.lean",
+      "source_sha256": "6c71077e7ee89e0feb9886b08c313651988fb56f9fc383bf1aa9c477bace9c78",
+      "source_lines": 1364,
+      "reader_sha256": "6c71077e7ee89e0feb9886b08c313651988fb56f9fc383bf1aa9c477bace9c78",
+      "reader_lines": 1364,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4ef41c38b9f1dc7c1b29fd54c4205911b238bf18a3d9df9e77f63650c9381503",
+      "dossier_code_sha256": "dda08645c9440893ab4daeddc3a4158bca5cdd839c9311718a3ba45afe10523b",
+      "dossier_doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "mod_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ],
+        [
+          707,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "mod_doc"
+        ],
+        [
+          802,
+          false,
+          "mod_doc"
+        ],
+        [
+          802,
+          false,
+          "decl_doc"
+        ],
+        [
+          1075,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "KGeodeticTuran/fidelity-packet-record.json",
       "source_sha256": "de14f3dc8499391f0f9a71be039bc6c0824f431f6467c096a8fbe89c3b7810e7",
       "source_lines": 137,
@@ -30,23 +172,23 @@
       "path": "KGeodeticTuran/fidelity.json",
       "source_sha256": "679d18240005158b3e78e49d0680c6e513c27eb9e96b3e5e1087646291765577",
       "source_lines": 434,
-      "reader_sha256": "6055789cdf9cda91f96c7ec64927439fbb95a90df073db5cc3f42ba9a64bbe58",
-      "reader_lines": 365,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "b2cf6f2febcbf1c7b839c8e8c09d1e8127071418fa2dafd4d3775e11f50aae99",
+      "reader_lines": 366,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "KGeodeticTuran/receipt.json",
-      "source_sha256": "b45b7763c4f78ab338cd4186de6b756056f784b51567d66588e965217ae2ba47",
-      "source_lines": 3171,
-      "reader_sha256": "a864b1d39c8efe4b499c1c0d68cd254ca1498552995793929cc1ae3aac913e20",
+      "source_sha256": "6b6a0e4f2e15f39bbc7d00466c6eb91bbf985cb58ee92b82e535435f98a7e7d6",
+      "source_lines": 3181,
+      "reader_sha256": "0634102eccf430a7a32d9455d3bc778495f309faff944425876f3225df3c765f",
       "reader_lines": 2920,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "b158cac0eb09af5e955d87c3d42e321ef746d127076935a898b995dbe7dccd9b",
+      "source_sha256": "00e0512762ca01ad778f8207b5a9d56cf2267ee0781ac03666769e992bbd9c78",
       "source_lines": 52,
-      "reader_sha256": "f87da06574c342e04a7587e85812b1b47cae87b750e2eafedff2e1fa2ff1258a",
+      "reader_sha256": "9d2be7a84a4cf88909565e2f2da9d0ed58848e63ea485e245666611a61229794",
       "reader_lines": 54,
       "summary": "reader checksum note added"
     },

@@ -33,7 +33,7 @@ All 6 compared theorems (`C1`–`C6`) are unconditional pure-kernel results with
 - `KGeodeticTuran/RouteSpace.lean`: Route-space coboundary linear algebra over `ℝ`, suffix-exchange induction, inequality `(11)`, equality extraction (`ExtremalPackingData`), and full proofs of **C2** (`extremal_size_exact`) and **C3** (`extremal_strongly_connected_and_div_unique`).
 - `KGeodeticTuran/ClassifyModels.lean`: Exact bidegrees, edge counts, strong connectivity, `k`-geodecity, self-converseness isomorphisms, and pairwise non-isomorphism of `B_{k;r,t}`, `B'_{k;r,t}`, `C_{k;r}`, `D_{k;r}`, and `A_{2;r}`.
 - `KGeodeticTuran/Classify.lean`: Exhaustive Case 1 (`D_* = 1, h = 0`) and Case 2 (`D_* = 0, h = 1`) classification and full proofs of **C4** (`classification_kr_plus_one_ge_three`) and **C5** (`classification_kr_plus_one_eq_two`).
-- `KGeodeticTuran/Sanity.lean`: Affirmative and negative calibration tests for every project-local definition plus explicit hypothesis-satisfiability witnesses for `C1`–`C6`.
+- `KGeodeticTuran/Sanity.lean`: Affirmative and negative calibration tests for specification definitions in `Challenge.lean` plus explicit hypothesis-satisfiability witnesses for `C1`–`C6`.
 - `KGeodeticTuran/Verify.lean`: Explicit `#print axioms` audit covering the explicitly listed declarations in `KGeodeticTuran/Verify.lean`.
 
 ## Prior Work and Antecedents

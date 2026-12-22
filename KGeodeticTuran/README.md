@@ -12,5 +12,5 @@ Module map for the pure-kernel Lean 4 formalization of the `k`-geodetic Turán t
 - `RouteSpace.lean`: Coboundary linear algebra over `ℝ`, suffix-exchange bound, inequality `(11)`, equality extraction (`ExtremalPackingData`), `target.md` Theorem 1(2) / manuscript Theorem 2 (`C2`: `extremal_size_exact`), and `target.md` Theorem 1(3) / manuscript Theorem 3 (`C3`: `extremal_strongly_connected_and_div_unique`).
 - `ClassifyModels.lean`: Bidegrees, edge counts, strong connectivity, `k`-geodecity, self-converseness isomorphisms, and pairwise non-isomorphism of `B_{k;r,t}`, `B'_{k;r,t}`, `C_{k;r}`, `D_{k;r}`, and `A_{2;r}`.
 - `Classify.lean`: Exhaustive Case 1 / Case 2 classification and `target.md` Theorem 2 / manuscript Theorems 4–5 (`C4`: `classification_kr_plus_one_ge_three`, `C5`: `classification_kr_plus_one_eq_two`).
-- `Sanity.lean`: Affirmative and negative calibrations for every project-local definition plus hypothesis-satisfiability witnesses for `C1`–`C6`.
+- `Sanity.lean`: Affirmative and negative calibrations for specification definitions in `Challenge.lean` plus hypothesis-satisfiability witnesses for `C1`–`C6`.
 - `Verify.lean`: Explicit `#print axioms` audit of the explicitly listed declarations in `KGeodeticTuran`.

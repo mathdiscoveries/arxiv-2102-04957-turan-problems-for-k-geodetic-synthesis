@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "sources_sha256": "02c55d1eff987484e7b936ade55779ee7257fab227eef738ee4683919b9649a8",
+  "sources_sha256": "56fbe8a5a71b01cd66c5844e2b45987486110dd0adf769ecad86a284d709dc1d",
   "spec_sha256": "159da04f3d0f32cf96f4e7289bebaff6dccbe10ca632381a44a03ae24f33ddc3",
   "scope": {
     "note": "Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders. Solution.lean and the audited KGeodeticTuran library modules listed in KGeodeticTuran/Verify.lean are sorry-free with zero native_decide and standard axioms only (propext, Classical.choice, Quot.sound). The supplied kernel receipt covers 196 explicitly queried declarations. This audit assesses 6 of 6 compared statements and makes no claim of completed Palomar Comparator verification."
@@ -361,5 +361,6 @@
       "fidelity": "exact",
       "notes": "Hubs 0,1 each send to 3,4 and hub 2 sends to 5,1. Paths from 3,4,5 end at 5,2,0 respectively after k−1 arcs. Only consecutive positions on the same path are joined internally."
     }
-  ]
+  ],
+  "shipped_source_files": 13
 }
