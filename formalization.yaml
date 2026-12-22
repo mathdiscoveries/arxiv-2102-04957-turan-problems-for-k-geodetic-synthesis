@@ -18,12 +18,12 @@ sources:
   - title: "Effective thresholds, source-and-sink-free extremal theory, n = kr + 1 classification, and n = 3k non-uniqueness for k-geodetic digraphs"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis"
+    id: "https://doi.org/10.5281/zenodo.25524684"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis"
+    location: "https://doi.org/10.5281/zenodo.25524684"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research destination formalizing all 6 unconditional compared theorems (C1-C6) resolving Conjecture 10 and extending the extremal classification of k-geodetic digraphs. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research destination formalizing all 6 unconditional compared theorems (C1-C6) resolving Conjecture 10 and extending the extremal classification of k-geodetic digraphs. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis."
   - title: "Turán Problems for k-Geodetic Digraphs"
     authors:
       - "James Tuite"
