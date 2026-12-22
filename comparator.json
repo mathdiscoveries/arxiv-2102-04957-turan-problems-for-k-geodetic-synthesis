@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KGeodeticTuran.linear_error_upper_bound",
+    "KGeodeticTuran.extremal_size_exact",
+    "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+    "KGeodeticTuran.classification_kr_plus_one_ge_three",
+    "KGeodeticTuran.classification_kr_plus_one_eq_two",
+    "KGeodeticTuran.non_uniqueness_three_k"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

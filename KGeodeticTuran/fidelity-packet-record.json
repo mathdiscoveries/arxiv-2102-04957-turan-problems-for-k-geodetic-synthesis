@@ -1,0 +1,132 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "159da04f3d0f32cf96f4e7289bebaff6dccbe10ca632381a44a03ae24f33ddc3",
+    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05",
+    "lakefile.toml": "6bfd2a5672c8d1105dc6a4cf29dcab1ba76302ae7437e6b3d30dd6b76a013602",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "7185f0a821c7da8bdd29063c23d7825975f3c56ed526224fa1776d107c8edd45",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "KGeodeticTuran.Digraph.IsHamiltonian",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "KGeodeticTuran.ExtremalIdx",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.H_k",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.VertH",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.extremalDigraph",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KGeodeticTuran.linear_error_upper_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KGeodeticTuran.non_uniqueness_three_k",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "KGeodeticTuran.targetSize",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "KGeodeticTuran.targetSize",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "KGeodeticTuran.targetSize",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "∃ (r : ℕ) (_ : KGeodeticTuran.thresholdN 2 ≤ 2 * r + 1), True",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "∃ (k : ℕ) (r : ℕ) (_ : 3 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ k * r + 1), True",
+      "KGeodeticTuran.extremal_size_exact": "∃ (k : ℕ) (n : ℕ) (_ : 2 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ n), True",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "∃ (V : Type) (inst : Fintype V) (G : KGeodeticTuran.Digraph V) (k : ℕ) (_ : 2 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ Fintype.card V) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink) (_ : G.edgeCount = KGeodeticTuran.targetSize (Fintype.card V) k), True",
+      "KGeodeticTuran.linear_error_upper_bound": "∃ (V : Type) (inst : Fintype V) (G : KGeodeticTuran.Digraph V) (k : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ Fintype.card V) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink), True",
+      "KGeodeticTuran.non_uniqueness_three_k": "∃ (k : ℕ) (_ : 3 ≤ k), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "a6113d6b0bf966ac2a7677dd6c153007eb59ce79720b45438d88d611bcee4849",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "5e896f35526df73a00474d5ae2b0241c6891381a2255a6a81fa324dd561b4b64",
+      "KGeodeticTuran.extremal_size_exact": "155aeb2b6a7f10f2fb69e2b71b8ac162c5edbea0864c3c58b325b9db87ee7963",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "140e38fae5399cda25339d9a36a1faf0f1b3c73b823db91f2468c3adf463df52",
+      "KGeodeticTuran.linear_error_upper_bound": "50dc0703f748e87887174da120fe6c6ccf9137b8bd9784bd4e5cbdeb2c4c8c29",
+      "KGeodeticTuran.non_uniqueness_three_k": "c5973b47253526cca1f81f3fab4d519110fe961e675eb74305609fbbe5fabd9b"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "KGeodeticTuran"
+}

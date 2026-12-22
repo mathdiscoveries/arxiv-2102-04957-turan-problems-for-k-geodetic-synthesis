@@ -1,0 +1,2920 @@
+{
+  "status": "PASS",
+  "verify_file": "KGeodeticTuran/Verify.lean",
+  "print_axioms_statements": 196,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "KGeodeticTuran.Digraph.IsHamiltonian",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 132,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.ExtremalIdx",
+      "snippet": "abbrev ExtremalIdx (r : ℕ) := (Fin r ⊕ Fin (r - 2)) ⊕ Bool",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 163,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.H_k",
+      "snippet": "j.val + 1 = k - 2 ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 148,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.VertH",
+      "snippet": "abbrev VertH (k : ℕ) := Fin 6 ⊕ (Fin 3 × Fin (k - 2))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 216,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+      "snippet": "Nonempty ((B_krt 2 r (r - 1)).Iso (B_krt 2 r (r - 1)).rev) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 197,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+      "snippet": "Nonempty ((B_krt k r (r - 1)).Iso (B_krt k r (r - 1)).rev) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.extremalDigraph",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 184,
+      "kind": "division_operator",
+      "declaration": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+      "snippet": "(k ∣ Fintype.card V → Nonempty (G.Iso (G_kr (Fintype.card V / k) k)))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 170,
+      "kind": "division_operator",
+      "declaration": "KGeodeticTuran.linear_error_upper_bound",
+      "snippet": "(Fintype.card V : ℝ) ^ 2 / (k : ℝ) ^ 2 + (k : ℝ) ^ 4 * (Fintype.card V : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.non_uniqueness_three_k",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "division_operator",
+      "declaration": "KGeodeticTuran.targetSize",
+      "snippet": "(n / k) ^ 2 + (k - 2) * (n / k) + 2 * (n % k)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "KGeodeticTuran.targetSize",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "nat_truncating_sub",
+      "declaration": "KGeodeticTuran.targetSize",
+      "snippet": "(n / k) ^ 2 + (k - 2) * (n / k) + 2 * (n % k)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "KGeodeticTuran",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "KGeodeticTuran/Sanity.lean",
+  "source_files": 13,
+  "sources_sha256": "02c55d1eff987484e7b936ade55779ee7257fab227eef738ee4683919b9649a8",
+  "per_file_sha256": {
+    "KGeodeticTuran.lean": "ec4b8c2aecbf5a4f9ea11763cd3a420cbe8cba1b34b909af3c55e855017146de",
+    "KGeodeticTuran/Basic.lean": "b1ef646cbaade5537cd518a1653c4131c970f2061b471d52bfa540be16f6cf3e",
+    "KGeodeticTuran/Classify.lean": "30015b9016f2094bbeefc8bce2ce8f87d3b2e31cece78cdfd771b0db5a9feb6e",
+    "KGeodeticTuran/ClassifyModels.lean": "7d864a13a882e920c48a43cabe8f08fd912c89aff9f01637bb24599486b94cfb",
+    "KGeodeticTuran/CleanChains.lean": "3b946459e346879623c793084ffd6f40ae9989296c0a2925446139abe930fffb",
+    "KGeodeticTuran/Defs.lean": "0ddf7702f09a0cd6e175c6befb516cb9cf9dd21b06c3cbd9599e34553865f4e2",
+    "KGeodeticTuran/LinearBound.lean": "dfbe23a3a019a6b060465779b457739ee30b2824208aa5da7ed8db1ab5d79527",
+    "KGeodeticTuran/LowerBound.lean": "b5b565a47806a9d40dab917062b921547f3478e8fe4955dcce67c66403bd7af5",
+    "KGeodeticTuran/Menger.lean": "26d26c4f52548c7e52e2af534026fb3e50e69ccf9f06538df76a9066decf3002",
+    "KGeodeticTuran/RouteSpace.lean": "4ef41c38b9f1dc7c1b29fd54c4205911b238bf18a3d9df9e77f63650c9381503",
+    "KGeodeticTuran/Routes.lean": "c83cc6af182c6e208d413ee1547143ad4c1c4aff7aa8a650d1aacf9c9c85eeb0",
+    "KGeodeticTuran/Sanity.lean": "cc423156f5ba1ceaf5a0d52a1c7d3c0b4cd3ed44dffaf9d8c495f8f7e6714426",
+    "KGeodeticTuran/Verify.lean": "bb7b63c2c887e7a1980f9a5a642d58d497dfb23db478247dfb5306ef423c61fd"
+  },
+  "inputs_sha256": {
+    "KGeodeticTuran/Verify.lean": "bb7b63c2c887e7a1980f9a5a642d58d497dfb23db478247dfb5306ef423c61fd",
+    "KGeodeticTuran.lean": "ec4b8c2aecbf5a4f9ea11763cd3a420cbe8cba1b34b909af3c55e855017146de",
+    "KGeodeticTuran/Basic.lean": "b1ef646cbaade5537cd518a1653c4131c970f2061b471d52bfa540be16f6cf3e",
+    "KGeodeticTuran/Classify.lean": "30015b9016f2094bbeefc8bce2ce8f87d3b2e31cece78cdfd771b0db5a9feb6e",
+    "KGeodeticTuran/ClassifyModels.lean": "7d864a13a882e920c48a43cabe8f08fd912c89aff9f01637bb24599486b94cfb",
+    "KGeodeticTuran/CleanChains.lean": "3b946459e346879623c793084ffd6f40ae9989296c0a2925446139abe930fffb",
+    "KGeodeticTuran/Defs.lean": "0ddf7702f09a0cd6e175c6befb516cb9cf9dd21b06c3cbd9599e34553865f4e2",
+    "KGeodeticTuran/LinearBound.lean": "dfbe23a3a019a6b060465779b457739ee30b2824208aa5da7ed8db1ab5d79527",
+    "KGeodeticTuran/LowerBound.lean": "b5b565a47806a9d40dab917062b921547f3478e8fe4955dcce67c66403bd7af5",
+    "KGeodeticTuran/Menger.lean": "26d26c4f52548c7e52e2af534026fb3e50e69ccf9f06538df76a9066decf3002",
+    "KGeodeticTuran/RouteSpace.lean": "4ef41c38b9f1dc7c1b29fd54c4205911b238bf18a3d9df9e77f63650c9381503",
+    "KGeodeticTuran/Routes.lean": "c83cc6af182c6e208d413ee1547143ad4c1c4aff7aa8a650d1aacf9c9c85eeb0",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05"
+  },
+  "per_file_code_signatures": {
+    "KGeodeticTuran.lean": {
+      "code_sha256": "525a3bb0e17cf60c96b006d2c9f1921198656d5f4d9b45e36f271e4b4ac8a324",
+      "code_lines": 11,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Basic.lean": {
+      "code_sha256": "e8134c84f4ecf49550fd4edc48fa607aab401c1f0cfab4257d1523614620b291",
+      "code_lines": 410,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Classify.lean": {
+      "code_sha256": "e1f5e4f4cefc3d016318ffe569889750453128528d9d6d0ada19124f71a1ea5c",
+      "code_lines": 2336,
+      "doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          894,
+          false,
+          "decl_doc"
+        ],
+        [
+          936,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "decl_doc"
+        ],
+        [
+          1134,
+          false,
+          "decl_doc"
+        ],
+        [
+          1295,
+          false,
+          "decl_doc"
+        ],
+        [
+          1425,
+          false,
+          "decl_doc"
+        ],
+        [
+          1545,
+          false,
+          "decl_doc"
+        ],
+        [
+          2201,
+          false,
+          "mod_doc"
+        ],
+        [
+          2201,
+          false,
+          "decl_doc"
+        ],
+        [
+          2264,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/ClassifyModels.lean": {
+      "code_sha256": "f392784a5af00753d5af34bfe07330122ee4c643090aaa77009dc07f3ef65e17",
+      "code_lines": 2600,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          679,
+          false,
+          "decl_doc"
+        ],
+        [
+          796,
+          false,
+          "decl_doc"
+        ],
+        [
+          904,
+          false,
+          "mod_doc"
+        ],
+        [
+          906,
+          false,
+          "decl_doc"
+        ],
+        [
+          931,
+          false,
+          "decl_doc"
+        ],
+        [
+          1231,
+          false,
+          "mod_doc"
+        ],
+        [
+          1231,
+          false,
+          "decl_doc"
+        ],
+        [
+          1430,
+          false,
+          "mod_doc"
+        ],
+        [
+          1430,
+          false,
+          "decl_doc"
+        ],
+        [
+          1433,
+          false,
+          "decl_doc"
+        ],
+        [
+          1449,
+          false,
+          "decl_doc"
+        ],
+        [
+          1466,
+          false,
+          "decl_doc"
+        ],
+        [
+          1492,
+          false,
+          "decl_doc"
+        ],
+        [
+          2227,
+          false,
+          "mod_doc"
+        ],
+        [
+          2227,
+          false,
+          "decl_doc"
+        ],
+        [
+          2273,
+          false,
+          "decl_doc"
+        ],
+        [
+          2350,
+          false,
+          "decl_doc"
+        ],
+        [
+          2545,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/CleanChains.lean": {
+      "code_sha256": "1f6e56f4d3c5d3775106423bf698dd22b07ab5b0c2098739b356f65b54b5d4af",
+      "code_lines": 2029,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          585,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          805,
+          false,
+          "mod_doc"
+        ],
+        [
+          1343,
+          false,
+          "mod_doc"
+        ],
+        [
+          1343,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Defs.lean": {
+      "code_sha256": "8ebd19c77510ce45ed1e199b0a9e12ec4ec8ff0173bfc77e0f53603a99abaaae",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/LinearBound.lean": {
+      "code_sha256": "f77d4d19ec8c1e28a00d29662a4d474e8c3688cec793211299dda6ad4744d734",
+      "code_lines": 1072,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          427,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "mod_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          950,
+          false,
+          "decl_doc"
+        ],
+        [
+          989,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/LowerBound.lean": {
+      "code_sha256": "b123913e22b487c857bb1c06bddcc6ce2bd6bc88ba66614d76e2a2b3f94c3576",
+      "code_lines": 1408,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          426,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          789,
+          false,
+          "decl_doc"
+        ],
+        [
+          923,
+          false,
+          "decl_doc"
+        ],
+        [
+          1219,
+          false,
+          "decl_doc"
+        ],
+        [
+          1380,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Menger.lean": {
+      "code_sha256": "278cc5b85cc39e8abfb74ddc4a06d0f19a14e0a6fef0824b13bffe108cf024c3",
+      "code_lines": 1034,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          627,
+          false,
+          "mod_doc"
+        ],
+        [
+          627,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/RouteSpace.lean": {
+      "code_sha256": "dda08645c9440893ab4daeddc3a4158bca5cdd839c9311718a3ba45afe10523b",
+      "code_lines": 1231,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "mod_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ],
+        [
+          707,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "mod_doc"
+        ],
+        [
+          802,
+          false,
+          "mod_doc"
+        ],
+        [
+          802,
+          false,
+          "decl_doc"
+        ],
+        [
+          1075,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Routes.lean": {
+      "code_sha256": "c6a4e7179636d69c49c0189bc363417940cdee23c6b35f94419f5b3a3cf00b65",
+      "code_lines": 1666,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "mod_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "mod_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ],
+        [
+          493,
+          false,
+          "mod_doc"
+        ],
+        [
+          493,
+          false,
+          "decl_doc"
+        ],
+        [
+          531,
+          false,
+          "decl_doc"
+        ],
+        [
+          570,
+          false,
+          "decl_doc"
+        ],
+        [
+          587,
+          false,
+          "mod_doc"
+        ],
+        [
+          587,
+          false,
+          "decl_doc"
+        ],
+        [
+          597,
+          false,
+          "decl_doc"
+        ],
+        [
+          660,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ],
+        [
+          731,
+          false,
+          "decl_doc"
+        ],
+        [
+          1001,
+          false,
+          "decl_doc"
+        ],
+        [
+          1003,
+          false,
+          "decl_doc"
+        ],
+        [
+          1005,
+          false,
+          "decl_doc"
+        ],
+        [
+          1048,
+          false,
+          "decl_doc"
+        ],
+        [
+          1055,
+          false,
+          "decl_doc"
+        ],
+        [
+          1077,
+          false,
+          "mod_doc"
+        ],
+        [
+          1077,
+          false,
+          "decl_doc"
+        ],
+        [
+          1329,
+          false,
+          "decl_doc"
+        ],
+        [
+          1374,
+          false,
+          "decl_doc"
+        ],
+        [
+          1422,
+          false,
+          "decl_doc"
+        ],
+        [
+          1474,
+          false,
+          "decl_doc"
+        ],
+        [
+          1569,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Sanity.lean": {
+      "code_sha256": "63488aef7c14b9ad77b2a34bde8af6430f12b6e41292f6f588dd411b853e554d",
+      "code_lines": 289,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Verify.lean": {
+      "code_sha256": "0b7fb63b4a6e89d1476c2cd161083db42080e03de812f0f5b3af8b0c42035de4",
+      "code_lines": 198,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05",
+    "lakefile.toml": "6bfd2a5672c8d1105dc6a4cf29dcab1ba76302ae7437e6b3d30dd6b76a013602"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "KGeodeticTuran.sanity_thresholdN_pos",
+      "KGeodeticTuran.sanity_D_kr_neg",
+      "KGeodeticTuran.sanity_extremalIdx_and_digraphs_pos",
+      "KGeodeticTuran.sanity_stronglyConnected_neg",
+      "KGeodeticTuran.sanity_G_kr_pos",
+      "KGeodeticTuran.sanity_hyp_satisfiable_C4",
+      "KGeodeticTuran.sanity_underlying_pos",
+      "KGeodeticTuran.sanity_edgeCount_neg",
+      "KGeodeticTuran.sanity_B_krt_pos",
+      "KGeodeticTuran.sanity_C_kr_neg",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three_nonvacuous",
+      "KGeodeticTuran.sanity_underlying_neg",
+      "KGeodeticTuran.sanity_C_kr_pos",
+      "KGeodeticTuran.sanity_targetSize_neg",
+      "KGeodeticTuran.sanity_A_2r_neg",
+      "KGeodeticTuran.sanity_vertH_and_H_k_pos",
+      "KGeodeticTuran.sanity_A_2r_pos",
+      "KGeodeticTuran.sanity_thresholdN_neg",
+      "KGeodeticTuran.sanity_walk_length_neg",
+      "KGeodeticTuran.sanity_isKGeodetic_neg",
+      "KGeodeticTuran.sanity_extremalDigraph_neg",
+      "KGeodeticTuran.sanity_targetSize_pos",
+      "KGeodeticTuran.sanity_iso_neg",
+      "KGeodeticTuran.sanity_edgeCount_pos",
+      "KGeodeticTuran.non_uniqueness_three_k_nonvacuous",
+      "KGeodeticTuran.sanity_D_kr_pos",
+      "KGeodeticTuran.extremal_size_exact_nonvacuous",
+      "KGeodeticTuran.sanity_noSourceNoSink_neg",
+      "KGeodeticTuran.sanity_rev_neg",
+      "KGeodeticTuran.sanity_walk_length_pos",
+      "KGeodeticTuran.sanity_isHamiltonian_pos",
+      "KGeodeticTuran.sanity_hyp_satisfiable_C5",
+      "KGeodeticTuran.sanity_extremalDigraph2_neg",
+      "KGeodeticTuran.sanity_G_kr_neg",
+      "KGeodeticTuran.sanity_noSourceNoSink_pos",
+      "KGeodeticTuran.sanity_iso_pos",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique_nonvacuous",
+      "KGeodeticTuran.sanity_stronglyConnected_pos",
+      "KGeodeticTuran.sanity_B_krt_neg",
+      "KGeodeticTuran.sanity_rev_pos",
+      "KGeodeticTuran.sanity_H_k_neg",
+      "KGeodeticTuran.sanity_isKGeodetic_pos",
+      "KGeodeticTuran.sanity_isHamiltonian_neg",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two_nonvacuous",
+      "KGeodeticTuran.linear_error_upper_bound_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 20,
+    "negative_tests": 19,
+    "errors": []
+  },
+  "declarations_verified": 196,
+  "axioms_stdout_sha256": "cfc6b9454fb548305a35958d6806b6ff57e7bb3d016e5bc04fb33065f7be6d7d",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "KGeodeticTuran.Digraph.IsKGeodetic.loopless": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {k : Nat}, instLENat.le 1 k → G.IsKGeodetic k → ∀ (u : V), Not (G.adj u u)",
+      "KGeodeticTuran.Digraph.IsKGeodetic.no_two_cycle": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k → G.IsKGeodetic k → ∀ {u v : V}, G.adj u v → G.adj v u → False",
+      "KGeodeticTuran.Digraph.NoSourceNoSink.rev": "∀ {V : Type} {G : KGeodeticTuran.Digraph V}, G.NoSourceNoSink → G.rev.NoSourceNoSink",
+      "KGeodeticTuran.Digraph.StronglyConnected.rev": "∀ {V : Type} {G : KGeodeticTuran.Digraph V}, G.StronglyConnected → G.rev.StronglyConnected",
+      "KGeodeticTuran.Digraph.Walk.arcs_castEnd": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v₁ v₂ : V} (h : Eq v₁ v₂) (p : G.Walk u v₁),   Eq (KGeodeticTuran.Digraph.Walk.castEnd h p).arcs p.arcs",
+      "KGeodeticTuran.Digraph.Walk.arcs_castStart": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u₁ u₂ v : V} (h : Eq u₁ u₂) (p : G.Walk u₁ v),   Eq (KGeodeticTuran.Digraph.Walk.castStart h p).arcs p.arcs",
+      "KGeodeticTuran.Digraph.Walk.arcs_nil": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u : V}, Eq KGeodeticTuran.Digraph.Walk.nil.arcs List.nil",
+      "KGeodeticTuran.Digraph.Walk.arcs_single": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (h : G.adj u v),   Eq (KGeodeticTuran.Digraph.Walk.single h).arcs (List.cons { fst := u, snd := v } List.nil)",
+      "KGeodeticTuran.Digraph.Walk.head_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq p.support.head? (Option.some u)",
+      "KGeodeticTuran.Digraph.Walk.internalVerts_castEnd": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v₁ v₂ : V} (h : Eq v₁ v₂) (p : G.Walk u v₁),   Eq (KGeodeticTuran.Digraph.Walk.castEnd h p).internalVerts p.internalVerts",
+      "KGeodeticTuran.Digraph.Walk.internalVerts_castStart": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u₁ u₂ v : V} (h : Eq u₁ u₂) (p : G.Walk u₁ v),   Eq (KGeodeticTuran.Digraph.Walk.castStart h p).internalVerts p.internalVerts",
+      "KGeodeticTuran.Digraph.Walk.internalVerts_nil": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u : V}, Eq KGeodeticTuran.Digraph.Walk.nil.internalVerts List.nil",
+      "KGeodeticTuran.Digraph.Walk.internalVerts_single": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (h : G.adj u v),   Eq (KGeodeticTuran.Digraph.Walk.single h).internalVerts List.nil",
+      "KGeodeticTuran.Digraph.Walk.length_castEnd": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v₁ v₂ : V} (h : Eq v₁ v₂) (p : G.Walk u v₁),   Eq (KGeodeticTuran.Digraph.Walk.castEnd h p).length p.length",
+      "KGeodeticTuran.Digraph.Walk.length_castStart": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u₁ u₂ v : V} (h : Eq u₁ u₂) (p : G.Walk u₁ v),   Eq (KGeodeticTuran.Digraph.Walk.castStart h p).length p.length",
+      "KGeodeticTuran.Digraph.Walk.length_single": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (h : G.adj u v),   Eq (KGeodeticTuran.Digraph.Walk.single h).length 1",
+      "KGeodeticTuran.Digraph.Walk.mem_support_append_right": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w z : V} (p : G.Walk u v) (q : G.Walk v w),   List.instMembership.mem q.support z → List.instMembership.mem (p.append q).support z",
+      "KGeodeticTuran.Digraph.Walk.support_castEnd": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v₁ v₂ : V} (h : Eq v₁ v₂) (p : G.Walk u v₁),   Eq (KGeodeticTuran.Digraph.Walk.castEnd h p).support p.support",
+      "KGeodeticTuran.Digraph.Walk.support_castStart": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u₁ u₂ v : V} (h : Eq u₁ u₂) (p : G.Walk u₁ v),   Eq (KGeodeticTuran.Digraph.Walk.castStart h p).support p.support",
+      "KGeodeticTuran.Digraph.rev_rev": "∀ {V : Type} (G : KGeodeticTuran.Digraph V), Eq G.rev.rev G",
+      "KGeodeticTuran.A_2r_edgeCount": "∀ {r : Nat},   instLENat.le 3 r →     Eq (KGeodeticTuran.A_2r r).edgeCount (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul 2 r) 1) 2)",
+      "KGeodeticTuran.A_2r_inDeg": "∀ {r : Nat},   instLENat.le 3 r →     ∀ (v : Option (Prod (Fin r) (Fin 2))),       Eq ((KGeodeticTuran.A_2r r).inDeg v)         (KGeodeticTuran.A_2r_outDeg.match_1 (fun v => Nat) v (fun _ => 1) fun i j =>           ite (Eq j.val 1) (ite (Eq i.val 1) 2 1) (instHSub.hSub r 1))",
+      "KGeodeticTuran.A_2r_isKGeodetic": "∀ {r : Nat}, instLENat.le 3 r → (KGeodeticTuran.A_2r r).IsKGeodetic 2",
+      "KGeodeticTuran.A_2r_noniso_extremalDigraph": "∀ {r : Nat},   instLENat.le 4 r →     ∀ (idx : KGeodeticTuran.ExtremalIdx r),       IsEmpty ((KGeodeticTuran.A_2r r).Iso (KGeodeticTuran.extremalDigraph 2 r idx))",
+      "KGeodeticTuran.A_2r_outDeg": "∀ {r : Nat},   instLENat.le 3 r →     ∀ (v : Option (Prod (Fin r) (Fin 2))),       Eq ((KGeodeticTuran.A_2r r).outDeg v)         (KGeodeticTuran.A_2r_outDeg.match_1 (fun v => Nat) v (fun _ => 1) fun i j =>           ite (Eq j.val 0) (ite (Eq i.val 0) 2 1) (instHSub.hSub r 1))",
+      "KGeodeticTuran.A_2r_self_converse": "∀ {r : Nat}, instLENat.le 3 r → Nonempty ((KGeodeticTuran.A_2r r).Iso (KGeodeticTuran.A_2r r).rev)",
+      "KGeodeticTuran.A_2r_stronglyConnected": "∀ {r : Nat}, instLENat.le 3 r → (KGeodeticTuran.A_2r r).StronglyConnected",
+      "KGeodeticTuran.B_krt_edgeCount": "∀ {k r t : Nat},   instLENat.le 2 k →     instLENat.le 2 r →       instLTNat.lt t r →         Eq (KGeodeticTuran.B_krt k r t).edgeCount (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul k r) 1) k)",
+      "KGeodeticTuran.B_krt_inDeg": "∀ {k r t : Nat},   instLENat.le 2 k →     instLENat.le 2 r →       instLTNat.lt t r →         ∀ (v : Option (Prod (Fin r) (Fin k))),           Eq ((KGeodeticTuran.B_krt k r t).inDeg v)             (KGeodeticTuran.B_krt_outDeg.match_1 (fun v => Nat) v (fun _ => 1) fun i j =>               ite (instLTNat.lt 0 j.val) 1 (ite (Eq i.val 0) r (instHSub.hSub r 1)))",
+      "KGeodeticTuran.B_krt_isKGeodetic": "∀ {k r t : Nat}, instLENat.le 2 k → instLENat.le 3 r → instLTNat.lt t r → (KGeodeticTuran.B_krt k r t).IsKGeodetic k",
+      "KGeodeticTuran.B_krt_last_self_converse": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 2 r →       Nonempty ((KGeodeticTuran.B_krt k r (instHSub.hSub r 1)).Iso (KGeodeticTuran.B_krt k r (instHSub.hSub r 1)).rev)",
+      "KGeodeticTuran.B_krt_outDeg": "∀ {k r t : Nat},   instLENat.le 2 k →     instLENat.le 2 r →       instLTNat.lt t r →         ∀ (v : Option (Prod (Fin r) (Fin k))),           Eq ((KGeodeticTuran.B_krt k r t).outDeg v)             (KGeodeticTuran.B_krt_outDeg.match_1 (fun v => Nat) v (fun _ => instHSub.hSub r t) fun i j =>               ite (instLTNat.lt (instHAdd.hAdd j.val 1) k) 1 (ite (Eq i.val 0) (instHAdd.hAdd t 1) (instHSub.hSub r 1)))",
+      "KGeodeticTuran.B_krt_stronglyConnected": "∀ {k r t : Nat}, instLENat.le 2 k → instLENat.le 3 r → instLTNat.lt t r → (KGeodeticTuran.B_krt k r t).StronglyConnected",
+      "KGeodeticTuran.B_krt_zero_self_converse": "∀ {k r : Nat},   instLENat.le 2 k → instLENat.le 2 r → Nonempty ((KGeodeticTuran.B_krt k r 0).Iso (KGeodeticTuran.B_krt k r 0).rev)",
+      "KGeodeticTuran.C_kr_edgeCount": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 3 r →       Eq (KGeodeticTuran.C_kr k r).edgeCount (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul k r) 1) k)",
+      "KGeodeticTuran.C_kr_inDeg": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 3 r →       ∀ (v : Option (Prod (Fin r) (Fin k))),         Eq ((KGeodeticTuran.C_kr k r).inDeg v)           (KGeodeticTuran.B_krt_outDeg.match_1 (fun v => Nat) v (fun _ => 1) fun i j =>             ite (Eq j.val 0) (instHSub.hSub r 1) (ite (And (Eq i.val 0) (Eq j.val 1)) 2 1))",
+      "KGeodeticTuran.C_kr_isKGeodetic": "∀ {k r : Nat}, instLENat.le 2 k → instLENat.le 3 r → (KGeodeticTuran.C_kr k r).IsKGeodetic k",
+      "KGeodeticTuran.C_kr_outDeg": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 3 r →       ∀ (v : Option (Prod (Fin r) (Fin k))),         Eq ((KGeodeticTuran.C_kr k r).outDeg v)           (KGeodeticTuran.B_krt_outDeg.match_1 (fun v => Nat) v (fun _ => instHSub.hSub r 1) fun i j =>             ite (instLTNat.lt (instHAdd.hAdd j.val 1) k) 1 (ite (Eq i.val 0) 2 (instHSub.hSub r 1)))",
+      "KGeodeticTuran.C_kr_self_converse": "∀ {k r : Nat},   instLENat.le 2 k → instLENat.le 3 r → Nonempty ((KGeodeticTuran.C_kr k r).Iso (KGeodeticTuran.C_kr k r).rev)",
+      "KGeodeticTuran.C_kr_stronglyConnected": "∀ {k r : Nat}, instLENat.le 2 k → instLENat.le 3 r → (KGeodeticTuran.C_kr k r).StronglyConnected",
+      "KGeodeticTuran.D_kr_edgeCount": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 3 r →       Eq (KGeodeticTuran.D_kr k r).edgeCount (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul k r) 1) k)",
+      "KGeodeticTuran.D_kr_inDeg": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 3 r →       ∀ (v : Option (Prod (Fin r) (Fin k))),         Eq ((KGeodeticTuran.D_kr k r).inDeg v)           (KGeodeticTuran.B_krt_outDeg.match_1 (fun v => Nat) v (fun _ => 2) fun fst j =>             ite (Eq j.val 0) (instHSub.hSub r 1) 1)",
+      "KGeodeticTuran.D_kr_isKGeodetic": "∀ {k r : Nat}, instLENat.le 2 k → instLENat.le 3 r → (KGeodeticTuran.D_kr k r).IsKGeodetic k",
+      "KGeodeticTuran.D_kr_outDeg": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 3 r →       ∀ (v : Option (Prod (Fin r) (Fin k))),         Eq ((KGeodeticTuran.D_kr k r).outDeg v)           (KGeodeticTuran.B_krt_outDeg.match_1 (fun v => Nat) v (fun _ => 2) fun fst j =>             ite (instLTNat.lt (instHAdd.hAdd j.val 1) k) 1 (instHSub.hSub r 1))",
+      "KGeodeticTuran.D_kr_self_converse": "∀ {k r : Nat},   instLENat.le 2 k → instLENat.le 3 r → Nonempty ((KGeodeticTuran.D_kr k r).Iso (KGeodeticTuran.D_kr k r).rev)",
+      "KGeodeticTuran.D_kr_stronglyConnected": "∀ {k r : Nat}, instLENat.le 2 k → instLENat.le 3 r → (KGeodeticTuran.D_kr k r).StronglyConnected",
+      "KGeodeticTuran.Digraph.IsKGeodetic.no_closed_walk": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k → ∀ {u : V} (p : G.Walk u u), instLENat.le 1 p.length → instLENat.le p.length k → False",
+      "KGeodeticTuran.Digraph.IsKGeodetic.of_iso": "∀ {V W : Type} {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W} {k : Nat} (φ : G.Iso H),   G.IsKGeodetic k → H.IsKGeodetic k",
+      "KGeodeticTuran.Digraph.IsKGeodetic.rev": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {k : Nat}, G.IsKGeodetic k → G.rev.IsKGeodetic k",
+      "KGeodeticTuran.Digraph.NoSourceNoSink.of_iso": "∀ {V W : Type} {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W} (φ : G.Iso H),   G.NoSourceNoSink → H.NoSourceNoSink",
+      "KGeodeticTuran.Digraph.StronglyConnected.noSourceNoSink": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} [inst : Fintype V],   instLENat.le 2 (Fintype.card V) → G.StronglyConnected → G.NoSourceNoSink",
+      "KGeodeticTuran.Digraph.StronglyConnected.of_iso": "∀ {V W : Type} {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W} (φ : G.Iso H),   G.StronglyConnected → H.StronglyConnected",
+      "KGeodeticTuran.Digraph.Walk.append_assoc": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w z : V} (p : G.Walk u v) (q : G.Walk v w) (r : G.Walk w z),   Eq ((p.append q).append r) (p.append (q.append r))",
+      "KGeodeticTuran.Digraph.Walk.append_nil": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq (p.append KGeodeticTuran.Digraph.Walk.nil) p",
+      "KGeodeticTuran.Digraph.Walk.append_single_inj": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u w₁ w₂ v : V} (q₁ : G.Walk u w₁) (h₁ : G.adj w₁ v) (q₂ : G.Walk u w₂)   (h₂ : G.adj w₂ v),   Eq (q₁.append (KGeodeticTuran.Digraph.Walk.single h₁)) (q₂.append (KGeodeticTuran.Digraph.Walk.single h₂)) → Eq w₁ w₂",
+      "KGeodeticTuran.Digraph.Walk.arcs_adj": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v) {e : Prod V V},   List.instMembership.mem p.arcs e → G.adj e.fst e.snd",
+      "KGeodeticTuran.Digraph.Walk.arcs_append": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w : V} (p : G.Walk u v) (q : G.Walk v w),   Eq (p.append q).arcs (instHAppendOfAppend.hAppend p.arcs q.arcs)",
+      "KGeodeticTuran.Digraph.Walk.arcs_reverse": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v),   Eq p.reverse.arcs (List.map (fun e => { fst := e.snd, snd := e.fst }) p.arcs).reverse",
+      "KGeodeticTuran.Digraph.Walk.end_mem_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), List.instMembership.mem p.support v",
+      "KGeodeticTuran.Digraph.Walk.first_mem_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (P : V → Prop) [DecidablePred P] (p : G.Walk u v),   (Exists fun z => And (List.instMembership.mem p.support z) (P z)) →     Exists fun z =>       Exists fun p₁ =>         Exists fun p₂ =>           And (P z) (And (Eq (p₁.append p₂) p) (∀ (w : V), List.instMembership.mem p₁.support w → P w → Eq w z))",
+      "KGeodeticTuran.Digraph.Walk.getLast?_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq p.support.getLast? (Option.some v)",
+      "KGeodeticTuran.Digraph.Walk.head_mem_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), List.instMembership.mem p.support u",
+      "KGeodeticTuran.Digraph.Walk.internalVerts_append": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u w v : V} (p : G.Walk u w) (q : G.Walk w v),   instLENat.le 1 p.length →     instLENat.le 1 q.length →       Eq (p.append q).internalVerts (instHAppendOfAppend.hAppend p.internalVerts (List.cons w q.internalVerts))",
+      "KGeodeticTuran.Digraph.Walk.internalVerts_reverse": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v),   Eq p.reverse.internalVerts p.internalVerts.reverse",
+      "KGeodeticTuran.Digraph.Walk.length_append": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w : V} (p : G.Walk u v) (q : G.Walk v w),   Eq (p.append q).length (instHAdd.hAdd p.length q.length)",
+      "KGeodeticTuran.Digraph.Walk.length_arcs": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq p.arcs.length p.length",
+      "KGeodeticTuran.Digraph.Walk.length_internalVerts": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v),   instLENat.le 1 p.length → Eq p.internalVerts.length (instHSub.hSub p.length 1)",
+      "KGeodeticTuran.Digraph.Walk.length_mapIso": "∀ {V W : Type} {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W} (φ : G.Iso H) {u v : V} (p : G.Walk u v),   Eq (KGeodeticTuran.Digraph.Walk.mapIso φ p).length p.length",
+      "KGeodeticTuran.Digraph.Walk.length_reverse": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq p.reverse.length p.length",
+      "KGeodeticTuran.Digraph.Walk.length_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq p.support.length (instHAdd.hAdd p.length 1)",
+      "KGeodeticTuran.Digraph.Walk.mapIso_injective": "∀ {V W : Type} {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W} (φ : G.Iso H) {u v : V}   {w₁ w₂ : G.Walk u v},   Eq (KGeodeticTuran.Digraph.Walk.mapIso φ w₁) (KGeodeticTuran.Digraph.Walk.mapIso φ w₂) → Eq w₁ w₂",
+      "KGeodeticTuran.Digraph.Walk.mem_support_append_left": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w z : V} (p : G.Walk u v) (q : G.Walk v w),   List.instMembership.mem p.support z → List.instMembership.mem (p.append q).support z",
+      "KGeodeticTuran.Digraph.Walk.mem_support_append_or": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w z : V} (p : G.Walk u v) (q : G.Walk v w),   List.instMembership.mem (p.append q).support z →     Or (List.instMembership.mem p.support z) (List.instMembership.mem q.support z)",
+      "KGeodeticTuran.Digraph.Walk.mem_support_of_mem_internalVerts": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v z : V} (p : G.Walk u v),   List.instMembership.mem p.internalVerts z → List.instMembership.mem p.support z",
+      "KGeodeticTuran.Digraph.Walk.reverse_append": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v w : V} (p : G.Walk u v) (q : G.Walk v w),   Eq (p.append q).reverse (q.reverse.append p.reverse)",
+      "KGeodeticTuran.Digraph.Walk.reverse_reverse": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v), Eq p.reverse.reverse p",
+      "KGeodeticTuran.Digraph.Walk.split_at": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v) (a : Nat),   instLENat.le a p.length → Exists fun w => Exists fun p₁ => Exists fun p₂ => And (Eq p₁.length a) (Eq (p₁.append p₂) p)",
+      "KGeodeticTuran.Digraph.Walk.split_at_internal": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v z : V} (p : G.Walk u v),   List.instMembership.mem p.internalVerts z →     Exists fun p₁ =>       Exists fun p₂ => And (instLENat.le 1 p₁.length) (And (instLENat.le 1 p₂.length) (Eq (p₁.append p₂) p))",
+      "KGeodeticTuran.Digraph.Walk.split_at_support": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v z : V} (p : G.Walk u v),   List.instMembership.mem p.support z → Exists fun p₁ => Exists fun p₂ => Eq (p₁.append p₂) p",
+      "KGeodeticTuran.Digraph.Walk.split_last": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v),   instLENat.le 1 p.length →     Exists fun w =>       Exists fun q =>         Exists fun h =>           And (Eq p (q.append (KGeodeticTuran.Digraph.Walk.single h))) (Eq (instHAdd.hAdd q.length 1) p.length)",
+      "KGeodeticTuran.Digraph.Walk.support_append_single": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u w v : V} (q : G.Walk u w) (h : G.adj w v),   Eq (q.append (KGeodeticTuran.Digraph.Walk.single h)).support     (instHAppendOfAppend.hAppend q.support (List.cons v List.nil))",
+      "KGeodeticTuran.Digraph.Walk.support_eq_internalVerts": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} (p : G.Walk u v),   instLENat.le 1 p.length →     Eq p.support (List.cons u (instHAppendOfAppend.hAppend p.internalVerts (List.cons v List.nil)))",
+      "KGeodeticTuran.Digraph.Walk.support_eq_of_arcs_eq": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {a₁ b₁ a₂ b₂ : V} (p₁ : G.Walk a₁ b₁) (p₂ : G.Walk a₂ b₂),   instLENat.le 1 p₁.length → Eq p₁.arcs p₂.arcs → Eq p₁.support p₂.support",
+      "KGeodeticTuran.Digraph.Walk.support_injective": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {u v : V} {w₁ w₂ : G.Walk u v}, Eq w₁.support w₂.support → Eq w₁ w₂",
+      "KGeodeticTuran.Digraph.Walk.support_mapIso": "∀ {V W : Type} {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W} (φ : G.Iso H) {u v : V} (p : G.Walk u v),   Eq (KGeodeticTuran.Digraph.Walk.mapIso φ p).support (List.map (EquivLike.toFunLike.coe φ.toEquiv) p.support)",
+      "KGeodeticTuran.Digraph.Walk.walkSum_append": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} (ω : Prod V V → Real) {u v w : V} (p : G.Walk u v) (q : G.Walk v w),   Eq (KGeodeticTuran.Digraph.Walk.walkSum ω (p.append q))     (instHAdd.hAdd (KGeodeticTuran.Digraph.Walk.walkSum ω p) (KGeodeticTuran.Digraph.Walk.walkSum ω q))",
+      "KGeodeticTuran.Digraph.Walk.walkSum_nil": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} (ω : Prod V V → Real) {u : V},   Eq (KGeodeticTuran.Digraph.Walk.walkSum ω KGeodeticTuran.Digraph.Walk.nil) 0",
+      "KGeodeticTuran.Digraph.Walk.walkSum_single": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} (ω : Prod V V → Real) {u v : V} (h : G.adj u v),   Eq (KGeodeticTuran.Digraph.Walk.walkSum ω (KGeodeticTuran.Digraph.Walk.single h)) (ω { fst := u, snd := v })",
+      "KGeodeticTuran.Digraph.edgeCount_eq_sum_inDeg": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Eq G.edgeCount (Finset.univ.sum fun v => G.inDeg v)",
+      "KGeodeticTuran.Digraph.edgeCount_eq_sum_outDeg": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Eq G.edgeCount (Finset.univ.sum fun u => G.outDeg u)",
+      "KGeodeticTuran.Digraph.edgeCount_of_iso": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W}   (φ : G.Iso H), Eq G.edgeCount H.edgeCount",
+      "KGeodeticTuran.Digraph.edgeCount_rev": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Eq G.rev.edgeCount G.edgeCount",
+      "KGeodeticTuran.Digraph.exists_walk_of_length": "∀ {V : Type} {G : KGeodeticTuran.Digraph V},   (∀ (u : V), Exists fun v => G.adj u v) → ∀ (u : V) (t : Nat), Exists fun v => Exists fun p => Eq p.length t",
+      "KGeodeticTuran.Digraph.inDeg_eq_outDeg_rev": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u : V), Eq (G.inDeg u) (G.rev.outDeg u)",
+      "KGeodeticTuran.Digraph.inDeg_of_iso": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W}   (φ : G.Iso H) (v : V), Eq (G.inDeg v) (H.inDeg (EquivLike.toFunLike.coe φ.toEquiv v))",
+      "KGeodeticTuran.Digraph.mem_inN": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u v : V),   Iff (SetLike.instMembership.mem (G.inN v) u) (G.adj u v)",
+      "KGeodeticTuran.Digraph.mem_outN": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u v : V),   Iff (SetLike.instMembership.mem (G.outN u) v) (G.adj u v)",
+      "KGeodeticTuran.Digraph.one_add_mul_inDeg_le": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     (∀ (v : V), Exists fun u => G.adj u v) →       ∀ (v : V), instLENat.le (instHAdd.hAdd 1 (instHMul.hMul k (G.inDeg v))) (Fintype.card V)",
+      "KGeodeticTuran.Digraph.one_add_mul_outDeg_le": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     (∀ (u : V), Exists fun v => G.adj u v) →       ∀ (u : V), instLENat.le (instHAdd.hAdd 1 (instHMul.hMul k (G.outDeg u))) (Fintype.card V)",
+      "KGeodeticTuran.Digraph.outDeg_eq_inDeg_rev": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u : V), Eq (G.outDeg u) (G.rev.inDeg u)",
+      "KGeodeticTuran.Digraph.outDeg_of_iso": "∀ {V W : Type} [inst : Fintype V] [inst_1 : Fintype W] {G : KGeodeticTuran.Digraph V} {H : KGeodeticTuran.Digraph W}   (φ : G.Iso H) (u : V), Eq (G.outDeg u) (H.outDeg (EquivLike.toFunLike.coe φ.toEquiv u))",
+      "KGeodeticTuran.G_kr_edgeCount": "∀ {r k : Nat},   instLENat.le 2 k →     instLENat.le 1 r →       Eq (KGeodeticTuran.G_kr r k).edgeCount (instHAdd.hAdd (instHPow.hPow r 2) (instHMul.hMul (instHSub.hSub k 2) r))",
+      "KGeodeticTuran.H_k_edgeCount": "∀ {k : Nat}, instLENat.le 3 k → Eq (KGeodeticTuran.H_k k).edgeCount (instHAdd.hAdd (instHMul.hMul 3 k) 3)",
+      "KGeodeticTuran.H_k_isHamiltonian": "∀ {k : Nat}, instLENat.le 3 k → (KGeodeticTuran.H_k k).IsHamiltonian",
+      "KGeodeticTuran.H_k_isKGeodetic": "∀ {k : Nat}, instLENat.le 3 k → (KGeodeticTuran.H_k k).IsKGeodetic k",
+      "KGeodeticTuran.H_k_underlying_not_iso_G_kr": "∀ {k : Nat},   instLENat.le 3 k →     Not       (Exists fun e =>         ∀ (u v : KGeodeticTuran.VertH k),           Iff ((KGeodeticTuran.H_k k).underlying.Adj u v)             ((KGeodeticTuran.G_kr 3 k).underlying.Adj (EquivLike.toFunLike.coe e u) (EquivLike.toFunLike.coe e v)))",
+      "KGeodeticTuran.IsChain.injective": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {k m : Nat},   G.IsKGeodetic k →     ∀ {Q : Fin m → V}, KGeodeticTuran.IsChain G m Q → instLENat.le m (instHAdd.hAdd k 1) → Function.Injective Q",
+      "KGeodeticTuran.IsChain.mem_support_walk": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {m : Nat} {Q : Fin m → V} (hQ : KGeodeticTuran.IsChain G m Q) (a b : Fin m)   (hab : instLENat.le a.val b.val) (z : V),   List.instMembership.mem (hQ.walk a b hab).support z →     Exists fun c => And (instLENat.le a.val c.val) (And (instLENat.le c.val b.val) (Eq z (Q c)))",
+      "KGeodeticTuran.IsChain.mem_support_walkAux": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {m : Nat} {Q : Fin m → V} (hQ : KGeodeticTuran.IsChain G m Q) (d : Nat)   (a : Fin m) (h : instLTNat.lt (instHAdd.hAdd a.val d) m) (z : V),   List.instMembership.mem (hQ.walkAux d a h).support z →     Exists fun c => And (instLENat.le a.val c.val) (And (instLENat.le c.val (instHAdd.hAdd a.val d)) (Eq z (Q c)))",
+      "KGeodeticTuran.IsChain.walkAux_length": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {m : Nat} {Q : Fin m → V} (hQ : KGeodeticTuran.IsChain G m Q) (d : Nat)   (a : Fin m) (h : instLTNat.lt (instHAdd.hAdd a.val d) m), Eq (hQ.walkAux d a h).length d",
+      "KGeodeticTuran.IsChain.walk_length": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {m : Nat} {Q : Fin m → V} (hQ : KGeodeticTuran.IsChain G m Q) (a b : Fin m)   (hab : instLENat.le a.val b.val), Eq (hQ.walk a b hab).length (instHSub.hSub b.val a.val)",
+      "KGeodeticTuran.IsHamiltonian.stronglyConnected": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V}, G.IsHamiltonian → G.StronglyConnected",
+      "KGeodeticTuran.Route.arcs_nonchain": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) (γ : KGeodeticTuran.Route P)   {e : Prod V V}, List.instMembership.mem γ.walk.arcs e → KGeodeticTuran.isNonchainArc P e.fst e.snd",
+      "KGeodeticTuran.Route.internalVerts_nodup_and_length": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       ∀ (γ : KGeodeticTuran.Route P),         And γ.walk.internalVerts.Nodup           (And (instLENat.le γ.walk.length (instHAdd.hAdd (KGeodeticTuran.remSet P).card 1))             (instLENat.le γ.walk.length k))",
+      "KGeodeticTuran.Route.pos_bounds": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       ∀ (γ : KGeodeticTuran.Route P),         And (instLTNat.lt γ.endPos.val k)           (And (instLENat.le k (instHAdd.hAdd γ.startPos.val γ.walk.length))             (And (instLENat.le (KGeodeticTuran.pathExcess P γ.startIdx) γ.startPos.val)               (instLENat.le γ.endPos.val                 (instHSub.hSub (instHAdd.hAdd (KGeodeticTuran.pathExcess P γ.endIdx) γ.walk.length) 1))))",
+      "KGeodeticTuran.Route.return_isLowFree": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k → ∀ (γ : KGeodeticTuran.Route P), Eq γ.startIdx γ.endIdx → KGeodeticTuran.Route.isLowFree P γ",
+      "KGeodeticTuran.Route.return_pos_diff": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       ∀ (γ : KGeodeticTuran.Route P),         Eq γ.startIdx γ.endIdx →           And (instLTNat.lt γ.endPos.val γ.startPos.val)             (instLENat.le (instHAdd.hAdd k 1) (instHAdd.hAdd γ.walk.length (instHSub.hSub γ.startPos.val γ.endPos.val)))",
+      "KGeodeticTuran.Route.return_zero_has_high_point": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       ∀ (γ : KGeodeticTuran.Route P),         Eq γ.startIdx γ.endIdx →           Eq (KGeodeticTuran.pathExcess P γ.startIdx) 0 →             Exists fun w =>               Exists fun p₁ =>                 Exists fun p₂ =>                   And (SetLike.instMembership.mem (KGeodeticTuran.remSet P) w)                     (And (instLENat.le 1 p₁.length)                       (And (instLENat.le 1 p₂.length)                         (And (Eq (p₁.append p₂) γ.walk)                           (And (instLENat.le k (instHAdd.hAdd γ.startPos.val p₁.length))                             (instLENat.le k                               (instHAdd.hAdd p₂.length                                 (instHSub.hSub (KGeodeticTuran.lastPos P γ.endIdx) γ.endPos.val)))))))",
+      "KGeodeticTuran.allPathVerts_card": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   Eq (KGeodeticTuran.allPathVerts P).card     (instHAdd.hAdd (instHMul.hMul (instHDiv.hDiv (Fintype.card V) k) k) (KGeodeticTuran.totalExcess P))",
+      "KGeodeticTuran.allPathVerts_rev": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   Eq (KGeodeticTuran.allPathVerts P.rev) (KGeodeticTuran.allPathVerts P)",
+      "KGeodeticTuran.card_extremalIdx": "∀ {r : Nat}, instLENat.le 2 r → Eq (Fintype.card (KGeodeticTuran.ExtremalIdx r)) (instHMul.hMul 2 r)",
+      "KGeodeticTuran.card_lowerVert": "∀ {k r s : Nat},   instLENat.le s r → Eq (Fintype.card (KGeodeticTuran.LowerVert k r s)) (instHAdd.hAdd (instHMul.hMul k r) s)",
+      "KGeodeticTuran.card_nonchainArc_le_finrank_add_remSet": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         instLENat.le (Fintype.card (KGeodeticTuran.NonchainArc P))           (instHAdd.hAdd             (Module.finrank Real (Subtype fun x => SetLike.instMembership.mem (KGeodeticTuran.routeSubspace P) x))             (KGeodeticTuran.remSet P).card)",
+      "KGeodeticTuran.card_option_extremalIdx": "∀ {r : Nat},   instLENat.le 2 r → Eq (Fintype.card (Option (KGeodeticTuran.ExtremalIdx r))) (instHAdd.hAdd (instHMul.hMul 2 r) 1)",
+      "KGeodeticTuran.card_option_fin_prod": "∀ (r k : Nat), Eq (Fintype.card (Option (Prod (Fin r) (Fin k)))) (instHAdd.hAdd (instHMul.hMul k r) 1)",
+      "KGeodeticTuran.card_vertH": "∀ {k : Nat}, instLENat.le 3 k → Eq (Fintype.card (KGeodeticTuran.VertH k)) (instHMul.hMul 3 k)",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "∀ {r : Nat},   instLENat.le (KGeodeticTuran.thresholdN 2) (instHAdd.hAdd (instHMul.hMul 2 r) 1) →     And (Eq (Fintype.card (Option (KGeodeticTuran.ExtremalIdx r))) (instHAdd.hAdd (instHMul.hMul 2 r) 1))       (And         (∀ (idx : Option (KGeodeticTuran.ExtremalIdx r)),           And (Eq (Fintype.card (Option (Prod (Fin r) (Fin 2)))) (instHAdd.hAdd (instHMul.hMul 2 r) 1))             (And               (Eq (KGeodeticTuran.extremalDigraph2 r idx).edgeCount                 (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul 2 r) 1) 2))               (And (KGeodeticTuran.extremalDigraph2 r idx).StronglyConnected                 ((KGeodeticTuran.extremalDigraph2 r idx).IsKGeodetic 2))))         (And           (∀ (idx₁ idx₂ : Option (KGeodeticTuran.ExtremalIdx r)),             Ne idx₁ idx₂ →               IsEmpty ((KGeodeticTuran.extremalDigraph2 r idx₁).Iso (KGeodeticTuran.extremalDigraph2 r idx₂)))           (And             (And (Nonempty ((KGeodeticTuran.B_krt 2 r 0).Iso (KGeodeticTuran.B_krt 2 r 0).rev))               (And                 (Nonempty                   ((KGeodeticTuran.B_krt 2 r (instHSub.hSub r 1)).Iso                     (KGeodeticTuran.B_krt 2 r (instHSub.hSub r 1)).rev))                 (And (Nonempty ((KGeodeticTuran.C_kr 2 r).Iso (KGeodeticTuran.C_kr 2 r).rev))                   (And (Nonempty ((KGeodeticTuran.D_kr 2 r).Iso (KGeodeticTuran.D_kr 2 r).rev))                     (Nonempty ((KGeodeticTuran.A_2r r).Iso (KGeodeticTuran.A_2r r).rev))))))             (∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V),               Eq (Fintype.card V) (instHAdd.hAdd (instHMul.hMul 2 r) 1) →                 G.IsKGeodetic 2 →                   G.NoSourceNoSink →                     Eq G.edgeCount (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul 2 r) 1) 2) →                       ExistsUnique fun idx => Nonempty (G.Iso (KGeodeticTuran.extremalDigraph2 r idx))))))",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "∀ {k r : Nat},   instLENat.le 3 k →     instLENat.le (KGeodeticTuran.thresholdN k) (instHAdd.hAdd (instHMul.hMul k r) 1) →       And (Eq (Fintype.card (KGeodeticTuran.ExtremalIdx r)) (instHMul.hMul 2 r))         (And           (∀ (idx : KGeodeticTuran.ExtremalIdx r),             And (Eq (Fintype.card (Option (Prod (Fin r) (Fin k)))) (instHAdd.hAdd (instHMul.hMul k r) 1))               (And                 (Eq (KGeodeticTuran.extremalDigraph k r idx).edgeCount                   (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul k r) 1) k))                 (And (KGeodeticTuran.extremalDigraph k r idx).StronglyConnected                   ((KGeodeticTuran.extremalDigraph k r idx).IsKGeodetic k))))           (And             (∀ (idx₁ idx₂ : KGeodeticTuran.ExtremalIdx r),               Ne idx₁ idx₂ →                 IsEmpty ((KGeodeticTuran.extremalDigraph k r idx₁).Iso (KGeodeticTuran.extremalDigraph k r idx₂)))             (And               (And (Nonempty ((KGeodeticTuran.B_krt k r 0).Iso (KGeodeticTuran.B_krt k r 0).rev))                 (And                   (Nonempty                     ((KGeodeticTuran.B_krt k r (instHSub.hSub r 1)).Iso                       (KGeodeticTuran.B_krt k r (instHSub.hSub r 1)).rev))                   (And (Nonempty ((KGeodeticTuran.C_kr k r).Iso (KGeodeticTuran.C_kr k r).rev))                     (Nonempty ((KGeodeticTuran.D_kr k r).Iso (KGeodeticTuran.D_kr k r).rev)))))               (∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V),                 Eq (Fintype.card V) (instHAdd.hAdd (instHMul.hMul k r) 1) →                   G.IsKGeodetic k →                     G.NoSourceNoSink →                       Eq G.edgeCount (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul k r) 1) k) →                         ExistsUnique fun idx => Nonempty (G.Iso (KGeodeticTuran.extremalDigraph k r idx))))))",
+      "KGeodeticTuran.colorClass_stability": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     instLENat.le (KGeodeticTuran.thresholdN k) (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           instLENat.le (KGeodeticTuran.targetSize (Fintype.card V) k) G.edgeCount →             have n := (Fintype.card V).cast;             have R := instHDiv.hDiv n k.cast;             ∀ (d : Nat),               instLTNat.lt d k →                 And                   (Real.instLE.le (instHSub.hSub R (KGeodeticTuran.constM1 k).cast)                     (KGeodeticTuran.colorClass G k (KGeodeticTuran.highOutSet G) d).card.cast)                   (Real.instLE.le (KGeodeticTuran.colorClass G k (KGeodeticTuran.highOutSet G) d).card.cast                     (instHAdd.hAdd R (instHMul.hMul (instHSub.hSub k.cast 1) (KGeodeticTuran.constM1 k).cast)))",
+      "KGeodeticTuran.colorClass_sum_and_pairs": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : Nat},   instLENat.le 2 k →     ∀ (S : Finset V),       And (Eq ((Finset.range k).sum fun c => (KGeodeticTuran.colorClass G k S c).card) (Fintype.card V))         (Eq           (instHAdd.hAdd             (instHMul.hMul 2               (Finset.filter                   (fun p => instLTNat.lt (KGeodeticTuran.distColor G k S p.fst) (KGeodeticTuran.distColor G k S p.snd))                   Finset.univ).card)             ((Finset.range k).sum fun c => instHPow.hPow (KGeodeticTuran.colorClass G k S c).card 2))           (instHPow.hPow (Fintype.card V) 2))",
+      "KGeodeticTuran.color_variance_bound": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ (S : Finset V),           have n := (Fintype.card V).cast;           have R := instHDiv.hDiv n k.cast;           have h := (KGeodeticTuran.heavyArcs G k S).card.cast;           have E := instHSub.hSub (instHPow.hPow R 2) h;           Real.instLE.le             ((Finset.range k).sum fun c =>               instHPow.hPow (instHSub.hSub (KGeodeticTuran.colorClass G k S c).card.cast R) 2)             (instHMul.hMul (instHMul.hMul k.cast (instHSub.hSub k.cast 1)) E)",
+      "KGeodeticTuran.deficit_linear_bound": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     instLENat.le (KGeodeticTuran.thresholdN k) (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           instLENat.le (KGeodeticTuran.targetSize (Fintype.card V) k) G.edgeCount →             have n := (Fintype.card V).cast;             have R := instHDiv.hDiv n k.cast;             have E :=               instHSub.hSub (instHPow.hPow R 2) (KGeodeticTuran.heavyArcs G k (KGeodeticTuran.highOutSet G)).card.cast;             And (KGeodeticTuran.highOutSet G).Nonempty               (And (Real.instLE.le 0 E) (Real.instLE.le E (instHMul.hMul (KGeodeticTuran.constA0 k).cast n)))",
+      "KGeodeticTuran.directed_vertex_menger": "∀ {V : Type} [Fintype V] [DecidableEq V] (G : KGeodeticTuran.Digraph V) (A B : Finset V) (r : Nat),   (∀ (Z : Finset V),       (∀ (a : V),           SetLike.instMembership.mem A a →             ∀ (b : V),               SetLike.instMembership.mem B b →                 ∀ (w : G.Walk a b),                   Exists fun z => And (List.instMembership.mem w.support z) (SetLike.instMembership.mem Z z)) →         instLENat.le r Z.card) →     Nonempty (KGeodeticTuran.PathPacking G A B r)",
+      "KGeodeticTuran.distColor_adj_le": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (k : Nat) (S : Finset V) {u v : V},   G.adj u v → instLENat.le (KGeodeticTuran.distColor G k S u) (instHAdd.hAdd (KGeodeticTuran.distColor G k S v) 1)",
+      "KGeodeticTuran.distColor_eq_zero_iff": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : Nat},   instLENat.le 2 k →     ∀ (S : Finset V) (v : V), Iff (Eq (KGeodeticTuran.distColor G k S v) 0) (SetLike.instMembership.mem S v)",
+      "KGeodeticTuran.distColor_exists_shortest_walk": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (k : Nat) (S : Finset V) {v : V},   instLTNat.lt (KGeodeticTuran.distColor G k S v) (instHSub.hSub k 1) →     Exists fun w =>       And (SetLike.instMembership.mem S w) (Exists fun p => Eq p.length (KGeodeticTuran.distColor G k S v))",
+      "KGeodeticTuran.distColor_le": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (k : Nat) (S : Finset V) (v : V),   instLENat.le (KGeodeticTuran.distColor G k S v) (instHSub.hSub k 1)",
+      "KGeodeticTuran.distColor_walk_le": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (k : Nat) (S : Finset V) {u v : V} (p : G.Walk u v),   instLENat.le (KGeodeticTuran.distColor G k S u) (instHAdd.hAdd (KGeodeticTuran.distColor G k S v) p.length)",
+      "KGeodeticTuran.edgeCount_eq_chain_add_nonchain": "∀ {V : Type} [inst : Fintype V] [DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 1 k →     Eq G.edgeCount       (instHAdd.hAdd         (instHAdd.hAdd (instHMul.hMul (instHDiv.hDiv (Fintype.card V) k) (instHSub.hSub k 1))           (KGeodeticTuran.totalExcess P))         (Finset.filter (fun e => KGeodeticTuran.isNonchainArc P e.fst e.snd) Finset.univ).card)",
+      "KGeodeticTuran.edgeCount_master_ineq": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     instLENat.le (instHMul.hMul 4 (instHPow.hPow k 2)) (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           (KGeodeticTuran.highOutSet G).Nonempty →             have n := (Fintype.card V).cast;             have R := instHDiv.hDiv n k.cast;             have h := (KGeodeticTuran.heavyArcs G k (KGeodeticTuran.highOutSet G)).card.cast;             have E := instHSub.hSub (instHPow.hPow R 2) h;             have C := (instHMul.hMul k.cast (instHSub.hSub k.cast 1)).sqrt;             have K := instHAdd.hAdd (instHSub.hSub k.cast 1) (instHMul.hMul (instHAdd.hAdd k.cast 1) C);             And (Real.instLE.le 0 E)               (Real.instLE.le G.edgeCount.cast                 (instHAdd.hAdd                   (instHAdd.hAdd (instHSub.hSub (instHPow.hPow R 2) (instHDiv.hDiv E 2)) (instHMul.hMul 2 n))                   (instHMul.hMul K (instHMul.hMul n E).sqrt)))",
+      "KGeodeticTuran.excess_add_remSet_lt_k": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 1 k →     ∀ (i : Fin (instHDiv.hDiv (Fintype.card V) k)),       instLTNat.lt (instHAdd.hAdd (KGeodeticTuran.pathExcess P i) (KGeodeticTuran.remSet P).card) k",
+      "KGeodeticTuran.exists_min_path_packing": "∀ {V : Type} [inst : Fintype V] [DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink → ∀ (D : KGeodeticTuran.CleanEndpointData G k), Nonempty (KGeodeticTuran.MinPathPacking G k D)",
+      "KGeodeticTuran.exists_prefix_in_H": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ {w : V},           SetLike.instMembership.mem (KGeodeticTuran.remSet P) w →             Exists fun i =>               Exists fun x =>                 Exists fun π =>                   And (instLENat.le 1 π.length)                     (∀ (z : V),                       List.instMembership.mem π.internalVerts z →                         SetLike.instMembership.mem (KGeodeticTuran.remSet P) z)",
+      "KGeodeticTuran.exists_suffix_in_H": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ {w : V},           SetLike.instMembership.mem (KGeodeticTuran.remSet P) w →             Exists fun j =>               Exists fun y =>                 Exists fun σ =>                   And (instLENat.le 1 σ.length)                     (∀ (z : V),                       List.instMembership.mem σ.internalVerts z →                         SetLike.instMembership.mem (KGeodeticTuran.remSet P) z)",
+      "KGeodeticTuran.extract_clean_chains_and_endpoints": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     instLENat.le (KGeodeticTuran.thresholdN k) (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           instLENat.le (KGeodeticTuran.targetSize (Fintype.card V) k) G.edgeCount →             Nonempty (KGeodeticTuran.CleanEndpointData G k)",
+      "KGeodeticTuran.extract_extremal_packing_data": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     instLENat.le (KGeodeticTuran.thresholdN k) (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           Eq G.edgeCount (KGeodeticTuran.targetSize (Fintype.card V) k) →             Nonempty (KGeodeticTuran.ExtremalPackingData G k)",
+      "KGeodeticTuran.extremalDigraph2_pairwise_noniso": "∀ {r : Nat},   instLENat.le 4 r →     ∀ (idx₁ idx₂ : Option (KGeodeticTuran.ExtremalIdx r)),       Ne idx₁ idx₂ → IsEmpty ((KGeodeticTuran.extremalDigraph2 r idx₁).Iso (KGeodeticTuran.extremalDigraph2 r idx₂))",
+      "KGeodeticTuran.extremalDigraph_pairwise_noniso": "∀ {k r : Nat},   instLENat.le 2 k →     instLENat.le 4 r →       ∀ (idx₁ idx₂ : KGeodeticTuran.ExtremalIdx r),         Ne idx₁ idx₂ → IsEmpty ((KGeodeticTuran.extremalDigraph k r idx₁).Iso (KGeodeticTuran.extremalDigraph k r idx₂))",
+      "KGeodeticTuran.extremal_size_exact": "∀ {k n : Nat},   instLENat.le 2 k →     instLENat.le (KGeodeticTuran.thresholdN k) n →       And         (∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V),           Eq (Fintype.card V) n →             G.IsKGeodetic k → G.NoSourceNoSink → instLENat.le G.edgeCount (KGeodeticTuran.targetSize n k))         (Exists fun G =>           And (G.IsKGeodetic k) (And G.StronglyConnected (Eq G.edgeCount (KGeodeticTuran.targetSize n k))))",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : Nat},   instLENat.le 2 k →     instLENat.le (KGeodeticTuran.thresholdN k) (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           Eq G.edgeCount (KGeodeticTuran.targetSize (Fintype.card V) k) →             And G.StronglyConnected               (Nat.instDvd.dvd k (Fintype.card V) →                 Nonempty (G.Iso (KGeodeticTuran.G_kr (instHDiv.hDiv (Fintype.card V) k) k)))",
+      "KGeodeticTuran.heavyArcs_pair_count_le": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ (S : Finset V),           instLENat.le             (instHMul.hMul (instHDiv.hDiv (instHMul.hMul k (instHSub.hSub k 1)) 2)               (KGeodeticTuran.heavyArcs G k S).card)             (Finset.filter                 (fun p => instLTNat.lt (KGeodeticTuran.distColor G k S p.fst) (KGeodeticTuran.distColor G k S p.snd))                 Finset.univ).card",
+      "KGeodeticTuran.isChainArc_adj": "∀ {V : Type} [inst : Fintype V] [DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) {u v : V},   KGeodeticTuran.isChainArc P u v → G.adj u v",
+      "KGeodeticTuran.isChainArc_endpoints_mem": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) {u v : V},   KGeodeticTuran.isChainArc P u v →     And (SetLike.instMembership.mem (KGeodeticTuran.allPathVerts P) u)       (SetLike.instMembership.mem (KGeodeticTuran.allPathVerts P) v)",
+      "KGeodeticTuran.isChainArc_rev_iff": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat} {D : KGeodeticTuran.CleanEndpointData G k}   (P : KGeodeticTuran.MinPathPacking G k D) (u v : V),   Iff (KGeodeticTuran.isChainArc P.rev u v) (KGeodeticTuran.isChainArc P v u)",
+      "KGeodeticTuran.isNonchainArc_of_left_rem": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) {u v : V},   G.adj u v → SetLike.instMembership.mem (KGeodeticTuran.remSet P) u → KGeodeticTuran.isNonchainArc P u v",
+      "KGeodeticTuran.isNonchainArc_of_right_rem": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) {u v : V},   G.adj u v → SetLike.instMembership.mem (KGeodeticTuran.remSet P) v → KGeodeticTuran.isNonchainArc P u v",
+      "KGeodeticTuran.linear_error_K_bound": "∀ {k : Nat},   instLENat.le 2 k →     have C := (instHMul.hMul k.cast (instHSub.hSub k.cast 1)).sqrt;     have K := instHAdd.hAdd (instHSub.hSub k.cast 1) (instHMul.hMul (instHAdd.hAdd k.cast 1) C);     Real.instLT.lt (instHAdd.hAdd (instHDiv.hDiv (instHPow.hPow K 2) 2) 2) (instHPow.hPow k.cast 4)",
+      "KGeodeticTuran.linear_error_upper_bound": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : Nat},   instLENat.le 2 k →     instLENat.le 1 (Fintype.card V) →       G.IsKGeodetic k →         G.NoSourceNoSink →           Real.instLE.le G.edgeCount.cast             (instHAdd.hAdd (instHDiv.hDiv (instHPow.hPow (Fintype.card V).cast 2) (instHPow.hPow k.cast 2))               (instHMul.hMul (instHPow.hPow k.cast 4) (Fintype.card V).cast))",
+      "KGeodeticTuran.lowerDigraph_edgeCount": "∀ {k r s : Nat},   instLENat.le 2 k →     instLENat.le s r →       Eq (KGeodeticTuran.lowerDigraph k r s).edgeCount         (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow r 2) (instHMul.hMul (instHSub.hSub k 2) r)) (instHMul.hMul 2 s))",
+      "KGeodeticTuran.lowerDigraph_isKGeodetic": "∀ {k r s : Nat}, instLENat.le 2 k → (KGeodeticTuran.lowerDigraph k r s).IsKGeodetic k",
+      "KGeodeticTuran.lowerDigraph_stronglyConnected": "∀ {k r s : Nat}, instLENat.le 2 k → instLENat.le 2 r → (KGeodeticTuran.lowerDigraph k r s).StronglyConnected",
+      "KGeodeticTuran.lower_bound_attained": "∀ {k n : Nat},   instLENat.le 2 k →     instLENat.le (instHPow.hPow k 2) n →       Exists fun G => And (G.IsKGeodetic k) (And G.StronglyConnected (Eq G.edgeCount (KGeodeticTuran.targetSize n k)))",
+      "KGeodeticTuran.mem_allPathVerts_iff": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) (v : V),   Iff (SetLike.instMembership.mem (KGeodeticTuran.allPathVerts P) v)     (Exists fun i => Exists fun x => Eq v (P.packing.vert i x))",
+      "KGeodeticTuran.mem_remSet_iff": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D) (v : V),   Iff (SetLike.instMembership.mem (KGeodeticTuran.remSet P) v)     (Not (SetLike.instMembership.mem (KGeodeticTuran.allPathVerts P) v))",
+      "KGeodeticTuran.mem_walkLayer": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u w : V) (t : Nat),   Iff (SetLike.instMembership.mem (KGeodeticTuran.walkLayer G u t) w) (Exists fun p => Eq p.length t)",
+      "KGeodeticTuran.non_uniqueness_three_k": "∀ {k : Nat},   instLENat.le 3 k →     And (Eq (Fintype.card (KGeodeticTuran.VertH k)) (instHMul.hMul 3 k))       (And (Eq (KGeodeticTuran.H_k k).edgeCount (instHAdd.hAdd (instHMul.hMul 3 k) 3))         (And (Eq (KGeodeticTuran.H_k k).edgeCount (KGeodeticTuran.G_kr 3 k).edgeCount)           (And (Eq (KGeodeticTuran.H_k k).edgeCount (KGeodeticTuran.targetSize (instHMul.hMul 3 k) k))             (And (KGeodeticTuran.H_k k).IsHamiltonian               (And (KGeodeticTuran.H_k k).StronglyConnected                 (And ((KGeodeticTuran.H_k k).IsKGeodetic k)                   (And                     (Not                       (Exists fun e =>                         ∀ (u v : KGeodeticTuran.VertH k),                           Iff ((KGeodeticTuran.H_k k).underlying.Adj u v)                             ((KGeodeticTuran.G_kr 3 k).underlying.Adj (EquivLike.toFunLike.coe e u)                               (EquivLike.toFunLike.coe e v))))                     (IsEmpty ((KGeodeticTuran.H_k k).Iso (KGeodeticTuran.G_kr 3 k))))))))))",
+      "KGeodeticTuran.pair_sum_le_card": "∀ (k : Nat),   instLENat.le 2 k →     Eq       (Finset.filter (fun ij => instLENat.le (instHAdd.hAdd ij.fst ij.snd) (instHSub.hSub k 2))           (Finset.instSProd.sprod (Finset.range k) (Finset.range k))).card       (instHDiv.hDiv (instHMul.hMul k (instHSub.hSub k 1)) 2)",
+      "KGeodeticTuran.pathVertSet_card": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D)   (i : Fin (instHDiv.hDiv (Fintype.card V) k)), Eq (KGeodeticTuran.pathVertSet P i).card (P.packing.len i)",
+      "KGeodeticTuran.remSet_card_lt_k": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 1 k → instLTNat.lt (KGeodeticTuran.remSet P).card k",
+      "KGeodeticTuran.remSet_rev": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   Eq (KGeodeticTuran.remSet P.rev) (KGeodeticTuran.remSet P)",
+      "KGeodeticTuran.revChain_isChain": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} {m : Nat} {f : Fin m → V},   KGeodeticTuran.IsChain G m f → KGeodeticTuran.IsChain G.rev m (KGeodeticTuran.revChain f)",
+      "KGeodeticTuran.revChain_isClean": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat} {f : Fin k → V},   KGeodeticTuran.IsCleanChain G k f → KGeodeticTuran.IsCleanChain G.rev k (KGeodeticTuran.revChain f)",
+      "KGeodeticTuran.route_space_sharp_bound": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         And           (instLENat.le G.edgeCount             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd (instHMul.hMul (instHDiv.hDiv (Fintype.card V) k) (instHSub.hSub k 1))                     (KGeodeticTuran.totalExcess P))                   (KGeodeticTuran.lowFreeCrossPairs P).card)                 (KGeodeticTuran.posReturnPaths P).card)               (instHMul.hMul 2 (KGeodeticTuran.remSet P).card)))           (And             (instLENat.le (KGeodeticTuran.lowFreeCrossPairs P).card               (instHMul.hMul (instHDiv.hDiv (Fintype.card V) k) (instHSub.hSub (instHDiv.hDiv (Fintype.card V) k) 1)))             (And               (instLENat.le (KGeodeticTuran.posReturnPaths P).card                 (Finset.filter (fun i => instLTNat.lt 0 (KGeodeticTuran.pathExcess P i)) Finset.univ).card)               (And                 (instLENat.le (Finset.filter (fun i => instLTNat.lt 0 (KGeodeticTuran.pathExcess P i)) Finset.univ).card                   (KGeodeticTuran.totalExcess P))                 (instLENat.le G.edgeCount (KGeodeticTuran.targetSize (Fintype.card V) k)))))",
+      "KGeodeticTuran.routes_same_pair_eq_or_disjoint_interiors": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ (γ₁ γ₂ : KGeodeticTuran.Route P),           Eq γ₁.startIdx γ₂.startIdx →             Eq γ₁.endIdx γ₂.endIdx →               Or                 (And (Eq γ₁.startPos.val γ₂.startPos.val)                   (And (Eq γ₁.endPos.val γ₂.endPos.val) (Eq γ₁.walk.support γ₂.walk.support)))                 (∀ (w : V),                   List.instMembership.mem γ₁.walk.internalVerts w →                     Not (List.instMembership.mem γ₂.walk.internalVerts w))",
+      "KGeodeticTuran.sum_mul_routeVec_eq_walkSum": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D)   (ω : KGeodeticTuran.NonchainArc P → Real) (γ : KGeodeticTuran.Route P),   Eq (Finset.univ.sum fun e => instHMul.hMul (ω e) (KGeodeticTuran.routeVec P γ e))     (KGeodeticTuran.Digraph.Walk.walkSum (KGeodeticTuran.extNonchainWeight P ω) γ.walk)",
+      "KGeodeticTuran.targetSize_kr_plus_one": "∀ {k r : Nat},   instLENat.le 2 k →     Eq (KGeodeticTuran.targetSize (instHAdd.hAdd (instHMul.hMul k r) 1) k)       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow r 2) (instHMul.hMul (instHSub.hSub k 2) r)) 2)",
+      "KGeodeticTuran.threshold_dominance": "∀ {k : Nat},   instLENat.le 2 k →     instLTNat.lt       (instHAdd.hAdd         (instHAdd.hAdd (instHMul.hMul 2 (KGeodeticTuran.constD0 k))           (instHMul.hMul (instHMul.hMul 5 (instHPow.hPow k 2)) (instHPow.hPow (KGeodeticTuran.constD0 k) 2)))         4)       (instHMul.hMul 2 (instHMul.hMul 100000 (instHPow.hPow k 22)))",
+      "KGeodeticTuran.totalExcess_add_remSet_card": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 1 k →     Eq (instHAdd.hAdd (KGeodeticTuran.totalExcess P) (KGeodeticTuran.remSet P).card) (instHMod.hMod (Fintype.card V) k)",
+      "KGeodeticTuran.two_excess_add_remSet_lt_k": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 1 k →     ∀ {i j : Fin (instHDiv.hDiv (Fintype.card V) k)},       Ne i j →         instLTNat.lt           (instHAdd.hAdd (instHAdd.hAdd (KGeodeticTuran.pathExcess P i) (KGeodeticTuran.pathExcess P j))             (KGeodeticTuran.remSet P).card)           k",
+      "KGeodeticTuran.unique_heavyArc_split": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (k : Nat) (S : Finset V) {a b x₁ y₁ x₂ y₂ : V}   (p₁ : G.Walk a x₁) (e₁ : G.adj x₁ y₁) (q₁ : G.Walk y₁ b) (p₂ : G.Walk a x₂) (e₂ : G.adj x₂ y₂) (q₂ : G.Walk y₂ b),   SetLike.instMembership.mem (KGeodeticTuran.heavyArcs G k S) { fst := x₁, snd := y₁ } →     SetLike.instMembership.mem (KGeodeticTuran.heavyArcs G k S) { fst := x₂, snd := y₂ } →       Eq (p₁.append (KGeodeticTuran.Digraph.Walk.cons e₁ q₁)) (p₂.append (KGeodeticTuran.Digraph.Walk.cons e₂ q₂)) →         instLENat.le (instHAdd.hAdd (instHAdd.hAdd p₁.length 1) q₁.length) k →           And (Eq p₁.length p₂.length) (And (Eq q₁.length q₂.length) (And (Eq x₁ x₂) (Eq y₁ y₂)))",
+      "KGeodeticTuran.unique_lowFree_cross_route": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ (γ₁ γ₂ : KGeodeticTuran.Route P),           Eq γ₁.startIdx γ₂.startIdx →             Eq γ₁.endIdx γ₂.endIdx →               Ne γ₁.startIdx γ₁.endIdx →                 KGeodeticTuran.Route.isLowFree P γ₁ →                   KGeodeticTuran.Route.isLowFree P γ₂ →                     And (Eq γ₁.startPos.val γ₂.startPos.val)                       (And (Eq γ₁.endPos.val γ₂.endPos.val) (Eq γ₁.walk.support γ₂.walk.support))",
+      "KGeodeticTuran.unique_prefix_in_H": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ {w : V},           SetLike.instMembership.mem (KGeodeticTuran.remSet P) w →             ∀ (i : Fin (instHDiv.hDiv (Fintype.card V) k)) {x₁ x₂ : Fin (P.packing.len i)}               (π₁ : G.Walk (P.packing.vert i x₁) w) (π₂ : G.Walk (P.packing.vert i x₂) w),               instLENat.le 1 π₁.length →                 instLENat.le 1 π₂.length →                   (∀ (z : V),                       List.instMembership.mem π₁.internalVerts z →                         SetLike.instMembership.mem (KGeodeticTuran.remSet P) z) →                     (∀ (z : V),                         List.instMembership.mem π₂.internalVerts z →                           SetLike.instMembership.mem (KGeodeticTuran.remSet P) z) →                       And (Eq x₁ x₂) (Eq π₁.support π₂.support)",
+      "KGeodeticTuran.unique_return_route": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ (γ₁ γ₂ : KGeodeticTuran.Route P),           Eq γ₁.startIdx γ₁.endIdx →             Eq γ₂.startIdx γ₂.endIdx →               Eq γ₁.startIdx γ₂.startIdx →                 And (Eq γ₁.startPos.val γ₂.startPos.val)                   (And (Eq γ₁.endPos.val γ₂.endPos.val) (Eq γ₁.walk.support γ₂.walk.support))",
+      "KGeodeticTuran.unique_suffix_in_H": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       G.NoSourceNoSink →         ∀ {w : V},           SetLike.instMembership.mem (KGeodeticTuran.remSet P) w →             ∀ (j : Fin (instHDiv.hDiv (Fintype.card V) k)) {y₁ y₂ : Fin (P.packing.len j)}               (σ₁ : G.Walk w (P.packing.vert j y₁)) (σ₂ : G.Walk w (P.packing.vert j y₂)),               instLENat.le 1 σ₁.length →                 instLENat.le 1 σ₂.length →                   (∀ (z : V),                       List.instMembership.mem σ₁.internalVerts z →                         SetLike.instMembership.mem (KGeodeticTuran.remSet P) z) →                     (∀ (z : V),                         List.instMembership.mem σ₂.internalVerts z →                           SetLike.instMembership.mem (KGeodeticTuran.remSet P) z) →                       And (Eq y₁ y₂) (Eq σ₁.support σ₂.support)",
+      "KGeodeticTuran.vert_mem_allPathVerts": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D)   (i : Fin (instHDiv.hDiv (Fintype.card V) k)) (x : Fin (P.packing.len i)),   SetLike.instMembership.mem (KGeodeticTuran.allPathVerts P) (P.packing.vert i x)",
+      "KGeodeticTuran.vert_not_mem_remSet": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D)   (i : Fin (instHDiv.hDiv (Fintype.card V) k)) (x : Fin (P.packing.len i)),   Not (SetLike.instMembership.mem (KGeodeticTuran.remSet P) (P.packing.vert i x))",
+      "KGeodeticTuran.walkLayer_card_ge_outDeg": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     (∀ (w : V), Exists fun z => G.adj w z) →       ∀ (u : V) {t : Nat},         instLENat.le 1 t → instLENat.le t k → instLENat.le (G.outDeg u) (KGeodeticTuran.walkLayer G u t).card",
+      "KGeodeticTuran.walkLayer_card_mono": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     (∀ (w : V), Exists fun z => G.adj w z) →       ∀ (u : V) {t : Nat},         instLTNat.lt t k →           instLENat.le (KGeodeticTuran.walkLayer G u t).card (KGeodeticTuran.walkLayer G u (instHAdd.hAdd t 1)).card",
+      "KGeodeticTuran.walkLayer_one": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u : V), Eq (KGeodeticTuran.walkLayer G u 1) (G.outN u)",
+      "KGeodeticTuran.walkLayer_pairwiseDisjoint": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     ∀ (u : V),       (Finset.instSetLike.coe (Finset.range (instHAdd.hAdd k 1))).PairwiseDisjoint fun t =>         KGeodeticTuran.walkLayer G u t",
+      "KGeodeticTuran.walkLayer_succ_card": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     ∀ (u : V) {t : Nat},       instLTNat.lt t k →         Eq (KGeodeticTuran.walkLayer G u (instHAdd.hAdd t 1)).card           ((KGeodeticTuran.walkLayer G u t).sum fun w => G.outDeg w)",
+      "KGeodeticTuran.walkLayer_succ_eq_biUnion": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (G : KGeodeticTuran.Digraph V) (u : V) (t : Nat),   Eq (KGeodeticTuran.walkLayer G u (instHAdd.hAdd t 1)) ((KGeodeticTuran.walkLayer G u t).biUnion fun w => G.outN w)",
+      "KGeodeticTuran.walkLayer_zero": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (u : V),   Eq (KGeodeticTuran.walkLayer G u 0) (Finset.instSingleton.singleton u)",
+      "KGeodeticTuran.walkTree_identity_le": "∀ {V : Type} [inst : Fintype V] {G : KGeodeticTuran.Digraph V} {k : Nat},   G.IsKGeodetic k →     (∀ (w : V), Exists fun z => G.adj w z) →       ∀ (u : V),         instLENat.le           (instHAdd.hAdd (instHAdd.hAdd 1 (instHMul.hMul k (G.outDeg u)))             ((Finset.Ico 1 k).sum fun t =>               instHMul.hMul (instHSub.hSub k t)                 ((KGeodeticTuran.walkLayer G u t).sum fun w => instHSub.hSub (G.outDeg w) 1)))           (Fintype.card V)",
+      "KGeodeticTuran.walk_at_most_one_heavyArc": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) (k : Nat) (S : Finset V) {x y u₁ v₁ u₂ v₂ : V}   (p₁ : G.Walk x u₁),   SetLike.instMembership.mem (KGeodeticTuran.heavyArcs G k S) { fst := u₁, snd := v₁ } →     ∀ (q : G.Walk v₁ u₂),       SetLike.instMembership.mem (KGeodeticTuran.heavyArcs G k S) { fst := u₂, snd := v₂ } →         ∀ (p₂ : G.Walk v₂ y),           instLENat.le (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd p₁.length 1) q.length) 1) p₂.length)               k →             False",
+      "KGeodeticTuran.walk_in_remSet_nodup": "∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : KGeodeticTuran.Digraph V} {k : Nat}   {D : KGeodeticTuran.CleanEndpointData G k} (P : KGeodeticTuran.MinPathPacking G k D),   instLENat.le 2 k →     G.IsKGeodetic k →       ∀ {u v : V} (w : G.Walk u v),         (∀ (z : V), List.instMembership.mem w.support z → SetLike.instMembership.mem (KGeodeticTuran.remSet P) z) →           And w.support.Nodup (instLTNat.lt w.length (KGeodeticTuran.remSet P).card)"
+    },
+    "verify_axiom_queries_count": 196,
+    "trusted_definition_surface": [
+      "KGeodeticTuran.A_2r (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.A_2r.match_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.A_2r_outDeg.match_1 (KGeodeticTuran.ClassifyModels)",
+      "KGeodeticTuran.B_krt (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.B_krt.match_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.B_krt_outDeg.match_1 (KGeodeticTuran.ClassifyModels)",
+      "KGeodeticTuran.C_kr (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.CleanEndpointData (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.A (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.B (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.Q (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.hA_card (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.hB_card (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.hp2 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.hpr (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.mk (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.p (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.CleanEndpointData.rev (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_1 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_11 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_2 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_3 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_4 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_7 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.CleanEndpointData.rev._proof_8 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.D_kr (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.IsHamiltonian (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.IsHamiltonian._proof_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.IsKGeodetic (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Iso (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Iso.map_adj_iff (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Iso.toEquiv (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.NoSourceNoSink (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.StronglyConnected (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.append (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.append._f (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.append.match_1 (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.arcs (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.arcs._f (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.arcs.match_1 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.below (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.brecOn (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.brecOn.go (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.casesOn (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.castEnd (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.castStart (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.cons (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.internalVerts (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.internalVerts._f (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.internalVerts.match_1 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.length (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.length._f (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.length.match_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.mapIso (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.mapIso._f (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.nil (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.rec (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.Walk.reverse (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.reverse._f (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.reverse.match_1 (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.single (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.support (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.support._f (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.Walk.walkSum (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.Walk.walkSum._f (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Digraph.adj (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.edgeCount (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.inDeg (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.inN (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.mk (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.outDeg (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.outN (KGeodeticTuran.Basic)",
+      "KGeodeticTuran.Digraph.rev (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.underlying (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.underlying._proof_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.Digraph.underlying._proof_2 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.ExtremalIdx (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.ExtremalPackingData (KGeodeticTuran.RouteSpace)",
+      "KGeodeticTuran.G_kr (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.H_k (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.H_k.match_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.IsChain (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walk (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walk._proof_2 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walk._proof_5 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walkAux (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walkAux._f (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walkAux._proof_4 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walkAux._proof_6 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walkAux._proof_8 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsChain.walkAux.match_1 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.IsCleanChain (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.LowerVert (KGeodeticTuran.LowerBound)",
+      "KGeodeticTuran.MinPathPacking (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.MinPathPacking._proof_2 (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.MinPathPacking.len_ge_k (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.MinPathPacking.mk (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.MinPathPacking.packing (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.MinPathPacking.rev (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.MinPathPacking.rev._proof_6 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.MinPathPacking.rev._proof_7 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.NonchainArc (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.PathPacking.len (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.PathPacking.mk (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.PathPacking.pos (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.PathPacking.rev (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.rev._proof_10 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.rev._proof_2 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.rev._proof_5 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.rev._proof_7 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.rev._proof_8 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.rev._proof_9 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.PathPacking.vert (KGeodeticTuran.Menger)",
+      "KGeodeticTuran.Route (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.endIdx (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.endPos (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.isLowFree (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.lowCount (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.startIdx (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.startPos (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.Route.walk (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.VertH (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.allPathVerts (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.chainLen (KGeodeticTuran.LowerBound)",
+      "KGeodeticTuran.colorClass (KGeodeticTuran.LinearBound)",
+      "KGeodeticTuran.constA0 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.constD0 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.constJ1 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.constM1 (KGeodeticTuran.CleanChains)",
+      "KGeodeticTuran.distColor (KGeodeticTuran.LinearBound)",
+      "KGeodeticTuran.extNonchainWeight (KGeodeticTuran.RouteSpace)",
+      "KGeodeticTuran.extremalDigraph (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.extremalDigraph.match_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.extremalDigraph2 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.extremalDigraph2.match_1 (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.heavyArcs (KGeodeticTuran.LinearBound)",
+      "KGeodeticTuran.highOutSet (KGeodeticTuran.LinearBound)",
+      "KGeodeticTuran.isChainArc (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.isNonchainArc (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.lastPos (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.lowFreeCrossPairs (KGeodeticTuran.RouteSpace)",
+      "KGeodeticTuran.lowerDigraph (KGeodeticTuran.LowerBound)",
+      "KGeodeticTuran.pathExcess (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.pathVertSet (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.posReturnPaths (KGeodeticTuran.RouteSpace)",
+      "KGeodeticTuran.remSet (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.revChain (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.revChain._proof_2 (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.routeSubspace (KGeodeticTuran.RouteSpace)",
+      "KGeodeticTuran.routeVec (KGeodeticTuran.RouteSpace)",
+      "KGeodeticTuran.targetSize (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.thresholdN (KGeodeticTuran.Defs)",
+      "KGeodeticTuran.totalExcess (KGeodeticTuran.Routes)",
+      "KGeodeticTuran.walkLayer (KGeodeticTuran.LinearBound)"
+    ],
+    "custom_definition_count": 157,
+    "spec_comparator_checked": 46,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 40,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "KGeodeticTuran.linear_error_upper_bound": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : ℕ}, 2 ≤ k → 1 ≤ Fintype.card V → G.IsKGeodetic k → G.NoSourceNoSink → ↑G.edgeCount ≤ ↑(Fintype.card V) ^ 2 / ↑k ^ 2 + ↑k ^ 4 * ↑(Fintype.card V)",
+      "KGeodeticTuran.extremal_size_exact": "∀ {k n : ℕ}, 2 ≤ k → KGeodeticTuran.thresholdN k ≤ n → (∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Fintype.card V = n → G.IsKGeodetic k → G.NoSourceNoSink → G.edgeCount ≤ KGeodeticTuran.targetSize n k) ∧ ∃ (G : KGeodeticTuran.Digraph (Fin n)), G.IsKGeodetic k ∧ G.StronglyConnected ∧ G.edgeCount = KGeodeticTuran.targetSize n k",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : ℕ}, 2 ≤ k → KGeodeticTuran.thresholdN k ≤ Fintype.card V → G.IsKGeodetic k → G.NoSourceNoSink → G.edgeCount = KGeodeticTuran.targetSize (Fintype.card V) k → G.StronglyConnected ∧ (k ∣ Fintype.card V → Nonempty (G.Iso (KGeodeticTuran.G_kr (Fintype.card V / k) k)))",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "∀ {k r : ℕ}, 3 ≤ k → KGeodeticTuran.thresholdN k ≤ k * r + 1 → Fintype.card (KGeodeticTuran.ExtremalIdx r) = 2 * r ∧ (∀ (idx : KGeodeticTuran.ExtremalIdx r), Fintype.card (Option (Fin r × Fin k)) = k * r + 1 ∧ (KGeodeticTuran.extremalDigraph k r idx).edgeCount = KGeodeticTuran.targetSize (k * r + 1) k ∧ (KGeodeticTuran.extremalDigraph k r idx).StronglyConnected ∧ (KGeodeticTuran.extremalDigraph k r idx).IsKGeodetic k) ∧ (∀ (idx₁ idx₂ : KGeodeticTuran.ExtremalIdx r), idx₁ ≠ idx₂ → IsEmpty ((KGeodeticTuran.extremalDigraph k r idx₁).Iso (KGeodeticTuran.extremalDigraph k r idx₂))) ∧ (Nonempty ((KGeodeticTuran.B_krt k r 0).Iso (KGeodeticTuran.B_krt k r 0).rev) ∧ Nonempty ((KGeodeticTuran.B_krt k r (r - 1)).Iso (KGeodeticTuran.B_krt k r (r - 1)).rev) ∧ Nonempty ((KGeodeticTuran.C_kr k r).Iso (KGeodeticTuran.C_kr k r).rev) ∧ Nonempty ((KGeodeticTuran.D_kr k r).Iso (KGeodeticTuran.D_kr k r).rev)) ∧ ∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Fintype.card V = k * r + 1 → G.IsKGeodetic k → G.NoSourceNoSink → G.edgeCount = KGeodeticTuran.targetSize (k * r + 1) k → ∃! idx : KGeodeticTuran.ExtremalIdx r, Nonempty (G.Iso (KGeodeticTuran.extremalDigraph k r idx))",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "∀ {r : ℕ}, KGeodeticTuran.thresholdN 2 ≤ 2 * r + 1 → Fintype.card (Option (KGeodeticTuran.ExtremalIdx r)) = 2 * r + 1 ∧ (∀ (idx : Option (KGeodeticTuran.ExtremalIdx r)), Fintype.card (Option (Fin r × Fin 2)) = 2 * r + 1 ∧ (KGeodeticTuran.extremalDigraph2 r idx).edgeCount = KGeodeticTuran.targetSize (2 * r + 1) 2 ∧ (KGeodeticTuran.extremalDigraph2 r idx).StronglyConnected ∧ (KGeodeticTuran.extremalDigraph2 r idx).IsKGeodetic 2) ∧ (∀ (idx₁ idx₂ : Option (KGeodeticTuran.ExtremalIdx r)), idx₁ ≠ idx₂ → IsEmpty ((KGeodeticTuran.extremalDigraph2 r idx₁).Iso (KGeodeticTuran.extremalDigraph2 r idx₂))) ∧ (Nonempty ((KGeodeticTuran.B_krt 2 r 0).Iso (KGeodeticTuran.B_krt 2 r 0).rev) ∧ Nonempty ((KGeodeticTuran.B_krt 2 r (r - 1)).Iso (KGeodeticTuran.B_krt 2 r (r - 1)).rev) ∧ Nonempty ((KGeodeticTuran.C_kr 2 r).Iso (KGeodeticTuran.C_kr 2 r).rev) ∧ Nonempty ((KGeodeticTuran.D_kr 2 r).Iso (KGeodeticTuran.D_kr 2 r).rev) ∧ Nonempty ((KGeodeticTuran.A_2r r).Iso (KGeodeticTuran.A_2r r).rev)) ∧ ∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Fintype.card V = 2 * r + 1 → G.IsKGeodetic 2 → G.NoSourceNoSink → G.edgeCount = KGeodeticTuran.targetSize (2 * r + 1) 2 → ∃! idx : Option (KGeodeticTuran.ExtremalIdx r), Nonempty (G.Iso (KGeodeticTuran.extremalDigraph2 r idx))",
+      "KGeodeticTuran.non_uniqueness_three_k": "∀ {k : ℕ}, 3 ≤ k → Fintype.card (KGeodeticTuran.VertH k) = 3 * k ∧ (KGeodeticTuran.H_k k).edgeCount = 3 * k + 3 ∧ (KGeodeticTuran.H_k k).edgeCount = (KGeodeticTuran.G_kr 3 k).edgeCount ∧ (KGeodeticTuran.H_k k).edgeCount = KGeodeticTuran.targetSize (3 * k) k ∧ (KGeodeticTuran.H_k k).IsHamiltonian ∧ (KGeodeticTuran.H_k k).StronglyConnected ∧ (KGeodeticTuran.H_k k).IsKGeodetic k ∧ (¬∃ (e : KGeodeticTuran.VertH k ≃ Fin 3 × Fin k), ∀ (u v : KGeodeticTuran.VertH k), (KGeodeticTuran.H_k k).underlying.Adj u v ↔ (KGeodeticTuran.G_kr 3 k).underlying.Adj (e u) (e v)) ∧ IsEmpty ((KGeodeticTuran.H_k k).Iso (KGeodeticTuran.G_kr 3 k))"
+    },
+    "statement_sha256": {
+      "KGeodeticTuran.linear_error_upper_bound": "50dc0703f748e87887174da120fe6c6ccf9137b8bd9784bd4e5cbdeb2c4c8c29",
+      "KGeodeticTuran.extremal_size_exact": "155aeb2b6a7f10f2fb69e2b71b8ac162c5edbea0864c3c58b325b9db87ee7963",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "140e38fae5399cda25339d9a36a1faf0f1b3c73b823db91f2468c3adf463df52",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "5e896f35526df73a00474d5ae2b0241c6891381a2255a6a81fa324dd561b4b64",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "a6113d6b0bf966ac2a7677dd6c153007eb59ce79720b45438d88d611bcee4849",
+      "KGeodeticTuran.non_uniqueness_three_k": "c5973b47253526cca1f81f3fab4d519110fe961e675eb74305609fbbe5fabd9b"
+    },
+    "binders": {
+      "KGeodeticTuran.linear_error_upper_bound": 8,
+      "KGeodeticTuran.extremal_size_exact": 4,
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": 9,
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": 4,
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": 2,
+      "KGeodeticTuran.non_uniqueness_three_k": 2
+    },
+    "witness_coverage": {
+      "KGeodeticTuran.linear_error_upper_bound": "required",
+      "KGeodeticTuran.extremal_size_exact": "required",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "required",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "required",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "required",
+      "KGeodeticTuran.non_uniqueness_three_k": "required"
+    },
+    "nonvacuity": {
+      "KGeodeticTuran.linear_error_upper_bound": "∃ (V : Type) (inst : Fintype V) (G : KGeodeticTuran.Digraph V) (k : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ Fintype.card V) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink), True",
+      "KGeodeticTuran.extremal_size_exact": "∃ (k : ℕ) (n : ℕ) (_ : 2 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ n), True",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "∃ (V : Type) (inst : Fintype V) (G : KGeodeticTuran.Digraph V) (k : ℕ) (_ : 2 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ Fintype.card V) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink) (_ : G.edgeCount = KGeodeticTuran.targetSize (Fintype.card V) k), True",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": "∃ (k : ℕ) (r : ℕ) (_ : 3 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ k * r + 1), True",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": "∃ (r : ℕ) (_ : KGeodeticTuran.thresholdN 2 ≤ 2 * r + 1), True",
+      "KGeodeticTuran.non_uniqueness_three_k": "∃ (k : ℕ) (_ : 3 ≤ k), True"
+    },
+    "witnesses": {
+      "KGeodeticTuran.classification_kr_plus_one_eq_two": [
+        "KGeodeticTuran.classification_kr_plus_one_eq_two_nonvacuous"
+      ],
+      "KGeodeticTuran.classification_kr_plus_one_ge_three": [
+        "KGeodeticTuran.classification_kr_plus_one_ge_three_nonvacuous"
+      ],
+      "KGeodeticTuran.extremal_size_exact": [
+        "KGeodeticTuran.extremal_size_exact_nonvacuous"
+      ],
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique": [
+        "KGeodeticTuran.extremal_strongly_connected_and_div_unique_nonvacuous"
+      ],
+      "KGeodeticTuran.linear_error_upper_bound": [
+        "KGeodeticTuran.linear_error_upper_bound_nonvacuous"
+      ],
+      "KGeodeticTuran.non_uniqueness_three_k": [
+        "KGeodeticTuran.non_uniqueness_three_k_nonvacuous"
+      ]
+    },
+    "surface": [
+      "KGeodeticTuran.Digraph.edgeCount",
+      "KGeodeticTuran.Digraph",
+      "KGeodeticTuran.Digraph.mk",
+      "KGeodeticTuran.Digraph.NoSourceNoSink",
+      "KGeodeticTuran.Digraph.IsKGeodetic",
+      "KGeodeticTuran.Digraph.Walk.length",
+      "KGeodeticTuran.Digraph.Walk.cons",
+      "KGeodeticTuran.Digraph.Walk",
+      "KGeodeticTuran.Digraph.Walk.nil",
+      "KGeodeticTuran.Digraph.Walk.rec",
+      "KGeodeticTuran.Digraph.StronglyConnected",
+      "KGeodeticTuran.targetSize",
+      "KGeodeticTuran.thresholdN",
+      "KGeodeticTuran.G_kr",
+      "KGeodeticTuran.Digraph.Iso",
+      "KGeodeticTuran.Digraph.Iso.mk",
+      "KGeodeticTuran.D_kr",
+      "KGeodeticTuran.C_kr",
+      "KGeodeticTuran.Digraph.rev",
+      "KGeodeticTuran.B_krt",
+      "KGeodeticTuran.extremalDigraph",
+      "KGeodeticTuran.ExtremalIdx",
+      "KGeodeticTuran.A_2r",
+      "KGeodeticTuran.extremalDigraph2",
+      "KGeodeticTuran.Digraph.underlying",
+      "KGeodeticTuran.Digraph.IsHamiltonian",
+      "KGeodeticTuran.H_k",
+      "KGeodeticTuran.VertH"
+    ],
+    "domain_model_surface": [
+      "KGeodeticTuran.Digraph.edgeCount",
+      "KGeodeticTuran.Digraph",
+      "KGeodeticTuran.Digraph.NoSourceNoSink",
+      "KGeodeticTuran.Digraph.IsKGeodetic",
+      "KGeodeticTuran.Digraph.Walk.length",
+      "KGeodeticTuran.Digraph.Walk",
+      "KGeodeticTuran.Digraph.StronglyConnected",
+      "KGeodeticTuran.targetSize",
+      "KGeodeticTuran.thresholdN",
+      "KGeodeticTuran.G_kr",
+      "KGeodeticTuran.Digraph.Iso",
+      "KGeodeticTuran.D_kr",
+      "KGeodeticTuran.C_kr",
+      "KGeodeticTuran.Digraph.rev",
+      "KGeodeticTuran.B_krt",
+      "KGeodeticTuran.extremalDigraph",
+      "KGeodeticTuran.ExtremalIdx",
+      "KGeodeticTuran.A_2r",
+      "KGeodeticTuran.extremalDigraph2",
+      "KGeodeticTuran.Digraph.underlying",
+      "KGeodeticTuran.Digraph.IsHamiltonian",
+      "KGeodeticTuran.H_k",
+      "KGeodeticTuran.VertH"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "KGeodeticTuran.Digraph.IsHamiltonian",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.ExtremalIdx",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.H_k",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.VertH",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.extremalDigraph",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KGeodeticTuran.linear_error_upper_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.non_uniqueness_three_k",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "KGeodeticTuran.targetSize",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "KGeodeticTuran.targetSize",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "KGeodeticTuran.targetSize",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.thresholdN"
+        ],
+        "name": "KGeodeticTuran.sanity_thresholdN_pos",
+        "statement": "KGeodeticTuran.thresholdN 2 = 100000 * 2 ^ 23"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.D_kr",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_4",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6"
+        ],
+        "name": "KGeodeticTuran.sanity_D_kr_neg",
+        "statement": "¬(KGeodeticTuran.D_kr 3 3).adj (some (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨2, KGeodeticTuran.sanity_G_kr_pos._proof_4⟩)) (some (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.ExtremalIdx",
+          "KGeodeticTuran.Digraph",
+          "KGeodeticTuran.extremalDigraph",
+          "KGeodeticTuran.C_kr",
+          "KGeodeticTuran.extremalDigraph2",
+          "KGeodeticTuran.A_2r"
+        ],
+        "name": "KGeodeticTuran.sanity_extremalIdx_and_digraphs_pos",
+        "statement": "Fintype.card (KGeodeticTuran.ExtremalIdx 4) = 8 ∧ Fintype.card (Option (KGeodeticTuran.ExtremalIdx 4)) = 9 ∧ KGeodeticTuran.extremalDigraph 3 4 (Sum.inr false) = KGeodeticTuran.C_kr 3 4 ∧ KGeodeticTuran.extremalDigraph2 4 none = KGeodeticTuran.A_2r 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.StronglyConnected",
+          "KGeodeticTuran.singleArc2"
+        ],
+        "name": "KGeodeticTuran.sanity_stronglyConnected_neg",
+        "statement": "¬KGeodeticTuran.singleArc2.StronglyConnected"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.G_kr",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_4",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6"
+        ],
+        "name": "KGeodeticTuran.sanity_G_kr_pos",
+        "statement": "(KGeodeticTuran.G_kr 3 3).adj (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨2, KGeodeticTuran.sanity_G_kr_pos._proof_4⟩) (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph",
+          "KGeodeticTuran.thresholdN",
+          "KGeodeticTuran.Digraph.IsKGeodetic",
+          "KGeodeticTuran.Digraph.NoSourceNoSink",
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.targetSize"
+        ],
+        "name": "KGeodeticTuran.sanity_hyp_satisfiable_C4",
+        "statement": "∃ (k : ℕ) (r : ℕ) (G : KGeodeticTuran.Digraph (Option (Fin r × Fin k))) (_ : 3 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ k * r + 1) (_ : Fintype.card (Option (Fin r × Fin k)) = k * r + 1) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink) (_ : G.edgeCount = KGeodeticTuran.targetSize (k * r + 1) k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.underlying",
+          "KGeodeticTuran.singleArc2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_4",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_underlying_pos",
+        "statement": "KGeodeticTuran.singleArc2.underlying.Adj ⟨1, KGeodeticTuran.sanity_walk_length_pos._proof_4⟩ ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.G_kr"
+        ],
+        "name": "KGeodeticTuran.sanity_edgeCount_neg",
+        "statement": "(KGeodeticTuran.G_kr 3 3).edgeCount ≠ 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.B_krt",
+          "KGeodeticTuran.targetSize",
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_4"
+        ],
+        "name": "KGeodeticTuran.sanity_B_krt_pos",
+        "statement": "(KGeodeticTuran.B_krt 2 3 1).edgeCount = KGeodeticTuran.targetSize 7 2 ∧ (KGeodeticTuran.B_krt 2 3 1).adj (some (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨1, KGeodeticTuran.sanity_walk_length_pos._proof_4⟩)) none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.C_kr",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_C_kr_neg",
+        "statement": "¬(KGeodeticTuran.C_kr 3 3).adj none (some (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.thresholdN"
+        ],
+        "name": "KGeodeticTuran.classification_kr_plus_one_ge_three_nonvacuous",
+        "statement": "∃ (k : ℕ) (r : ℕ) (_ : 3 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ k * r + 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.underlying",
+          "KGeodeticTuran.singleArc2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_underlying_neg",
+        "statement": "¬KGeodeticTuran.singleArc2.underlying.Adj ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩ ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.C_kr",
+          "KGeodeticTuran.targetSize",
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_4",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_C_kr_pos",
+        "statement": "(KGeodeticTuran.C_kr 3 3).edgeCount = KGeodeticTuran.targetSize 10 3 ∧ (KGeodeticTuran.C_kr 3 3).adj (some (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨2, KGeodeticTuran.sanity_G_kr_pos._proof_4⟩)) (some (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩))"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.targetSize"
+        ],
+        "name": "KGeodeticTuran.sanity_targetSize_neg",
+        "statement": "KGeodeticTuran.targetSize 9 3 ≠ 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.A_2r",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_A_2r_neg",
+        "statement": "¬(KGeodeticTuran.A_2r 3).adj (some (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩)) none"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.VertH",
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.H_k",
+          "KGeodeticTuran.Digraph.IsHamiltonian",
+          "KGeodeticTuran.Digraph.IsKGeodetic"
+        ],
+        "name": "KGeodeticTuran.sanity_vertH_and_H_k_pos",
+        "statement": "Fintype.card (KGeodeticTuran.VertH 3) = 9 ∧ (KGeodeticTuran.H_k 3).edgeCount = 12 ∧ (KGeodeticTuran.H_k 3).IsHamiltonian ∧ (KGeodeticTuran.H_k 3).IsKGeodetic 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.A_2r",
+          "KGeodeticTuran.targetSize",
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_4"
+        ],
+        "name": "KGeodeticTuran.sanity_A_2r_pos",
+        "statement": "(KGeodeticTuran.A_2r 3).edgeCount = KGeodeticTuran.targetSize 7 2 ∧ (KGeodeticTuran.A_2r 3).adj (some (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩)) none ∧ (KGeodeticTuran.A_2r 3).adj none (some (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨1, KGeodeticTuran.sanity_walk_length_pos._proof_4⟩))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.thresholdN"
+        ],
+        "name": "KGeodeticTuran.sanity_thresholdN_neg",
+        "statement": "KGeodeticTuran.thresholdN 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Walk.length",
+          "KGeodeticTuran.singleArc2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2",
+          "KGeodeticTuran.Digraph.Walk.nil"
+        ],
+        "name": "KGeodeticTuran.sanity_walk_length_neg",
+        "statement": "have w := KGeodeticTuran.Digraph.Walk.nil;\nw.length ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.IsKGeodetic",
+          "KGeodeticTuran.twoCycle2"
+        ],
+        "name": "KGeodeticTuran.sanity_isKGeodetic_neg",
+        "statement": "¬KGeodeticTuran.twoCycle2.IsKGeodetic 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Iso",
+          "KGeodeticTuran.extremalDigraph"
+        ],
+        "name": "KGeodeticTuran.sanity_extremalDigraph_neg",
+        "statement": "¬Nonempty ((KGeodeticTuran.extremalDigraph 3 4 (Sum.inr false)).Iso (KGeodeticTuran.extremalDigraph 3 4 (Sum.inr true)))"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.targetSize"
+        ],
+        "name": "KGeodeticTuran.sanity_targetSize_pos",
+        "statement": "KGeodeticTuran.targetSize 9 3 = 12 ∧ KGeodeticTuran.targetSize 10 3 = 14"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Iso",
+          "KGeodeticTuran.empty2",
+          "KGeodeticTuran.singleArc2"
+        ],
+        "name": "KGeodeticTuran.sanity_iso_neg",
+        "statement": "¬Nonempty (KGeodeticTuran.empty2.Iso KGeodeticTuran.singleArc2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.G_kr"
+        ],
+        "name": "KGeodeticTuran.sanity_edgeCount_pos",
+        "statement": "(KGeodeticTuran.G_kr 3 3).edgeCount = 12"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "KGeodeticTuran.non_uniqueness_three_k_nonvacuous",
+        "statement": "∃ (k : ℕ) (_ : 3 ≤ k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.D_kr",
+          "KGeodeticTuran.targetSize",
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_4"
+        ],
+        "name": "KGeodeticTuran.sanity_D_kr_pos",
+        "statement": "(KGeodeticTuran.D_kr 3 3).edgeCount = KGeodeticTuran.targetSize 10 3 ∧ (KGeodeticTuran.D_kr 3 3).adj (some (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨2, KGeodeticTuran.sanity_G_kr_pos._proof_4⟩)) none"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.thresholdN"
+        ],
+        "name": "KGeodeticTuran.extremal_size_exact_nonvacuous",
+        "statement": "∃ (k : ℕ) (n : ℕ) (_ : 2 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.NoSourceNoSink",
+          "KGeodeticTuran.singleArc2"
+        ],
+        "name": "KGeodeticTuran.sanity_noSourceNoSink_neg",
+        "statement": "¬KGeodeticTuran.singleArc2.NoSourceNoSink"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.Digraph.rev",
+          "KGeodeticTuran.singleArc2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_4"
+        ],
+        "name": "KGeodeticTuran.sanity_rev_neg",
+        "statement": "¬KGeodeticTuran.singleArc2.rev.adj ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩ ⟨1, KGeodeticTuran.sanity_walk_length_pos._proof_4⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Walk.length",
+          "KGeodeticTuran.singleArc2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_4",
+          "KGeodeticTuran.Digraph.Walk.single"
+        ],
+        "name": "KGeodeticTuran.sanity_walk_length_pos",
+        "statement": "have w := KGeodeticTuran.Digraph.Walk.single ⋯;\nw.length = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.IsHamiltonian",
+          "KGeodeticTuran.cycle3"
+        ],
+        "name": "KGeodeticTuran.sanity_isHamiltonian_pos",
+        "statement": "KGeodeticTuran.cycle3.IsHamiltonian"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph",
+          "KGeodeticTuran.thresholdN",
+          "KGeodeticTuran.Digraph.IsKGeodetic",
+          "KGeodeticTuran.Digraph.NoSourceNoSink",
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.targetSize"
+        ],
+        "name": "KGeodeticTuran.sanity_hyp_satisfiable_C5",
+        "statement": "∃ (r : ℕ) (G : KGeodeticTuran.Digraph (Option (Fin r × Fin 2))) (_ : KGeodeticTuran.thresholdN 2 ≤ 2 * r + 1) (_ : Fintype.card (Option (Fin r × Fin 2)) = 2 * r + 1) (_ : G.IsKGeodetic 2) (_ : G.NoSourceNoSink) (_ : G.edgeCount = KGeodeticTuran.targetSize (2 * r + 1) 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Iso",
+          "KGeodeticTuran.extremalDigraph2",
+          "KGeodeticTuran.ExtremalIdx"
+        ],
+        "name": "KGeodeticTuran.sanity_extremalDigraph2_neg",
+        "statement": "¬Nonempty ((KGeodeticTuran.extremalDigraph2 4 none).Iso (KGeodeticTuran.extremalDigraph2 4 (some (Sum.inr true))))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.G_kr",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_2",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_4"
+        ],
+        "name": "KGeodeticTuran.sanity_G_kr_neg",
+        "statement": "¬(KGeodeticTuran.G_kr 3 3).adj (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨2, KGeodeticTuran.sanity_G_kr_pos._proof_4⟩) (⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩, ⟨0, KGeodeticTuran.sanity_G_kr_pos._proof_2⟩)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.NoSourceNoSink",
+          "KGeodeticTuran.cycle3"
+        ],
+        "name": "KGeodeticTuran.sanity_noSourceNoSink_pos",
+        "statement": "KGeodeticTuran.cycle3.NoSourceNoSink"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Iso",
+          "KGeodeticTuran.B_krt",
+          "KGeodeticTuran.Digraph.rev"
+        ],
+        "name": "KGeodeticTuran.sanity_iso_pos",
+        "statement": "Nonempty ((KGeodeticTuran.B_krt 2 3 0).Iso (KGeodeticTuran.B_krt 2 3 0).rev)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph",
+          "KGeodeticTuran.thresholdN",
+          "KGeodeticTuran.Digraph.IsKGeodetic",
+          "KGeodeticTuran.Digraph.NoSourceNoSink",
+          "KGeodeticTuran.Digraph.edgeCount",
+          "KGeodeticTuran.targetSize"
+        ],
+        "name": "KGeodeticTuran.extremal_strongly_connected_and_div_unique_nonvacuous",
+        "statement": "∃ (V : Type) (inst : Fintype V) (G : KGeodeticTuran.Digraph V) (k : ℕ) (_ : 2 ≤ k) (_ : KGeodeticTuran.thresholdN k ≤ Fintype.card V) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink) (_ : G.edgeCount = KGeodeticTuran.targetSize (Fintype.card V) k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.StronglyConnected",
+          "KGeodeticTuran.cycle3"
+        ],
+        "name": "KGeodeticTuran.sanity_stronglyConnected_pos",
+        "statement": "KGeodeticTuran.cycle3.StronglyConnected"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.B_krt",
+          "KGeodeticTuran.sanity_G_kr_pos._proof_6",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_B_krt_neg",
+        "statement": "¬(KGeodeticTuran.B_krt 2 3 1).adj none (some (⟨1, KGeodeticTuran.sanity_G_kr_pos._proof_6⟩, ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.adj",
+          "KGeodeticTuran.Digraph.rev",
+          "KGeodeticTuran.singleArc2",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_4",
+          "KGeodeticTuran.sanity_walk_length_pos._proof_2"
+        ],
+        "name": "KGeodeticTuran.sanity_rev_pos",
+        "statement": "KGeodeticTuran.singleArc2.rev.adj ⟨1, KGeodeticTuran.sanity_walk_length_pos._proof_4⟩ ⟨0, KGeodeticTuran.sanity_walk_length_pos._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.Iso",
+          "KGeodeticTuran.VertH",
+          "KGeodeticTuran.H_k",
+          "KGeodeticTuran.G_kr"
+        ],
+        "name": "KGeodeticTuran.sanity_H_k_neg",
+        "statement": "¬Nonempty ((KGeodeticTuran.H_k 3).Iso (KGeodeticTuran.G_kr 3 3))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph.IsKGeodetic",
+          "KGeodeticTuran.cycle3"
+        ],
+        "name": "KGeodeticTuran.sanity_isKGeodetic_pos",
+        "statement": "KGeodeticTuran.cycle3.IsKGeodetic 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "KGeodeticTuran.Digraph.IsHamiltonian",
+          "KGeodeticTuran.empty2"
+        ],
+        "name": "KGeodeticTuran.sanity_isHamiltonian_neg",
+        "statement": "¬KGeodeticTuran.empty2.IsHamiltonian"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.thresholdN"
+        ],
+        "name": "KGeodeticTuran.classification_kr_plus_one_eq_two_nonvacuous",
+        "statement": "∃ (r : ℕ) (_ : KGeodeticTuran.thresholdN 2 ≤ 2 * r + 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "KGeodeticTuran.Digraph",
+          "KGeodeticTuran.Digraph.IsKGeodetic",
+          "KGeodeticTuran.Digraph.NoSourceNoSink"
+        ],
+        "name": "KGeodeticTuran.linear_error_upper_bound_nonvacuous",
+        "statement": "∃ (V : Type) (inst : Fintype V) (G : KGeodeticTuran.Digraph V) (k : ℕ) (_ : 2 ≤ k) (_ : 1 ≤ Fintype.card V) (_ : G.IsKGeodetic k) (_ : G.NoSourceNoSink), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "KGeodeticTuran.sanity_A_2r_pos",
+        "KGeodeticTuran.sanity_B_krt_pos",
+        "KGeodeticTuran.sanity_C_kr_pos",
+        "KGeodeticTuran.sanity_D_kr_pos",
+        "KGeodeticTuran.sanity_G_kr_pos",
+        "KGeodeticTuran.sanity_edgeCount_pos",
+        "KGeodeticTuran.sanity_extremalIdx_and_digraphs_pos",
+        "KGeodeticTuran.sanity_hyp_satisfiable_C4",
+        "KGeodeticTuran.sanity_hyp_satisfiable_C5",
+        "KGeodeticTuran.sanity_isHamiltonian_pos",
+        "KGeodeticTuran.sanity_isKGeodetic_pos",
+        "KGeodeticTuran.sanity_iso_pos",
+        "KGeodeticTuran.sanity_noSourceNoSink_pos",
+        "KGeodeticTuran.sanity_rev_pos",
+        "KGeodeticTuran.sanity_stronglyConnected_pos",
+        "KGeodeticTuran.sanity_targetSize_pos",
+        "KGeodeticTuran.sanity_thresholdN_pos",
+        "KGeodeticTuran.sanity_underlying_pos",
+        "KGeodeticTuran.sanity_vertH_and_H_k_pos",
+        "KGeodeticTuran.sanity_walk_length_pos"
+      ],
+      "negative": [
+        "KGeodeticTuran.sanity_A_2r_neg",
+        "KGeodeticTuran.sanity_B_krt_neg",
+        "KGeodeticTuran.sanity_C_kr_neg",
+        "KGeodeticTuran.sanity_D_kr_neg",
+        "KGeodeticTuran.sanity_G_kr_neg",
+        "KGeodeticTuran.sanity_H_k_neg",
+        "KGeodeticTuran.sanity_edgeCount_neg",
+        "KGeodeticTuran.sanity_extremalDigraph2_neg",
+        "KGeodeticTuran.sanity_extremalDigraph_neg",
+        "KGeodeticTuran.sanity_isHamiltonian_neg",
+        "KGeodeticTuran.sanity_isKGeodetic_neg",
+        "KGeodeticTuran.sanity_iso_neg",
+        "KGeodeticTuran.sanity_noSourceNoSink_neg",
+        "KGeodeticTuran.sanity_rev_neg",
+        "KGeodeticTuran.sanity_stronglyConnected_neg",
+        "KGeodeticTuran.sanity_targetSize_neg",
+        "KGeodeticTuran.sanity_thresholdN_neg",
+        "KGeodeticTuran.sanity_underlying_neg",
+        "KGeodeticTuran.sanity_walk_length_neg"
+      ]
+    }
+  }
+}

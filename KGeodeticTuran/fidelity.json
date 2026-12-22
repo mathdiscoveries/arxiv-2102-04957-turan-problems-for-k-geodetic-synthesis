@@ -1,0 +1,365 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "02c55d1eff987484e7b936ade55779ee7257fab227eef738ee4683919b9649a8",
+  "spec_sha256": "159da04f3d0f32cf96f4e7289bebaff6dccbe10ca632381a44a03ae24f33ddc3",
+  "scope": {
+    "note": "Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders. Solution.lean and the audited KGeodeticTuran library modules listed in KGeodeticTuran/Verify.lean are sorry-free with zero native_decide and standard axioms only (propext, Classical.choice, Quot.sound). The supplied kernel receipt covers 196 explicitly queried declarations. This audit assesses 6 of 6 compared statements and makes no claim of completed Palomar Comparator verification."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "For every integer `k ≥ 2`, every finite `k`-geodetic digraph `G` of order `n ≥ 1` with no sources and no sinks (`δ⁺(G) ≥ 1`, `δ⁻(G) ≥ 1`) satisfies `|E(G)| ≤ n^2 / k^2 + k^4 n`.",
+      "is_main": true,
+      "lean_theorem": "KGeodeticTuran.linear_error_upper_bound",
+      "lean_statement_sha256": "50dc0703f748e87887174da120fe6c6ccf9137b8bd9784bd4e5cbdeb2c4c8c29",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KGeodeticTuran.linear_error_upper_bound_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "For every integer `k ≥ 2` and every `n ≥ N(k) = 10^5 k^23`, every source- and sink-free `k`-geodetic digraph of order `n` has at most `f(n, k) = ⌊n/k⌋^2 + (k - 2)⌊n/k⌋ + 2(n mod k)` arcs, and this bound is attained by a strongly connected `k`-geodetic digraph of order `n`.",
+      "is_main": true,
+      "lean_theorem": "KGeodeticTuran.extremal_size_exact",
+      "lean_statement_sha256": "155aeb2b6a7f10f2fb69e2b71b8ac162c5edbea0864c3c58b325b9db87ee7963",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KGeodeticTuran.extremal_size_exact_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "For every integer `k ≥ 2`, every source- and sink-free `k`-geodetic digraph `G` of order `n ≥ N(k) = 10^5 k^23` with size `f(n, k)` is strongly connected; moreover, if `k ∣ n`, then `G` is isomorphic to `G(n, k)`.",
+      "is_main": true,
+      "lean_theorem": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+      "lean_statement_sha256": "140e38fae5399cda25339d9a36a1faf0f1b3c73b823db91f2468c3adf463df52",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KGeodeticTuran.extremal_strongly_connected_and_div_unique_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For every `k ≥ 3` and every `r` with `n = kr + 1 ≥ N(k) = 10^5 k^23`, the `2r` listed digraphs `B_{k;r,t}` (`0 ≤ t ≤ r - 1`), `B'_{k;r,t}` (`1 ≤ t ≤ r - 2`), `C_{k;r}`, and `D_{k;r}` all have order `kr + 1` and size `f(kr + 1, k)`, are strongly connected, `k`-geodetic, and pairwise non-isomorphic (with `B_{k;r,0}`, `B_{k;r,r-1}`, `C_{k;r}`, `D_{k;r}` self-converse), and every source- and sink-free `k`-geodetic digraph of order `kr + 1` and size `f(kr + 1, k)` is isomorphic to a unique member of this list.",
+      "is_main": true,
+      "lean_theorem": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+      "lean_statement_sha256": "5e896f35526df73a00474d5ae2b0241c6891381a2255a6a81fa324dd561b4b64",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KGeodeticTuran.classification_kr_plus_one_ge_three_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "For `k = 2` and every `r` with `n = 2r + 1 ≥ N(2) = 10^5 · 2^23`, the `2r + 1` listed digraphs consisting of the `2r` digraphs above together with `A_{2;r}` all have order `2r + 1` and size `r^2 + 2`, are strongly connected, `2`-geodetic, and pairwise non-isomorphic (with `B_{2;r,0}`, `B_{2;r,r-1}`, `C_{2;r}`, `D_{2;r}`, `A_{2;r}` self-converse), and every source- and sink-free `2`-geodetic digraph of order `2r + 1` and size `r^2 + 2` is isomorphic to a unique member of this list.",
+      "is_main": true,
+      "lean_theorem": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+      "lean_statement_sha256": "a6113d6b0bf966ac2a7677dd6c153007eb59ce79720b45438d88d611bcee4849",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KGeodeticTuran.classification_kr_plus_one_eq_two_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "For every integer `k ≥ 3`, the digraph `H_k` has order `3k`, size `3k + 3 = |E(G(3k, k))| = f(3k, k)`, is Hamiltonian, strongly connected, and `k`-geodetic, while its underlying undirected graph is not isomorphic to that of `G(3k, k)` (and hence `H_k ≇ G(3k, k)`).",
+      "is_main": true,
+      "lean_theorem": "KGeodeticTuran.non_uniqueness_three_k",
+      "lean_statement_sha256": "c5973b47253526cca1f81f3fab4d519110fe961e675eb74305609fbbe5fabd9b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "KGeodeticTuran.non_uniqueness_three_k_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "KGeodeticTuran.Digraph.IsHamiltonian",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "justification": "The existential hpos proves 0 < card V before taking the remainder. Nat.mod_lt uses that proof for the index. Only the successor of the last position wraps to zero."
+    },
+    {
+      "declaration": "KGeodeticTuran.ExtremalIdx",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "For k ≥ 2, r ≤ 3 would give kr+1 ≤ 3k+1 < 100000k²³. Both classification premises therefore force r ≥ 4 and Fin (r−2) has its intended size."
+    },
+    {
+      "declaration": "KGeodeticTuran.H_k",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "C6 requires k ≥ 3. Thus j+1 = k−2 picks the last internal vertex j=k−3. At k=3 the sole internal vertex receives and sends, giving two arcs per path."
+    },
+    {
+      "declaration": "KGeodeticTuran.VertH",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "C6 has k ≥ 3, so each Fin (k−2) has positive size and 6 + 3(k−2) = 3k. Empty path interiors at smaller k are outside C6."
+    },
+    {
+      "declaration": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "If r ≤ 3 then 2r+1 ≤ 7 < N(2). Hence r−1 is the positive final B index and r−2 counts the interior converse choices exactly."
+    },
+    {
+      "declaration": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Since 3k+1 < N(k) ≤ kr+1 with k ≥ 3, r ≥ 4. Thus r−1 refers to the opposite endpoint from t=0 and r−2 is the true interior count."
+    },
+    {
+      "declaration": "KGeodeticTuran.extremalDigraph",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The occurrence comes from the Fin (r−2) branch. C4 and the specialization in C5 have kr+1 ≥ N(k) > 3k+1, hence r ≥ 4. Adding one to the index gives exactly 1 through r−2."
+    },
+    {
+      "declaration": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Here k ≥ 2 excludes division by zero. The Iso clause assumes k ∣ card V, so the quotient is exact and the product type has card V elements. The threshold gives at least two chains."
+    },
+    {
+      "declaration": "KGeodeticTuran.linear_error_upper_bound",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The kernel casts to ℝ before exponentiation and division. Since k ≥ 2, its real square is positive. No floor or totalized zero denominator affects n²/k²."
+    },
+    {
+      "declaration": "KGeodeticTuran.non_uniqueness_three_k",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The expanded vertex type contains Fin (k−2). With k ≥ 3 the difference is at least one, including in the isomorphism comparison. The coefficient k−2 in targetSize is also exact."
+    },
+    {
+      "declaration": "KGeodeticTuran.targetSize",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Every use in C2–C6 has k ≥ 2, explicitly or by specialization. Nat division gives floor(n/k) even for nonmultiples. It gives r at kr+1 and 3 at 3k."
+    },
+    {
+      "declaration": "KGeodeticTuran.targetSize",
+      "kind": "modulo_operator",
+      "status": "safe",
+      "justification": "For k ≥ 2 in C2–C6, Nat remainder lies in [0,k) and n=k⌊n/k⌋+n%k. Thus kr+1 contributes 2 to the size and multiples contribute zero."
+    },
+    {
+      "declaration": "KGeodeticTuran.targetSize",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "C2 and C3 assume k ≥ 2, C4 and C6 assume k ≥ 3, and C5 fixes k=2. The coefficient is the ordinary difference and vanishes exactly at the allowed endpoint k=2."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "KGeodeticTuran.Digraph",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "An arbitrary binary relation represents an ordered-pair arc set. It allows loops and opposite arcs before geodecity is imposed. Fintype supplies finiteness where required."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.Walk",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2(1)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The empty walk has equal endpoints. Prepending one arc to a walk from its head permits arbitrary repetitions. Walks are data in Type, with proof irrelevance only for the adjacency evidence."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.Walk.length",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2(1)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two kernel equations assign zero to nil and add one per cons, counting traversed arcs including repeated occurrences."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.IsKGeodetic",
+      "discipline": "pure-math",
+      "canonical_reference": "Tuite, Erskine and Salia, Turán Problems for k-Geodetic Digraphs, arXiv:2102.04957v2 and sources/target.md §2(1)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Both lengths are bounded separately by k. Equal endpoints are included, so nil competes with every short return. Neither existence nor equality of lengths is assumed."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.NoSourceNoSink",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2(2)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Every vertex has a successor and every vertex has a predecessor. The witnesses need not be distinct from each other. The claimed orders exclude the empty type."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.StronglyConnected",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2(2)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Nonempty Walk for each ordered pair is unrestricted directed reachability. A trivial diagonal walk is permitted. Orders used to infer semidegrees exceed one."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.IsHamiltonian",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 (Hamiltonian cycles) and sources/proof.md §6",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A bijection from all cyclic positions visits every vertex once. The last successor closes the directed cycle. The only compared instance has at least nine vertices."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.edgeCount",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Filtering the full finite Cartesian square counts each directed pair once. Opposite arcs would count separately. Classical membership testing adds no input assumption."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.Iso",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A vertex equivalence preserves and reflects adjacency on ordered pairs. Isomorphisms may transport a graph between different vertex types."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.rev",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2(2)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Swapping the two arguments reverses every arc and keeps the vertex set. Applying this twice returns the original relation."
+    },
+    {
+      "decl": "KGeodeticTuran.Digraph.underlying",
+      "discipline": "pure-math",
+      "canonical_reference": "Bang-Jensen and Gutin, Digraphs: Theory, Algorithms and Applications, 2nd ed., Ch. 1 and sources/target.md §2(2)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The symmetric disjunction forgets orientation. SimpleGraph discards loops, which are impossible in both C6 models by inspection of the arc rules. This changes no tested adjacency."
+    },
+    {
+      "decl": "KGeodeticTuran.targetSize",
+      "discipline": "pure-math",
+      "canonical_reference": "Tuite, Erskine and Salia, Turán Problems for k-Geodetic Digraphs, arXiv:2102.04957v2 §2, Conjecture 10 and sources/target.md §2(3)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For n = kq + s the expression q² − (k+2)q + 2n equals q² + (k−2)q + 2s. The rearrangement avoids subtracting a potentially larger term in Nat."
+    },
+    {
+      "decl": "KGeodeticTuran.thresholdN",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §3, Theorem 1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The multiplier 100000 equals 10⁵ and the exponent applies only to k. The threshold is explicit and inclusive throughout C2–C5."
+    },
+    {
+      "decl": "KGeodeticTuran.G_kr",
+      "discipline": "pure-math",
+      "canonical_reference": "Tuite, Erskine and Salia, Turán Problems for k-Geodetic Digraphs, arXiv:2102.04957v2 §2, Definition 9 for divisible orders and sources/target.md §2(4)",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The arguments are r then k. In chain i+1, j increases as a natural number without wraparound. Exactly the final vertices jump to the starts of every other chain."
+    },
+    {
+      "decl": "KGeodeticTuran.B_krt",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §2(5) and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Index i represents chain i+1. The extra vertex closes chain one. Its penultimate vertex sends to starts 2 through t+1, and the extra vertex to the remaining starts and start one. Other chains jump to all different starts."
+    },
+    {
+      "decl": "KGeodeticTuran.C_kr",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §2(5) and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Relative to B at t=0, the exit to chain two moves to the penultimate vertex of chain one. The return from chain two moves to position 1 of chain one. Both old arcs are excluded."
+    },
+    {
+      "decl": "KGeodeticTuran.D_kr",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §2(5) and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Among distinct chains the test that both indices are below two removes exactly the two directed jumps between chains one and two. The extra vertex receives from both ends and sends to both starts."
+    },
+    {
+      "decl": "KGeodeticTuran.A_2r",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §2(5) and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The induced graph on ordinary vertices is G_kr r 2. The only new arcs go from position 0 of chain one to w and from w to position 1 of chain two."
+    },
+    {
+      "decl": "KGeodeticTuran.ExtremalIdx",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §3, Theorem 2 and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The disjoint summands contribute r direct B choices, r−2 internal converses and two Boolean choices. Their sum is 2r in the range used."
+    },
+    {
+      "decl": "KGeodeticTuran.extremalDigraph",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §3, Theorem 2 and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Direct indices preserve t. The reverse branch adds one before reversal, including both interior limits and omitting both self-converse endpoints. False gives C and true gives D."
+    },
+    {
+      "decl": "KGeodeticTuran.extremalDigraph2",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §3, Theorem 2 and sources/proof.md §5",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The some branch retains the whole list at k=2. The none index adds exactly A. This optional index is separate from the optional vertex of each model."
+    },
+    {
+      "decl": "KGeodeticTuran.VertH",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §2(6) and sources/proof.md §6",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Six distinct hubs and three disjoint sets of k−2 internal vertices give 3k vertices. The second coordinate j names position j+1 on its path."
+    },
+    {
+      "decl": "KGeodeticTuran.H_k",
+      "discipline": "pure-math",
+      "canonical_reference": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs, sources/target.md §2(6) and sources/proof.md §6",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Hubs 0,1 each send to 3,4 and hub 2 sends to 5,1. Paths from 3,4,5 end at 5,2,0 respectively after k−1 arcs. Only consecutive positions on the same path are joined internally."
+    }
+  ]
+}

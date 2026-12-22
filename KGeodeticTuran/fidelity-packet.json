@@ -1,0 +1,406 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.A_2r",
+      "type": "(r : ℕ) → KGeodeticTuran.Digraph (Option (Fin r × Fin 2))",
+      "value": "fun (r : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin 2)) =>\n      match x, x_1 with\n      | some u, some v => (KGeodeticTuran.G_kr r 2).adj u v\n      | some (i, j), none => ↑i = 0 ∧ ↑j = 0\n      | none, some (i', j') => ↑i' = 1 ∧ ↑j' = 1\n      | none, none => False }",
+      "value_typed": "fun (r : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin 2)) =>\n      match x, x_1 with\n      | some u, some v => (KGeodeticTuran.G_kr r 2).adj u v\n      | some (i, j), none => (↑i : ℕ) = 0 ∧ (↑j : ℕ) = 0\n      | none, some (i', j') => (↑i' : ℕ) = 1 ∧ (↑j' : ℕ) = 1\n      | none, none => False }"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.B_krt",
+      "type": "(k r : ℕ) → ℕ → KGeodeticTuran.Digraph (Option (Fin r × Fin k))",
+      "value": "fun (k r t : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin k)) =>\n      match x, x_1 with\n      | some (i, j), some (i', j') =>\n        i = i' ∧ ↑j' = ↑j + 1 ∨ i ≠ i' ∧ ↑j + 1 = k ∧ ↑j' = 0 ∧ (↑i ≠ 0 ∨ 1 ≤ ↑i' ∧ ↑i' ≤ t)\n      | some (i, j), none => ↑i = 0 ∧ ↑j + 1 = k\n      | none, some (i', j') => ↑j' = 0 ∧ (↑i' = 0 ∨ t < ↑i')\n      | none, none => False }",
+      "value_typed": "fun (k r t : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin k)) =>\n      match x, x_1 with\n      | some (i, j), some (i', j') =>\n        i = i' ∧ (↑j' : ℕ) = (↑j : ℕ) + 1 ∨\n          i ≠ i' ∧ (↑j : ℕ) + 1 = k ∧ (↑j' : ℕ) = 0 ∧ ((↑i : ℕ) ≠ 0 ∨ 1 ≤ (↑i' : ℕ) ∧ (↑i' : ℕ) ≤ t)\n      | some (i, j), none => (↑i : ℕ) = 0 ∧ (↑j : ℕ) + 1 = k\n      | none, some (i', j') => (↑j' : ℕ) = 0 ∧ ((↑i' : ℕ) = 0 ∨ t < (↑i' : ℕ))\n      | none, none => False }"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.C_kr",
+      "type": "(k r : ℕ) → KGeodeticTuran.Digraph (Option (Fin r × Fin k))",
+      "value": "fun (k r : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin k)) =>\n      match x, x_1 with\n      | some (i, j), some (i', j') =>\n        i = i' ∧ ↑j' = ↑j + 1 ∨\n          ↑i = 0 ∧ ↑i' = 1 ∧ ↑j + 1 = k ∧ ↑j' = 0 ∨\n            ↑i = 1 ∧ ↑i' = 0 ∧ ↑j + 1 = k ∧ ↑j' = 1 ∨ i ≠ i' ∧ ↑i ≠ 0 ∧ ¬(↑i = 1 ∧ ↑i' = 0) ∧ ↑j + 1 = k ∧ ↑j' = 0\n      | some (i, j), none => ↑i = 0 ∧ ↑j + 1 = k\n      | none, some (i', j') => ↑j' = 0 ∧ ↑i' ≠ 1\n      | none, none => False }",
+      "value_typed": "fun (k r : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin k)) =>\n      match x, x_1 with\n      | some (i, j), some (i', j') =>\n        i = i' ∧ (↑j' : ℕ) = (↑j : ℕ) + 1 ∨\n          (↑i : ℕ) = 0 ∧ (↑i' : ℕ) = 1 ∧ (↑j : ℕ) + 1 = k ∧ (↑j' : ℕ) = 0 ∨\n            (↑i : ℕ) = 1 ∧ (↑i' : ℕ) = 0 ∧ (↑j : ℕ) + 1 = k ∧ (↑j' : ℕ) = 1 ∨\n              i ≠ i' ∧ (↑i : ℕ) ≠ 0 ∧ ¬((↑i : ℕ) = 1 ∧ (↑i' : ℕ) = 0) ∧ (↑j : ℕ) + 1 = k ∧ (↑j' : ℕ) = 0\n      | some (i, j), none => (↑i : ℕ) = 0 ∧ (↑j : ℕ) + 1 = k\n      | none, some (i', j') => (↑j' : ℕ) = 0 ∧ (↑i' : ℕ) ≠ 1\n      | none, none => False }"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.D_kr",
+      "type": "(k r : ℕ) → KGeodeticTuran.Digraph (Option (Fin r × Fin k))",
+      "value": "fun (k r : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin k)) =>\n      match x, x_1 with\n      | some (i, j), some (i', j') => i = i' ∧ ↑j' = ↑j + 1 ∨ i ≠ i' ∧ ¬(↑i < 2 ∧ ↑i' < 2) ∧ ↑j + 1 = k ∧ ↑j' = 0\n      | some (i, j), none => ↑i < 2 ∧ ↑j + 1 = k\n      | none, some (i', j') => ↑i' < 2 ∧ ↑j' = 0\n      | none, none => False }",
+      "value_typed": "fun (k r : ℕ) =>\n  {\n    adj := fun (x x_1 : Option (Fin r × Fin k)) =>\n      match x, x_1 with\n      | some (i, j), some (i', j') =>\n        i = i' ∧ (↑j' : ℕ) = (↑j : ℕ) + 1 ∨ i ≠ i' ∧ ¬((↑i : ℕ) < 2 ∧ (↑i' : ℕ) < 2) ∧ (↑j : ℕ) + 1 = k ∧ (↑j' : ℕ) = 0\n      | some (i, j), none => (↑i : ℕ) < 2 ∧ (↑j : ℕ) + 1 = k\n      | none, some (i', j') => (↑i' : ℕ) < 2 ∧ (↑j' : ℕ) = 0\n      | none, none => False }"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "adj",
+              "type": "V → V → Prop"
+            }
+          ],
+          "name": "KGeodeticTuran.Digraph.mk",
+          "type": "{V : Type} → (V → V → Prop) → KGeodeticTuran.Digraph V"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "adj",
+          "projection": "KGeodeticTuran.Digraph.adj",
+          "type": "V → V → Prop"
+        }
+      ],
+      "kind": "structure",
+      "name": "KGeodeticTuran.Digraph",
+      "type": "Type → Type"
+    },
+    {
+      "equations": [
+        {
+          "name": "KGeodeticTuran.Digraph.IsHamiltonian.eq_1",
+          "statement": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), G.IsHamiltonian = ∃ (hpos : 0 < Fintype.card V) (e : Fin (Fintype.card V) ≃ V), ∀ (i : Fin (Fintype.card V)), G.adj ((e : Fin (Fintype.card V) → V) i) ((e : Fin (Fintype.card V) → V) ⟨((↑i : ℕ) + 1) % Fintype.card V, ⋯⟩)"
+        }
+      ],
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.IsHamiltonian",
+      "type": "{V : Type} → [Fintype V] → KGeodeticTuran.Digraph V → Prop",
+      "value": "fun {V : Type} [Fintype V] (G : KGeodeticTuran.Digraph V) =>\n  ∃ (hpos : 0 < Fintype.card V) (e : Fin (Fintype.card V) ≃ V),\n    ∀ (i : Fin (Fintype.card V)), G.adj (e i) (e ⟨(↑i + 1) % Fintype.card V, ⋯⟩)",
+      "value_typed": "fun {V : Type} [Fintype V] (G : KGeodeticTuran.Digraph V) =>\n  ∃ (hpos : 0 < Fintype.card V) (e : Fin (Fintype.card V) ≃ V),\n    ∀ (i : Fin (Fintype.card V)),\n      G.adj ((e : Fin (Fintype.card V) → V) i) ((e : Fin (Fintype.card V) → V) ⟨((↑i : ℕ) + 1) % Fintype.card V, ⋯⟩)"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.IsKGeodetic",
+      "type": "{V : Type} → KGeodeticTuran.Digraph V → ℕ → Prop",
+      "value": "fun {V : Type} (G : KGeodeticTuran.Digraph V) (k : ℕ) =>\n  ∀ (u v : V) (w₁ w₂ : G.Walk u v), w₁.length ≤ k → w₂.length ≤ k → w₁ = w₂"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "toEquiv",
+              "type": "V ≃ W"
+            },
+            {
+              "binder": "explicit",
+              "name": "map_adj_iff",
+              "type": "∀ (u v : V), G.adj u v ↔ H.adj (toEquiv u) (toEquiv v)",
+              "type_typed": "∀ (u v : V), G.adj u v ↔ H.adj ((toEquiv : V → W) u) ((toEquiv : V → W) v)"
+            }
+          ],
+          "name": "KGeodeticTuran.Digraph.Iso.mk",
+          "type": "{V W : Type} →\n  {G : KGeodeticTuran.Digraph V} →\n    {H : KGeodeticTuran.Digraph W} →\n      (toEquiv : V ≃ W) → (∀ (u v : V), G.adj u v ↔ H.adj (toEquiv u) (toEquiv v)) → G.Iso H"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "toEquiv",
+          "projection": "KGeodeticTuran.Digraph.Iso.toEquiv",
+          "type": "V ≃ W"
+        },
+        {
+          "binder": "explicit",
+          "name": "map_adj_iff",
+          "projection": "KGeodeticTuran.Digraph.Iso.map_adj_iff",
+          "type": "∀ (u v : V), G.adj u v ↔ H.adj (toEquiv u) (toEquiv v)",
+          "type_typed": "∀ (u v : V), G.adj u v ↔ H.adj ((toEquiv : V → W) u) ((toEquiv : V → W) v)"
+        }
+      ],
+      "kind": "structure",
+      "name": "KGeodeticTuran.Digraph.Iso",
+      "type": "{V W : Type} → KGeodeticTuran.Digraph V → KGeodeticTuran.Digraph W → Type"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.NoSourceNoSink",
+      "type": "{V : Type} → KGeodeticTuran.Digraph V → Prop",
+      "value": "fun {V : Type} (G : KGeodeticTuran.Digraph V) => (∀ (u : V), ∃ (v : V), G.adj u v) ∧ ∀ (v : V), ∃ (u : V), G.adj u v"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.StronglyConnected",
+      "type": "{V : Type} → KGeodeticTuran.Digraph V → Prop",
+      "value": "fun {V : Type} (G : KGeodeticTuran.Digraph V) => ∀ (u v : V), Nonempty (G.Walk u v)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "implicit",
+              "name": "u",
+              "type": "V"
+            }
+          ],
+          "name": "KGeodeticTuran.Digraph.Walk.nil",
+          "type": "{V : Type} → {G : KGeodeticTuran.Digraph V} → {u : V} → G.Walk u u"
+        },
+        {
+          "arguments": [
+            {
+              "binder": "implicit",
+              "name": "u",
+              "type": "V"
+            },
+            {
+              "binder": "implicit",
+              "name": "v",
+              "type": "V"
+            },
+            {
+              "binder": "implicit",
+              "name": "w",
+              "type": "V"
+            },
+            {
+              "binder": "explicit",
+              "name": "h",
+              "type": "G.adj u v"
+            },
+            {
+              "binder": "explicit",
+              "name": "p",
+              "type": "G.Walk v w"
+            }
+          ],
+          "name": "KGeodeticTuran.Digraph.Walk.cons",
+          "type": "{V : Type} → {G : KGeodeticTuran.Digraph V} → {u v w : V} → G.adj u v → G.Walk v w → G.Walk u w"
+        }
+      ],
+      "kind": "inductive",
+      "name": "KGeodeticTuran.Digraph.Walk",
+      "type": "{V : Type} → KGeodeticTuran.Digraph V → V → V → Type"
+    },
+    {
+      "equations": [
+        {
+          "name": "KGeodeticTuran.Digraph.Walk.length.eq_1",
+          "statement": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} (x : V), KGeodeticTuran.Digraph.Walk.nil.length = 0"
+        },
+        {
+          "name": "KGeodeticTuran.Digraph.Walk.length.eq_2",
+          "statement": "∀ {V : Type} {G : KGeodeticTuran.Digraph V} (x x_1 v : V) (h : G.adj x v) (p : G.Walk v x_1), (KGeodeticTuran.Digraph.Walk.cons h p).length = p.length + 1"
+        }
+      ],
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.Walk.length",
+      "type": "{V : Type} → {G : KGeodeticTuran.Digraph V} → {u v : V} → G.Walk u v → ℕ",
+      "value": "fun {V : Type} {G : KGeodeticTuran.Digraph V} (x x_1 : V) (x_2 : G.Walk x x_1) =>\n  KGeodeticTuran.Digraph.Walk.brecOn x_2 KGeodeticTuran.Digraph.Walk.length._f"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.edgeCount",
+      "type": "{V : Type} → [Fintype V] → KGeodeticTuran.Digraph V → ℕ",
+      "value": "fun {V : Type} [Fintype V] (G : KGeodeticTuran.Digraph V) => {p : V × V | G.adj p.1 p.2}.card"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.rev",
+      "type": "{V : Type} → KGeodeticTuran.Digraph V → KGeodeticTuran.Digraph V",
+      "value": "fun {V : Type} (G : KGeodeticTuran.Digraph V) => { adj := fun (u v : V) => G.adj v u }"
+    },
+    {
+      "equations": [
+        {
+          "name": "KGeodeticTuran.Digraph.underlying.eq_1",
+          "statement": "∀ {V : Type} (G : KGeodeticTuran.Digraph V), G.underlying = { Adj := fun (u v : V) => u ≠ v ∧ (G.adj u v ∨ G.adj v u), symm := ⋯, loopless := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "KGeodeticTuran.Digraph.underlying",
+      "type": "{V : Type} → KGeodeticTuran.Digraph V → SimpleGraph V",
+      "value": "fun {V : Type} (G : KGeodeticTuran.Digraph V) =>\n  { Adj := fun (u v : V) => u ≠ v ∧ (G.adj u v ∨ G.adj v u), symm := ⋯, loopless := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.ExtremalIdx",
+      "type": "ℕ → Type",
+      "value": "fun (r : ℕ) => (Fin r ⊕ Fin (r - 2)) ⊕ Bool"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.G_kr",
+      "type": "(r k : ℕ) → KGeodeticTuran.Digraph (Fin r × Fin k)",
+      "value": "fun (r k : ℕ) =>\n  { adj := fun (u v : Fin r × Fin k) => u.1 = v.1 ∧ ↑v.2 = ↑u.2 + 1 ∨ u.1 ≠ v.1 ∧ ↑u.2 + 1 = k ∧ ↑v.2 = 0 }",
+      "value_typed": "fun (r k : ℕ) =>\n  {\n    adj := fun (u v : Fin r × Fin k) =>\n      u.1 = v.1 ∧ (↑v.2 : ℕ) = (↑u.2 : ℕ) + 1 ∨ u.1 ≠ v.1 ∧ (↑u.2 : ℕ) + 1 = k ∧ (↑v.2 : ℕ) = 0 }"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.H_k",
+      "type": "(k : ℕ) → KGeodeticTuran.Digraph (KGeodeticTuran.VertH k)",
+      "value": "fun (k : ℕ) =>\n  {\n    adj := fun (x x_1 : KGeodeticTuran.VertH k) =>\n      match x, x_1 with\n      | Sum.inl u, Sum.inl v =>\n        ↑u = 0 ∧ ↑v = 3 ∨ ↑u = 0 ∧ ↑v = 4 ∨ ↑u = 1 ∧ ↑v = 3 ∨ ↑u = 1 ∧ ↑v = 4 ∨ ↑u = 2 ∧ ↑v = 5 ∨ ↑u = 2 ∧ ↑v = 1\n      | Sum.inl u, Sum.inr (c, j) => ↑j = 0 ∧ (↑u = 3 ∧ ↑c = 0 ∨ ↑u = 4 ∧ ↑c = 1 ∨ ↑u = 5 ∧ ↑c = 2)\n      | Sum.inr (c, j), Sum.inr (c', j') => c = c' ∧ ↑j' = ↑j + 1\n      | Sum.inr (c, j), Sum.inl v => ↑j + 1 = k - 2 ∧ (↑c = 0 ∧ ↑v = 5 ∨ ↑c = 1 ∧ ↑v = 2 ∨ ↑c = 2 ∧ ↑v = 0) }",
+      "value_typed": "fun (k : ℕ) =>\n  {\n    adj := fun (x x_1 : KGeodeticTuran.VertH k) =>\n      match x, x_1 with\n      | Sum.inl u, Sum.inl v =>\n        (↑u : ℕ) = 0 ∧ (↑v : ℕ) = 3 ∨\n          (↑u : ℕ) = 0 ∧ (↑v : ℕ) = 4 ∨\n            (↑u : ℕ) = 1 ∧ (↑v : ℕ) = 3 ∨\n              (↑u : ℕ) = 1 ∧ (↑v : ℕ) = 4 ∨ (↑u : ℕ) = 2 ∧ (↑v : ℕ) = 5 ∨ (↑u : ℕ) = 2 ∧ (↑v : ℕ) = 1\n      | Sum.inl u, Sum.inr (c, j) =>\n        (↑j : ℕ) = 0 ∧ ((↑u : ℕ) = 3 ∧ (↑c : ℕ) = 0 ∨ (↑u : ℕ) = 4 ∧ (↑c : ℕ) = 1 ∨ (↑u : ℕ) = 5 ∧ (↑c : ℕ) = 2)\n      | Sum.inr (c, j), Sum.inr (c', j') => c = c' ∧ (↑j' : ℕ) = (↑j : ℕ) + 1\n      | Sum.inr (c, j), Sum.inl v =>\n        (↑j : ℕ) + 1 = k - 2 ∧\n          ((↑c : ℕ) = 0 ∧ (↑v : ℕ) = 5 ∨ (↑c : ℕ) = 1 ∧ (↑v : ℕ) = 2 ∨ (↑c : ℕ) = 2 ∧ (↑v : ℕ) = 0) }"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.VertH",
+      "type": "ℕ → Type",
+      "value": "fun (k : ℕ) => Fin 6 ⊕ Fin 3 × Fin (k - 2)"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.extremalDigraph",
+      "type": "(k r : ℕ) → KGeodeticTuran.ExtremalIdx r → KGeodeticTuran.Digraph (Option (Fin r × Fin k))",
+      "value": "fun (k r : ℕ) (x : KGeodeticTuran.ExtremalIdx r) =>\n  match x with\n  | Sum.inl (Sum.inl t) => KGeodeticTuran.B_krt k r ↑t\n  | Sum.inl (Sum.inr t) => (KGeodeticTuran.B_krt k r (↑t + 1)).rev\n  | Sum.inr false => KGeodeticTuran.C_kr k r\n  | Sum.inr true => KGeodeticTuran.D_kr k r",
+      "value_typed": "fun (k r : ℕ) (x : KGeodeticTuran.ExtremalIdx r) =>\n  match x with\n  | Sum.inl (Sum.inl t) => KGeodeticTuran.B_krt k r (↑t : ℕ)\n  | Sum.inl (Sum.inr t) => (KGeodeticTuran.B_krt k r ((↑t : ℕ) + 1)).rev\n  | Sum.inr false => KGeodeticTuran.C_kr k r\n  | Sum.inr true => KGeodeticTuran.D_kr k r"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.extremalDigraph2",
+      "type": "(r : ℕ) → Option (KGeodeticTuran.ExtremalIdx r) → KGeodeticTuran.Digraph (Option (Fin r × Fin 2))",
+      "value": "fun (r : ℕ) (x : Option (KGeodeticTuran.ExtremalIdx r)) =>\n  match x with\n  | some idx => KGeodeticTuran.extremalDigraph 2 r idx\n  | none => KGeodeticTuran.A_2r r"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.targetSize",
+      "type": "ℕ → ℕ → ℕ",
+      "value": "fun (n k : ℕ) => (n / k) ^ 2 + (k - 2) * (n / k) + 2 * (n % k)"
+    },
+    {
+      "kind": "def",
+      "name": "KGeodeticTuran.thresholdN",
+      "type": "ℕ → ℕ",
+      "value": "fun (k : ℕ) => 100000 * k ^ 23"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "KGeodeticTuran.Digraph.IsHamiltonian",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "KGeodeticTuran.ExtremalIdx",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.H_k",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.VertH",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.extremalDigraph",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "KGeodeticTuran.linear_error_upper_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "KGeodeticTuran.non_uniqueness_three_k",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "KGeodeticTuran.targetSize",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "KGeodeticTuran.targetSize",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "KGeodeticTuran.targetSize",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "KGeodeticTuran.classification_kr_plus_one_eq_two",
+      "statement": "∀ {r : ℕ}, KGeodeticTuran.thresholdN 2 ≤ 2 * r + 1 → Fintype.card (Option (KGeodeticTuran.ExtremalIdx r)) = 2 * r + 1 ∧ (∀ (idx : Option (KGeodeticTuran.ExtremalIdx r)), Fintype.card (Option (Fin r × Fin 2)) = 2 * r + 1 ∧ (KGeodeticTuran.extremalDigraph2 r idx).edgeCount = KGeodeticTuran.targetSize (2 * r + 1) 2 ∧ (KGeodeticTuran.extremalDigraph2 r idx).StronglyConnected ∧ (KGeodeticTuran.extremalDigraph2 r idx).IsKGeodetic 2) ∧ (∀ (idx₁ idx₂ : Option (KGeodeticTuran.ExtremalIdx r)), idx₁ ≠ idx₂ → IsEmpty ((KGeodeticTuran.extremalDigraph2 r idx₁).Iso (KGeodeticTuran.extremalDigraph2 r idx₂))) ∧ (Nonempty ((KGeodeticTuran.B_krt 2 r 0).Iso (KGeodeticTuran.B_krt 2 r 0).rev) ∧ Nonempty ((KGeodeticTuran.B_krt 2 r (r - 1)).Iso (KGeodeticTuran.B_krt 2 r (r - 1)).rev) ∧ Nonempty ((KGeodeticTuran.C_kr 2 r).Iso (KGeodeticTuran.C_kr 2 r).rev) ∧ Nonempty ((KGeodeticTuran.D_kr 2 r).Iso (KGeodeticTuran.D_kr 2 r).rev) ∧ Nonempty ((KGeodeticTuran.A_2r r).Iso (KGeodeticTuran.A_2r r).rev)) ∧ ∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Fintype.card V = 2 * r + 1 → G.IsKGeodetic 2 → G.NoSourceNoSink → G.edgeCount = KGeodeticTuran.targetSize (2 * r + 1) 2 → ∃! idx : Option (KGeodeticTuran.ExtremalIdx r), Nonempty (G.Iso (KGeodeticTuran.extremalDigraph2 r idx))",
+      "statement_sha256": "a6113d6b0bf966ac2a7677dd6c153007eb59ce79720b45438d88d611bcee4849"
+    },
+    {
+      "name": "KGeodeticTuran.classification_kr_plus_one_ge_three",
+      "statement": "∀ {k r : ℕ}, 3 ≤ k → KGeodeticTuran.thresholdN k ≤ k * r + 1 → Fintype.card (KGeodeticTuran.ExtremalIdx r) = 2 * r ∧ (∀ (idx : KGeodeticTuran.ExtremalIdx r), Fintype.card (Option (Fin r × Fin k)) = k * r + 1 ∧ (KGeodeticTuran.extremalDigraph k r idx).edgeCount = KGeodeticTuran.targetSize (k * r + 1) k ∧ (KGeodeticTuran.extremalDigraph k r idx).StronglyConnected ∧ (KGeodeticTuran.extremalDigraph k r idx).IsKGeodetic k) ∧ (∀ (idx₁ idx₂ : KGeodeticTuran.ExtremalIdx r), idx₁ ≠ idx₂ → IsEmpty ((KGeodeticTuran.extremalDigraph k r idx₁).Iso (KGeodeticTuran.extremalDigraph k r idx₂))) ∧ (Nonempty ((KGeodeticTuran.B_krt k r 0).Iso (KGeodeticTuran.B_krt k r 0).rev) ∧ Nonempty ((KGeodeticTuran.B_krt k r (r - 1)).Iso (KGeodeticTuran.B_krt k r (r - 1)).rev) ∧ Nonempty ((KGeodeticTuran.C_kr k r).Iso (KGeodeticTuran.C_kr k r).rev) ∧ Nonempty ((KGeodeticTuran.D_kr k r).Iso (KGeodeticTuran.D_kr k r).rev)) ∧ ∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Fintype.card V = k * r + 1 → G.IsKGeodetic k → G.NoSourceNoSink → G.edgeCount = KGeodeticTuran.targetSize (k * r + 1) k → ∃! idx : KGeodeticTuran.ExtremalIdx r, Nonempty (G.Iso (KGeodeticTuran.extremalDigraph k r idx))",
+      "statement_sha256": "5e896f35526df73a00474d5ae2b0241c6891381a2255a6a81fa324dd561b4b64"
+    },
+    {
+      "name": "KGeodeticTuran.extremal_size_exact",
+      "statement": "∀ {k n : ℕ}, 2 ≤ k → KGeodeticTuran.thresholdN k ≤ n → (∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V), Fintype.card V = n → G.IsKGeodetic k → G.NoSourceNoSink → G.edgeCount ≤ KGeodeticTuran.targetSize n k) ∧ ∃ (G : KGeodeticTuran.Digraph (Fin n)), G.IsKGeodetic k ∧ G.StronglyConnected ∧ G.edgeCount = KGeodeticTuran.targetSize n k",
+      "statement_sha256": "155aeb2b6a7f10f2fb69e2b71b8ac162c5edbea0864c3c58b325b9db87ee7963"
+    },
+    {
+      "name": "KGeodeticTuran.extremal_strongly_connected_and_div_unique",
+      "statement": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : ℕ}, 2 ≤ k → KGeodeticTuran.thresholdN k ≤ Fintype.card V → G.IsKGeodetic k → G.NoSourceNoSink → G.edgeCount = KGeodeticTuran.targetSize (Fintype.card V) k → G.StronglyConnected ∧ (k ∣ Fintype.card V → Nonempty (G.Iso (KGeodeticTuran.G_kr (Fintype.card V / k) k)))",
+      "statement_sha256": "140e38fae5399cda25339d9a36a1faf0f1b3c73b823db91f2468c3adf463df52"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "KGeodeticTuran.linear_error_upper_bound",
+      "statement": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : ℕ}, 2 ≤ k → 1 ≤ Fintype.card V → G.IsKGeodetic k → G.NoSourceNoSink → ↑G.edgeCount ≤ ↑(Fintype.card V) ^ 2 / ↑k ^ 2 + ↑k ^ 4 * ↑(Fintype.card V)",
+      "statement_sha256": "50dc0703f748e87887174da120fe6c6ccf9137b8bd9784bd4e5cbdeb2c4c8c29",
+      "statement_typed": "∀ {V : Type} [inst : Fintype V] (G : KGeodeticTuran.Digraph V) {k : ℕ}, 2 ≤ k → 1 ≤ Fintype.card V → G.IsKGeodetic k → G.NoSourceNoSink → (↑G.edgeCount : ℝ) ≤ (↑(Fintype.card V) : ℝ) ^ 2 / (↑k : ℝ) ^ 2 + (↑k : ℝ) ^ 4 * (↑(Fintype.card V) : ℝ)"
+    },
+    {
+      "name": "KGeodeticTuran.non_uniqueness_three_k",
+      "statement": "∀ {k : ℕ}, 3 ≤ k → Fintype.card (KGeodeticTuran.VertH k) = 3 * k ∧ (KGeodeticTuran.H_k k).edgeCount = 3 * k + 3 ∧ (KGeodeticTuran.H_k k).edgeCount = (KGeodeticTuran.G_kr 3 k).edgeCount ∧ (KGeodeticTuran.H_k k).edgeCount = KGeodeticTuran.targetSize (3 * k) k ∧ (KGeodeticTuran.H_k k).IsHamiltonian ∧ (KGeodeticTuran.H_k k).StronglyConnected ∧ (KGeodeticTuran.H_k k).IsKGeodetic k ∧ (¬∃ (e : KGeodeticTuran.VertH k ≃ Fin 3 × Fin k), ∀ (u v : KGeodeticTuran.VertH k), (KGeodeticTuran.H_k k).underlying.Adj u v ↔ (KGeodeticTuran.G_kr 3 k).underlying.Adj (e u) (e v)) ∧ IsEmpty ((KGeodeticTuran.H_k k).Iso (KGeodeticTuran.G_kr 3 k))",
+      "statement_sha256": "c5973b47253526cca1f81f3fab4d519110fe961e675eb74305609fbbe5fabd9b",
+      "statement_typed": "∀ {k : ℕ}, 3 ≤ k → Fintype.card (KGeodeticTuran.VertH k) = 3 * k ∧ (KGeodeticTuran.H_k k).edgeCount = 3 * k + 3 ∧ (KGeodeticTuran.H_k k).edgeCount = (KGeodeticTuran.G_kr 3 k).edgeCount ∧ (KGeodeticTuran.H_k k).edgeCount = KGeodeticTuran.targetSize (3 * k) k ∧ (KGeodeticTuran.H_k k).IsHamiltonian ∧ (KGeodeticTuran.H_k k).StronglyConnected ∧ (KGeodeticTuran.H_k k).IsKGeodetic k ∧ (¬∃ (e : KGeodeticTuran.VertH k ≃ Fin 3 × Fin k), ∀ (u v : KGeodeticTuran.VertH k), (KGeodeticTuran.H_k k).underlying.Adj u v ↔ (KGeodeticTuran.G_kr 3 k).underlying.Adj ((e : KGeodeticTuran.VertH k → Fin 3 × Fin k) u) ((e : KGeodeticTuran.VertH k → Fin 3 × Fin k) v)) ∧ IsEmpty ((KGeodeticTuran.H_k k).Iso (KGeodeticTuran.G_kr 3 k))"
+    }
+  ]
+}

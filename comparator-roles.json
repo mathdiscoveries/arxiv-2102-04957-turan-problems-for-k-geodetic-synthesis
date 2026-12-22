@@ -1,0 +1,16 @@
+{
+  "schema": "comparator-roles/1",
+  "comparator": "comparator.json",
+  "roles_doc": {
+    "core": "main theorem resolving the extremal size, automatic strong connectivity and k | n uniqueness, exact n = kr + 1 classification, or n = 3k non-uniqueness for k-geodetic digraphs",
+    "supporting": "supporting main theorem proving the universal linear-error upper bound n^2/k^2 + k^4 n"
+  },
+  "roles": {
+    "KGeodeticTuran.linear_error_upper_bound": "supporting",
+    "KGeodeticTuran.extremal_size_exact": "core",
+    "KGeodeticTuran.extremal_strongly_connected_and_div_unique": "core",
+    "KGeodeticTuran.classification_kr_plus_one_ge_three": "core",
+    "KGeodeticTuran.classification_kr_plus_one_eq_two": "core",
+    "KGeodeticTuran.non_uniqueness_three_k": "core"
+  }
+}
