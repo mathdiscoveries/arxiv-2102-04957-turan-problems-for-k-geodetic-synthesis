@@ -1,0 +1,511 @@
+{
+  "checks": [
+    {
+      "detail": "Exact integer/Fraction checks for 2 <= k <= 500",
+      "name": "inequalities_2_to_500",
+      "ok": true
+    },
+    {
+      "detail": "H_k Hamiltonian, k-geodetic, and C_4 vs C_6 separation for 3 <= k <= 20",
+      "name": "hk_3_to_20",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "ineq_k_max",
+      "note": "input_param: Upper k bound for exact Theorem 1 inequality verification",
+      "raw": "500"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "a0_k2": {
+      "auxiliary": false,
+      "key": "a0_k2",
+      "note": "Threshold constant A_0 at k=2",
+      "ratio": null,
+      "raw": "196",
+      "tex": "196",
+      "word": "one hundred ninety-six"
+    },
+    "a0_k3": {
+      "auxiliary": false,
+      "key": "a0_k3",
+      "note": "Threshold constant A_0 at k=3",
+      "ratio": null,
+      "raw": "729",
+      "tex": "729",
+      "word": "seven hundred twenty-nine"
+    },
+    "a0_k4": {
+      "auxiliary": false,
+      "key": "a0_k4",
+      "note": "Threshold constant A_0 at k=4",
+      "ratio": null,
+      "raw": "1936",
+      "tex": "1936",
+      "word": "one thousand nine hundred thirty-six"
+    },
+    "a0_k5": {
+      "auxiliary": false,
+      "key": "a0_k5",
+      "note": "Threshold constant A_0 at k=5",
+      "ratio": null,
+      "raw": "4225",
+      "tex": "4225",
+      "word": "four thousand two hundred twenty-five"
+    },
+    "a0_k6": {
+      "auxiliary": false,
+      "key": "a0_k6",
+      "note": "Threshold constant A_0 at k=6",
+      "ratio": null,
+      "raw": "8100",
+      "tex": "8100",
+      "word": "eight thousand one hundred"
+    },
+    "case2_tuples": {
+      "auxiliary": false,
+      "key": "case2_tuples",
+      "note": "Bounded Case-2 forbidden-arc tuples verified for 0 <= a0, b0 <= 12",
+      "ratio": null,
+      "raw": "6450",
+      "tex": "6450",
+      "word": "six thousand four hundred fifty"
+    },
+    "class_inv_graphs": {
+      "auxiliary": false,
+      "key": "class_inv_graphs",
+      "note": "Constructions with r >= 4 verified via Section 6 distinguishing invariant",
+      "ratio": null,
+      "raw": "285",
+      "tex": "285",
+      "word": "two hundred eighty-five"
+    },
+    "class_k2_graphs": {
+      "auxiliary": false,
+      "key": "class_k2_graphs",
+      "note": "Finite n = 2r + 1 listed constructions of size r^2 + 2 checked for k = 2, 4 <= r <= 8",
+      "ratio": null,
+      "raw": "65",
+      "tex": "65",
+      "word": "sixty-five"
+    },
+    "class_k3_graphs": {
+      "auxiliary": false,
+      "key": "class_k3_graphs",
+      "note": "Finite n = kr + 1 listed constructions of size f(kr + 1, k) checked for 3 <= k <= 7, 3 <= r <= 7",
+      "ratio": null,
+      "raw": "250",
+      "tex": "250",
+      "word": "two hundred fifty"
+    },
+    "class_total_graphs": {
+      "auxiliary": false,
+      "key": "class_total_graphs",
+      "note": "Total finite n = kr + 1 listed constructions of size f(kr + 1, k) checked",
+      "ratio": null,
+      "raw": "315",
+      "tex": "315",
+      "word": "three hundred fifteen"
+    },
+    "coboundary_gadgets": {
+      "auxiliary": false,
+      "key": "coboundary_gadgets",
+      "note": "Coboundary rank e - h and exchange descent gadgets (2 <= k <= 10, 1 <= h < k)",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "collision_k_count": {
+      "auxiliary": false,
+      "key": "collision_k_count",
+      "note": "Values 3 <= k <= 10 with explicit length-2 vs length-3 collision in A_{k;4}",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "d0_k2": {
+      "auxiliary": false,
+      "key": "d0_k2",
+      "note": "Threshold constant D_0 at k=2",
+      "ratio": null,
+      "raw": "199920",
+      "tex": "199{,}920",
+      "word": "one hundred ninety-nine thousand nine hundred twenty"
+    },
+    "d0_k3": {
+      "auxiliary": false,
+      "key": "d0_k3",
+      "note": "Threshold constant D_0 at k=3",
+      "ratio": null,
+      "raw": "7103376",
+      "tex": "7{,}103{,}376",
+      "word": null
+    },
+    "d0_k4": {
+      "auxiliary": false,
+      "key": "d0_k4",
+      "note": "Threshold constant D_0 at k=4",
+      "ratio": null,
+      "raw": "100013760",
+      "tex": "100{,}013{,}760",
+      "word": null
+    },
+    "d0_k5": {
+      "auxiliary": false,
+      "key": "d0_k5",
+      "note": "Threshold constant D_0 at k=5",
+      "ratio": null,
+      "raw": "812847750",
+      "tex": "812{,}847{,}750",
+      "word": null
+    },
+    "d0_k6": {
+      "auxiliary": false,
+      "key": "d0_k6",
+      "note": "Threshold constant D_0 at k=6",
+      "ratio": null,
+      "raw": "4599504000",
+      "tex": "4{,}599{,}504{,}000",
+      "word": null
+    },
+    "exchange_tuples": {
+      "auxiliary": false,
+      "key": "exchange_tuples",
+      "note": "Parametric low-point suffix-exchange tuples verified (2 <= k <= 8)",
+      "ratio": null,
+      "raw": "213444",
+      "tex": "213{,}444",
+      "word": "two hundred thirteen thousand four hundred forty-four"
+    },
+    "hk_k_count": {
+      "auxiliary": false,
+      "key": "hk_k_count",
+      "note": "Orders n = 3k (3 <= k <= 20) verified for H_k non-uniqueness",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "ineq_k_count": {
+      "auxiliary": false,
+      "key": "ineq_k_count",
+      "note": "Number of integer k values 2 <= k <= 500 verified",
+      "ratio": null,
+      "raw": "499",
+      "tex": "499",
+      "word": "four hundred ninety-nine"
+    },
+    "ineq_k_max": {
+      "auxiliary": false,
+      "key": "ineq_k_max",
+      "note": "input_param: Upper k bound for exact Theorem 1 inequality verification",
+      "ratio": null,
+      "raw": "500",
+      "tex": "500",
+      "word": "five hundred"
+    },
+    "j1_k2": {
+      "auxiliary": false,
+      "key": "j1_k2",
+      "note": "Threshold constant J_1 at k=2",
+      "ratio": null,
+      "raw": "13328",
+      "tex": "13{,}328",
+      "word": "thirteen thousand three hundred twenty-eight"
+    },
+    "j1_k3": {
+      "auxiliary": false,
+      "key": "j1_k3",
+      "note": "Threshold constant J_1 at k=3",
+      "ratio": null,
+      "raw": "253692",
+      "tex": "253{,}692",
+      "word": "two hundred fifty-three thousand six hundred ninety-two"
+    },
+    "j1_k4": {
+      "auxiliary": false,
+      "key": "j1_k4",
+      "note": "Threshold constant J_1 at k=4",
+      "ratio": null,
+      "raw": "2222528",
+      "tex": "2{,}222{,}528",
+      "word": null
+    },
+    "j1_k5": {
+      "auxiliary": false,
+      "key": "j1_k5",
+      "note": "Threshold constant J_1 at k=5",
+      "ratio": null,
+      "raw": "12315875",
+      "tex": "12{,}315{,}875",
+      "word": null
+    },
+    "j1_k6": {
+      "auxiliary": false,
+      "key": "j1_k6",
+      "note": "Threshold constant J_1 at k=6",
+      "ratio": null,
+      "raw": "50544000",
+      "tex": "50{,}544{,}000",
+      "word": null
+    },
+    "lb_triples": {
+      "auxiliary": false,
+      "key": "lb_triples",
+      "note": "Lower-bound (k, r, s) triples verified",
+      "ratio": null,
+      "raw": "402",
+      "tex": "402",
+      "word": "four hundred two"
+    },
+    "m1_k2": {
+      "auxiliary": false,
+      "key": "m1_k2",
+      "note": "Threshold constant M_1 at k=2",
+      "ratio": null,
+      "raw": "784",
+      "tex": "784",
+      "word": "seven hundred eighty-four"
+    },
+    "m1_k3": {
+      "auxiliary": false,
+      "key": "m1_k3",
+      "note": "Threshold constant M_1 at k=3",
+      "ratio": null,
+      "raw": "8748",
+      "tex": "8748",
+      "word": "eight thousand seven hundred forty-eight"
+    },
+    "m1_k4": {
+      "auxiliary": false,
+      "key": "m1_k4",
+      "note": "Threshold constant M_1 at k=4",
+      "ratio": null,
+      "raw": "54208",
+      "tex": "54{,}208",
+      "word": "fifty-four thousand two hundred eight"
+    },
+    "m1_k5": {
+      "auxiliary": false,
+      "key": "m1_k5",
+      "note": "Threshold constant M_1 at k=5",
+      "ratio": null,
+      "raw": "232375",
+      "tex": "232{,}375",
+      "word": "two hundred thirty-two thousand three hundred seventy-five"
+    },
+    "m1_k6": {
+      "auxiliary": false,
+      "key": "m1_k6",
+      "note": "Threshold constant M_1 at k=6",
+      "ratio": null,
+      "raw": "777600",
+      "tex": "777{,}600",
+      "word": "seven hundred seventy-seven thousand six hundred"
+    },
+    "ratio_ceil_k2": {
+      "auxiliary": false,
+      "key": "ratio_ceil_k2",
+      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=2",
+      "ratio": null,
+      "raw": "95292",
+      "tex": "95{,}292",
+      "word": "ninety-five thousand two hundred ninety-two"
+    },
+    "ratio_ceil_k3": {
+      "auxiliary": false,
+      "key": "ratio_ceil_k3",
+      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=3",
+      "ratio": null,
+      "raw": "36178",
+      "tex": "36{,}178",
+      "word": "thirty-six thousand one hundred seventy-eight"
+    },
+    "ratio_ceil_k4": {
+      "auxiliary": false,
+      "key": "ratio_ceil_k4",
+      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=4",
+      "ratio": null,
+      "raw": "22744",
+      "tex": "22{,}744",
+      "word": "twenty-two thousand seven hundred forty-four"
+    },
+    "ratio_ceil_k5": {
+      "auxiliary": false,
+      "key": "ratio_ceil_k5",
+      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=5",
+      "ratio": null,
+      "raw": "17321",
+      "tex": "17{,}321",
+      "word": "seventeen thousand three hundred twenty-one"
+    },
+    "ratio_ceil_k6": {
+      "auxiliary": false,
+      "key": "ratio_ceil_k6",
+      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=6",
+      "ratio": null,
+      "raw": "14466",
+      "tex": "14{,}466",
+      "word": "fourteen thousand four hundred sixty-six"
+    },
+    "sc_tuples": {
+      "auxiliary": false,
+      "key": "sc_tuples",
+      "note": "Strong-connectivity position-inequality tuples verified (2 <= k <= 15)",
+      "ratio": null,
+      "raw": "38759",
+      "tex": "38{,}759",
+      "word": "thirty-eight thousand seven hundred fifty-nine"
+    },
+    "t1_int_k3": {
+      "auxiliary": false,
+      "key": "t1_int_k3",
+      "note": "Internal path vertices 3(k-2) in H_k at k=3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "t1_int_k4": {
+      "auxiliary": false,
+      "key": "t1_int_k4",
+      "note": "Internal path vertices 3(k-2) in H_k at k=4",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "t1_int_k5": {
+      "auxiliary": false,
+      "key": "t1_int_k5",
+      "note": "Internal path vertices 3(k-2) in H_k at k=5",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "t1_int_k6": {
+      "auxiliary": false,
+      "key": "t1_int_k6",
+      "note": "Internal path vertices 3(k-2) in H_k at k=6",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "t1_m_k3": {
+      "auxiliary": false,
+      "key": "t1_m_k3",
+      "note": "Table 1 size 3k + 3 at k=3",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "t1_m_k4": {
+      "auxiliary": false,
+      "key": "t1_m_k4",
+      "note": "Table 1 size 3k + 3 at k=4",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "t1_m_k5": {
+      "auxiliary": false,
+      "key": "t1_m_k5",
+      "note": "Table 1 size 3k + 3 at k=5",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "t1_m_k6": {
+      "auxiliary": false,
+      "key": "t1_m_k6",
+      "note": "Table 1 size 3k + 3 at k=6",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "t1_n_k3": {
+      "auxiliary": false,
+      "key": "t1_n_k3",
+      "note": "Table 1 n = 3k order at k=3",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "t1_n_k4": {
+      "auxiliary": false,
+      "key": "t1_n_k4",
+      "note": "Table 1 n = 3k order at k=4",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "t1_n_k5": {
+      "auxiliary": false,
+      "key": "t1_n_k5",
+      "note": "Table 1 n = 3k order at k=5",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "t1_n_k6": {
+      "auxiliary": false,
+      "key": "t1_n_k6",
+      "note": "Table 1 n = 3k order at k=6",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "t1_tree_a0_k3": {
+      "auxiliary": false,
+      "key": "t1_tree_a0_k3",
+      "note": "Depth-k walk tree size from a_0 in H_k at k=3",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "t1_tree_a0_k4": {
+      "auxiliary": false,
+      "key": "t1_tree_a0_k4",
+      "note": "Depth-k walk tree size from a_0 in H_k at k=4",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "t1_tree_a0_k5": {
+      "auxiliary": false,
+      "key": "t1_tree_a0_k5",
+      "note": "Depth-k walk tree size from a_0 in H_k at k=5",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "t1_tree_a0_k6": {
+      "auxiliary": false,
+      "key": "t1_tree_a0_k6",
+      "note": "Depth-k walk tree size from a_0 in H_k at k=6",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    }
+  }
+}
