@@ -6,7 +6,7 @@
       "ok": true
     },
     {
-      "detail": "H_k Hamiltonian, k-geodetic, and C_4 vs C_6 separation for 3 <= k <= 20",
+      "detail": "H_k Hamiltonian, k-geodetic, and with a C_4 on its six degree-three vertices, G(3k, k) with none, for 3 <= k <= 20",
       "name": "hk_3_to_20",
       "ok": true
     }
@@ -312,7 +312,7 @@
     "ratio_ceil_k2": {
       "auxiliary": false,
       "key": "ratio_ceil_k2",
-      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=2",
+      "note": "Ceiling of the left side of Section 4, equation (7), divided by k^22, at k=2",
       "ratio": null,
       "raw": "95292",
       "tex": "95{,}292",
@@ -321,7 +321,7 @@
     "ratio_ceil_k3": {
       "auxiliary": false,
       "key": "ratio_ceil_k3",
-      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=3",
+      "note": "Ceiling of the left side of Section 4, equation (7), divided by k^22, at k=3",
       "ratio": null,
       "raw": "36178",
       "tex": "36{,}178",
@@ -330,7 +330,7 @@
     "ratio_ceil_k4": {
       "auxiliary": false,
       "key": "ratio_ceil_k4",
-      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=4",
+      "note": "Ceiling of the left side of Section 4, equation (7), divided by k^22, at k=4",
       "ratio": null,
       "raw": "22744",
       "tex": "22{,}744",
@@ -339,7 +339,7 @@
     "ratio_ceil_k5": {
       "auxiliary": false,
       "key": "ratio_ceil_k5",
-      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=5",
+      "note": "Ceiling of the left side of Section 4, equation (7), divided by k^22, at k=5",
       "ratio": null,
       "raw": "17321",
       "tex": "17{,}321",
@@ -348,7 +348,7 @@
     "ratio_ceil_k6": {
       "auxiliary": false,
       "key": "ratio_ceil_k6",
-      "note": "Ceiling of Lemma 4 normalized LHS / k^22 at k=6",
+      "note": "Ceiling of the left side of Section 4, equation (7), divided by k^22, at k=6",
       "ratio": null,
       "raw": "14466",
       "tex": "14{,}466",

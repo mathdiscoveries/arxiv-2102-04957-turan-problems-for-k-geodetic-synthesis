@@ -640,14 +640,14 @@ def main() -> None:
         em.emit(f'm1_k{k}', c['m1'], note=f'Threshold constant M_1 at k={k}')
         em.emit(f'j1_k{k}', c['j1'], note=f'Threshold constant J_1 at k={k}')
         em.emit(f'd0_k{k}', c['d0'], note=f'Threshold constant D_0 at k={k}')
-        em.emit(f'ratio_ceil_k{k}', c['ratio_ceil'], note=f'Ceiling of Lemma 4 normalized LHS / k^22 at k={k}')
+        em.emit(f'ratio_ceil_k{k}', c['ratio_ceil'], note=f'Ceiling of the left side of Section 4, equation (7), divided by k^22, at k={k}')
     for k in (3, 4, 5, 6):
         em.emit(f't1_n_k{k}', 3 * k, note=f'Table 1 n = 3k order at k={k}')
         em.emit(f't1_m_k{k}', 3 * k + 3, note=f'Table 1 size 3k + 3 at k={k}')
         em.emit(f't1_int_k{k}', 3 * (k - 2), note=f'Internal path vertices 3(k-2) in H_k at k={k}')
         em.emit(f't1_tree_a0_k{k}', 2 * k + 1, note=f'Depth-k walk tree size from a_0 in H_k at k={k}')
     em.check('inequalities_2_to_500', ineq_count == 499, 'Exact integer/Fraction checks for 2 <= k <= 500')
-    em.check('hk_3_to_20', hk_cnt == 18, 'H_k Hamiltonian, k-geodetic, and C_4 vs C_6 separation for 3 <= k <= 20')
+    em.check('hk_3_to_20', hk_cnt == 18, 'H_k Hamiltonian, k-geodetic, and with a C_4 on its six degree-three vertices, G(3k, k) with none, for 3 <= k <= 20')
     em.save()
 
 
