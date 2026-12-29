@@ -210,7 +210,7 @@ lemma walkTree_identity_le [Fintype V] {G : Digraph V} {k : ℕ}
 noncomputable def highOutSet [Fintype V] (G : Digraph V) : Finset V := by
   classical exact Finset.univ.filter fun v : V => Real.sqrt (Fintype.card V : ℝ) ≤ (G.outDeg v : ℝ)
 
-/-- Distance coloring `c(v) = min(k - 1, dist(v, V₀))`. -/
+/-- Distance coloring `c(v) = min(k - 1, dist(v, S))`, used with `S = highOutSet G` in the main bound. -/
 noncomputable def distColor [Fintype V] (G : Digraph V) (k : ℕ) (S : Finset V) (v : V) : ℕ := by
   classical
   exact if h : ∃ d < k - 1, ∃ w ∈ S, ∃ p : G.Walk v w, p.length ≤ d
@@ -549,7 +549,7 @@ lemma colorClass_sum_and_pairs [Fintype V] (G : Digraph V) {k : ℕ} (hk : 2 ≤
   rw [Finset.card_univ, Fintype.card_prod, ← sq, heq_card, hgt_card] at hpart
   omega
 
-/-- Claim 2.1 (variance identity (2) in `ℝ`):
+/-- Claim 2.1 (variance bound (2) in `ℝ`):
     `∑_{c=0}^{k-1} (n_c - R)^2 ≤ k * (k - 1) * E` where `R = n / k` and `E = R^2 - h`. -/
 lemma color_variance_bound [Fintype V] {G : Digraph V} {k : ℕ}
     (hk : 2 ≤ k) (hgeo : G.IsKGeodetic k) (hdeg : G.NoSourceNoSink) (S : Finset V) :

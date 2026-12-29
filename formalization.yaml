@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs"
-  description: "Unconditional pure-kernel Lean 4 formalization proving 6 compared theorems (C1-C6; 5 core results and 1 supporting bound) resolving Tuite, Erskine, and Salia's Conjecture 10 for k-geodetic digraphs (arXiv:2102.04957v2; Graphs and Combinatorics 39:25, 2023). For k >= 2, C1 proves |E(G)| <= n^2/k^2 + k^4 n for all finite source- and sink-free k-geodetic digraphs. For n >= N(k) = 10^5 k^23, C2 proves ex(n; k) = ex_{>=1}(n; k) = f(n, k) = floor(n/k)^2 + (k - 2)floor(n/k) + 2(n mod k) via clean-chain extraction, a self-contained directed vertex Menger theorem, and route-space coboundary linear algebra, while C3 proves automatic strong connectivity and uniqueness up to directed isomorphism (G(n, k)) when k divides n. For n = kr + 1 >= N(k), C4 and C5 classify all extremal digraphs into exactly 2r classes (k >= 3) and 2r + 1 classes (k = 2). For k >= 3, C6 constructs the Hamiltonian k-geodetic family H_k of order 3k and size 3k + 3 refuting the Table 1 uniqueness remark. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis"
+  description: "Unconditional pure-kernel Lean 4 formalization proving 6 compared theorems (C1-C6; 5 core results and 1 supporting bound) resolving Tuite, Erskine, and Salia's Conjecture 10 for k-geodetic digraphs (arXiv:2102.04957v2; Graphs and Combinatorics 39:25, 2023). For k >= 2, C1 proves |E(G)| <= n^2/k^2 + k^4 n for all nonempty finite source- and sink-free k-geodetic digraphs. For n >= N(k) = 10^5 k^23, C2 proves ex(n; k) = ex_{>=1}(n; k) = f(n, k) = floor(n/k)^2 + (k - 2)floor(n/k) + 2(n mod k) via clean-chain extraction, a self-contained directed vertex Menger theorem, and route-space coboundary linear algebra, while C3 proves automatic strong connectivity and uniqueness up to directed isomorphism (G(n, k)) when k divides n. For n = kr + 1 >= N(k), C4 and C5 classify all extremal digraphs into exactly 2r classes (k >= 3) and 2r + 1 classes (k = 2). For k >= 3, C6 constructs the Hamiltonian k-geodetic family H_k of order 3k and size 3k + 3 refuting the Table 1 uniqueness remark. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -32,20 +32,9 @@ sources:
     id: "https://arxiv.org/abs/2102.04957"
     type: paper
     location: "arXiv:2102.04957v2 (28 March 2022, Section 2 pp. 5-6, Section 3 Theorem 15 p. 10); Graphs and Combinatorics 39:25 (2023), doi:10.1007/s00373-023-02619-x"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Primary open-access source read directly: introduces ex(n; k) and G(n, k), poses Conjecture 10 and the Section 2 Table 1 uniqueness remark, and proves the k = 2 odd-order classification (Theorem 15)."
-  - title: "Turán Problems for k-Geodetic Digraphs (Graphs and Combinatorics)"
-    authors:
-      - "James Tuite"
-      - "Grahame Erskine"
-      - "Nika Salia"
-    id: "https://doi.org/10.1007/s00373-023-02619-x"
-    type: paper
-    location: "Graphs and Combinatorics 39:25 (2023)"
-    relationship: background
-    author_endorsement: not-contacted
-    note: "Published journal record corresponding to arXiv:2102.04957v2 (Sections 2-3 and bibliography checked)."
+    note: "Primary open-access source read directly: C2 uses the construction in Definition 9(iii) through lower_bound_attained. C5 recovers the odd-order k = 2 classification of Theorem 15 in the range 2r + 1 >= N(2), and C4 extends the classification to k >= 3 with kr + 1 >= N(k). The paper also introduces ex(n; k) and G(n, k), poses Conjecture 10 and makes the Section 2 Table 1 uniqueness remark refuted by C6. Published journal record: doi:10.1007/s00373-023-02619-x."
   - title: "Extremal directed and mixed graphs"
     authors:
       - "James Tuite"
@@ -120,9 +109,9 @@ sources:
     id: "https://doi.org/10.1016/S0012-365X(00)00088-1"
     type: paper
     location: "Discrete Mathematics 219 (2000), 295-296, doi:10.1016/S0012-365X(00)00088-1"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Antecedent for the edge-deletion induction proof of Menger's theorem adapted to directed vertex cuts in KGeodeticTuran/Menger.lean (metadata verified via Crossref)."
+    note: "directed_vertex_menger in KGeodeticTuran/Menger.lean adapts Göring's edge-deletion induction for Menger's theorem to directed vertex cuts. C2 uses the resulting disjoint paths through exists_min_path_packing (metadata verified via Crossref)."
   - title: "Extremal oriented graphs avoiding 1-subdivision of an in-star"
     authors:
       - "Zejun Huang"
@@ -174,7 +163,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with cloud Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -183,14 +172,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems (statement-fidelity audit)"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with cloud Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud API"
       prompting_notes: "Automated statement-fidelity review mapped all 6 formal Lean 4 theorem statements and all project-local definitions in Challenge.lean against their informal claims, paired with definition calibrations and hypothesis-satisfiability witnesses in KGeodeticTuran/Sanity.lean."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed cloud mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on the 6 compared declarations (C1-C6); zero external hypotheses."

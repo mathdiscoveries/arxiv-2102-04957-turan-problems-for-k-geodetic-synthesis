@@ -1914,7 +1914,7 @@ lemma D_kr_isKGeodetic {k r : ℕ} (hk : 2 ≤ k) (_hr : 3 ≤ r) : (D_kr k r).I
         | cons hadj r =>
             obtain ⟨mid, p, q, hpl, happ⟩ := ih r (by simp [Walk.length] at hle; omega)
             exact ⟨mid, .cons hadj p, q, by simp [Walk.length, hpl], by simp [Walk.append, happ]⟩
-  -- Helper: walks of length `≤ k - 1` starting at `some (i, j)` stay on chain `i`!
+  -- Helper: a walk `w` from `some (i, j)` with `j + w.length < k` stays on chain `i`.
   have hstay_from : ∀ {i : Fin r} {j : Fin k} {v : Option (Fin r × Fin k)} (w : (D_kr k r).Walk (some (i, j)) v),
       j.val + w.length < k → ∃ j' : Fin k, j'.val = j.val + w.length ∧ v = some (i, j') := by
     have haux : ∀ {u v : Option (Fin r × Fin k)} (w : (D_kr k r).Walk u v),
@@ -2456,7 +2456,7 @@ lemma A_2r_inDeg {r : ℕ} (hr : 3 ≤ r) (v : Option (Fin r × Fin 2)) :
       · have hj0 : j.val = 0 := by have := j.isLt; omega
         simp [hj0]
 
-/-- Pairwise non-isomorphism of all `2r` extremal digraphs for `k ≥ 2`, `r ≥ 4`! -/
+/-- The `2r` models indexed by `ExtremalIdx r` are pairwise non-isomorphic for `k ≥ 2` and `r ≥ 4`. -/
 lemma extremalDigraph_pairwise_noniso {k r : ℕ} (hk : 2 ≤ k) (hr : 4 ≤ r)
     (idx₁ idx₂ : ExtremalIdx r) (hne : idx₁ ≠ idx₂) :
     IsEmpty ((extremalDigraph k r idx₁).Iso (extremalDigraph k r idx₂)) := by

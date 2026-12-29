@@ -23,7 +23,7 @@ open Digraph
 
 variable {V : Type}
 
-/-! ### Step 4.4: Coboundary Isomorphism, Suffix-Exchange Bound, and Inequality `(11)` -/
+/-! ### Step 4.4: Coboundary Lower Bound on Route-Space Dimension, Suffix-Exchange Bound, and Inequality `(11)` -/
 
 /-- Rank-nullity helper via `quotKerEquivRange` and `Submodule.finrank_quotient_add_finrank`. -/
 private lemma finrank_range_add_ker {A B : Type} [AddCommGroup A] [Module ℝ A] [Module.Finite ℝ A]
@@ -786,7 +786,8 @@ structure ExtremalPackingData [Fintype V] [DecidableEq V] (G : Digraph V) (k : �
   forced_return : ∀ i : Fin (Fintype.card V / k), pathExcess packing i = 1 →
     ∃ γ : Route packing, γ.startIdx = i ∧ γ.endIdx = i
 
-/-- Extract `ExtremalPackingData G k` whenever `G` achieves `G.edgeCount = targetSize n k`. -/
+/-- For `k ≥ 2` and `n ≥ thresholdN k`, extract `ExtremalPackingData G k` from a source- and sink-free `k`-geodetic
+    digraph with `G.edgeCount = targetSize n k`. -/
 theorem extract_extremal_packing_data [Fintype V] [DecidableEq V] {G : Digraph V} {k : ℕ}
     (hk : 2 ≤ k) (hn : thresholdN k ≤ Fintype.card V)
     (hgeo : G.IsKGeodetic k) (hdeg : G.NoSourceNoSink)
@@ -1199,24 +1200,14 @@ theorem extremal_strongly_connected_and_div_unique {V : Type} [Fintype V] (G : D
     let idx0 : Fin E.endpoints.p := ⟨0, by have := E.endpoints.hp2; omega⟩
     let c0 := (P.clean_absorbed idx0).choose
     have hreach_to := all_reach_first_clean_chain hk hgeo hdeg E
-    -- Build `E.rev : ExtremalPackingData G.rev k` using `P.rev`!
-    -- Wait: instead of constructing `E.rev` manually, simply run `extract_extremal_packing_data` on `G.rev`?
-    -- NO! We need the SAME clean chain `c0` (or ANY vertex `z₀` in `G` that reaches `c0` AND is reached from `c0_rev`)!
-    -- OH!! EVEN BETTER!!
+    -- Build `E_rev : ExtremalPackingData G.rev k` using `P.rev`. Running `extract_extremal_packing_data` on `G.rev`
+    -- could give a different packing, and we need a walk in `G` from the forward packing's chosen vertex to the
+    -- reverse packing's chosen vertex. Reversing the same packing gives one along the first clean chain.
     -- In `G`, EVERY vertex `u` reaches `z₁ := P_{c0}[0]`!
-    -- In `G.rev`, `extract_extremal_packing_data` gives a vertex `z₂` such that EVERY vertex `v` reaches `z₂` in `G.rev`,
-    -- i.e. `z₂` reaches EVERY vertex `v` in `G`!
-    -- In particular, `z₁` reaches `z₁`... WAIT: `z₂` reaches `z₁` AND `z₁` reaches `z₂`?!
-    -- YES!! `z₁` is reached BY EVERY VERTEX (so `z₂` reaches `z₁`), AND `z₂` reaches EVERY VERTEX (so `z₂` reaches `z₁`,
-    -- wait: we need `z₁` reaches `z₂`, which is AUTOMATIC because `z₂` is a vertex of `G` and `z₁` reaches... wait:
-    -- `all_reach_first_clean_chain` gives `∀ u, u ↝ z₁` (EVERY vertex reaches `z₁`) and on `G.rev` gives
-    -- `∀ v, z₂ ↝ v` (i.e. `z₂` reaches EVERY vertex)!
-    -- To go `u ↝ v`, we need `u ↝ z₁ ↝ z₂ ↝ v` — so we ONLY need `z₁ ↝ z₂`, wait: `z₂` reaches `z₁`, NOT `z₁` reaches `z₂`!
-    -- HAHA GOOD CATCH!! That's WHY we use the SAME `P.rev` (whose `c0` IS the SAME clean chain `P_{c0}`!)!
     -- Let's check: `P.rev` has `clean_absorbed idx0` choosing the EXACT SAME index `c0`!
     -- So `z₁ = P_{c0}[0]` reaches `z₂ = P_{c0}[k - 1]` ALONG `P_{c0}` in `k - 1` steps,
     -- AND `z₂ = P_{c0}[k - 1] = P.rev_{c0}[0]` reaches EVERY vertex `v` in `G`!!
-    -- Let's verify `E_rev : ExtremalPackingData G.rev k` on `P.rev` in 8 lines!
+    -- Construct `E_rev : ExtremalPackingData G.rev k` on `P.rev` by reversing the forced routes.
     have hedge_rev : G.rev.edgeCount = targetSize (Fintype.card V) k := by
       rw [edgeCount_rev]; exact hedge
     let E_rev : ExtremalPackingData G.rev k := {

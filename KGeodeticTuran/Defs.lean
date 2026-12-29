@@ -126,19 +126,19 @@ def A_2r (r : ℕ) : Digraph (Option (Fin r × Fin 2)) where
     | none, some (i', j') => i'.val = 1 ∧ j'.val = 1
     | none, none => False
 
-/-- Index type for the `2r` extremal digraph classes at `n = kr + 1` (`k ≥ 3`):
+/-- Index type for the `2r` extremal digraph classes at `n = kr + 1` (`k ≥ 3`, `kr + 1 ≥ thresholdN k`).
     `inl (inl t)` for `B_{k;r,t}` (`0 ≤ t < r`), `inl (inr t)` for `B'_{k;r,t+1}` (`1 ≤ t+1 ≤ r-2`),
     `inr false` for `C_{k;r}`, and `inr true` for `D_{k;r}`. -/
 abbrev ExtremalIdx (r : ℕ) := (Fin r ⊕ Fin (r - 2)) ⊕ Bool
 
-/-- The `2r` extremal digraphs for `n = kr + 1` (`k ≥ 3`), all on `Option (Fin r × Fin k)`. -/
+/-- The `2r` extremal digraphs for `n = kr + 1` (`k ≥ 3`, `kr + 1 ≥ thresholdN k`), all on `Option (Fin r × Fin k)`. -/
 def extremalDigraph (k r : ℕ) : ExtremalIdx r → Digraph (Option (Fin r × Fin k))
   | Sum.inl (Sum.inl t) => B_krt k r t.val
   | Sum.inl (Sum.inr t) => (B_krt k r (t.val + 1)).rev
   | Sum.inr false => C_kr k r
   | Sum.inr true => D_kr k r
 
-/-- The `2r + 1` extremal digraphs for `n = 2r + 1` (`k = 2`), adding `none ↦ A_{2;r}`. -/
+/-- The `2r + 1` extremal digraphs for `n = 2r + 1` (`k = 2`, `2r + 1 ≥ thresholdN 2`), adding `none ↦ A_{2;r}`. -/
 def extremalDigraph2 (r : ℕ) : Option (ExtremalIdx r) → Digraph (Option (Fin r × Fin 2))
   | some idx => extremalDigraph 2 r idx
   | none => A_2r r

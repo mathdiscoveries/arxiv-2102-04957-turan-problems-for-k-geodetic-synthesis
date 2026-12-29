@@ -86,12 +86,13 @@ lemma threshold_dominance {k : ℕ} (hk : 2 ≤ k) :
 
 /-! ### Clean chains and endpoint sets -/
 
-/-- A directed chain of order `b` in `G`. -/
+/-- A sequence of `b` vertices with an arc of `G` at each successive step. The vertices need not be distinct here:
+    `IsChain.injective` gives distinctness when `G` is `k`-geodetic and `b ≤ k + 1`. -/
 def IsChain (G : Digraph V) (b : ℕ) (Q : Fin b → V) : Prop :=
   ∀ (i : Fin b) (h : i.val + 1 < b), G.adj (Q i) (Q ⟨i.val + 1, h⟩)
 
-/-- A clean chain of order `k`: a directed chain whose non-last vertices have out-degree `1`
-    and whose non-first vertices have in-degree `1`. -/
+/-- A sequence satisfying `IsChain G k Q` with out-degree `1` at each non-last position and in-degree `1` at each
+    non-first position. In a `k`-geodetic digraph it is a clean path on `k` distinct vertices. -/
 def IsCleanChain [Fintype V] (G : Digraph V) (k : ℕ) (Q : Fin k → V) : Prop :=
   IsChain G k Q ∧
   (∀ i : Fin k, i.val + 1 < k → G.outDeg (Q i) = 1) ∧
@@ -157,8 +158,9 @@ lemma IsChain.injective {G : Digraph V} {k m : ℕ} (hgeo : G.IsKGeodetic k)
   · exact no_closed_walk_of_eq hgeo (hQ.walk b a (le_of_lt hgt)) hab.symm
       (by rw [hQ.walk_length]; omega) (by rw [hQ.walk_length]; have := a.isLt; omega)
 
-/-- Output of Section 3: `p ≥ 2` pairwise vertex-disjoint clean chains and `r`-element endpoint
-    sets `A, B` satisfying `(P1)`, `(P2)`, `(P3)`. -/
+/-- Data from Section 3: `p ≥ 2` pairwise vertex-disjoint clean sequences of `k` vertices, sets `A, B` of `r = ⌊n / k⌋`
+    vertices containing their starts and ends, endpoint uniqueness (`hP1`, `hP2`) and `(P3)`. In a `k`-geodetic digraph
+    the sequences are paths, and endpoint uniqueness gives `(P1)` and `(P2)`. -/
 structure CleanEndpointData [Fintype V] (G : Digraph V) (k : ℕ) where
   p : ℕ
   hp2 : 2 ≤ p
@@ -488,7 +490,8 @@ private lemma nat_pair_cover_ineq (a b c d : ℕ) (h : d + c = a * b)
     · subst hb1; omega
     · have h2 := haux b a (by omega) (by omega); rw [Nat.mul_comm b a] at h2; omega
 
-/-- Step 3.1: Under `n ≥ N(k)` and `m ≥ f(n, k)`, `V₀ ≠ ∅` and `E ≤ A₀ n = k A₀ R`. -/
+/-- Step 3.1: For a source- and sink-free `k`-geodetic digraph with `k ≥ 2`, `n ≥ N(k)` and `m ≥ f(n, k)`,
+    `V₀ ≠ ∅` and `E ≤ A₀ n = k A₀ R`. -/
 lemma deficit_linear_bound [Fintype V] {G : Digraph V} {k : ℕ}
     (hk : 2 ≤ k) (hn : thresholdN k ≤ Fintype.card V)
     (hgeo : G.IsKGeodetic k) (hdeg : G.NoSourceNoSink)
@@ -1403,8 +1406,8 @@ private lemma extract_clean_chain_family [Fintype V] {G : Digraph V} {k : ℕ}
 
 /-! ### Step 3.4 & Lemma 3.2: Safe arcs and endpoint sets `A, B` -/
 
-/-- Steps 3.3 & 3.4 + Lemma 3.2: Under `n ≥ N(k)` and `m ≥ f(n, k)`, extract `p ≥ 2` pairwise
-    vertex-disjoint clean chains and `r`-sets `A, B` satisfying `(P1)–(P3)`. -/
+/-- Steps 3.3 & 3.4 + Lemma 3.2: For a source- and sink-free `k`-geodetic digraph with `k ≥ 2`, `n ≥ N(k)` and
+    `m ≥ f(n, k)`, extract `p ≥ 2` pairwise vertex-disjoint clean chains and `r`-sets `A, B` satisfying `(P1)–(P3)`. -/
 theorem extract_clean_chains_and_endpoints [Fintype V] {G : Digraph V} {k : ℕ}
     (hk : 2 ≤ k) (hn : thresholdN k ≤ Fintype.card V)
     (hgeo : G.IsKGeodetic k) (hdeg : G.NoSourceNoSink)

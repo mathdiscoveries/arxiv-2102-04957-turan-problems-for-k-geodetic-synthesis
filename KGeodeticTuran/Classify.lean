@@ -973,7 +973,7 @@ private lemma case2_delta2_analysis (a0 a1 b0 b1 c : ℕ) (isK2 : Bool)
     have ha0 : a0 = 0 := by nlinarith
     exact ⟨rfl, rfl, rfl, ha0, hb0, by omega⟩
 
-/-- Build `Option (Fin r × Fin k) ≃ V` sending `none ↦ w` and `some (i, j) ↦ P[σ i, j]` when every chain has length `k`. -/
+/-- Build `Option (Fin r × Fin k) ≃ V` sending `none ↦ w` and `some (i, j) ↦ P[σ i, j]` when every chain has order `k`. -/
 private noncomputable def buildWEquiv [Fintype V] [DecidableEq V] {G : Digraph V} {k r : ℕ}
     {E : CleanEndpointData G k} (P : MinPathPacking G k E) (w : V) (hw_mem : w ∈ remSet P)
     (hlen_k : ∀ i : Fin (Fintype.card V / k), P.packing.len i = k)
@@ -1021,7 +1021,7 @@ private lemma buildWEquiv_some [Fintype V] [DecidableEq V] {G : Digraph V} {k r 
     buildWEquiv P w hw_mem hlen_k hcard σ (some (i, j)) =
       P.packing.vert (σ i) ⟨j.val, by rw [hlen_k]; exact j.isLt⟩ := rfl
 
-/-- Case 2 (`a0 = c = 1`, `A1 = B1 = ∅`): `G ≅ B_krt k r t`. -/
+/-- Case 2 (`a0 = c = 1`, `A1 = B1 = ∅`). The proof uses `B_krt k r S_out.card` to exhibit an index `idx` with `G ≅ extremalDigraph k r idx`. -/
 private lemma case2_iso_B [Fintype V] [DecidableEq V] {G : Digraph V} {k r : ℕ}
     (hk : 2 ≤ k) (hr : 4 ≤ r) (hcard : Fintype.card V = k * r + 1)
     {E : CleanEndpointData G k} (P : MinPathPacking G k E) (w : V) (hw_mem : w ∈ remSet P)
@@ -1177,7 +1177,7 @@ private lemma case2_iso_B [Fintype V] [DecidableEq V] {G : Digraph V} {k r : ℕ
                   (hB0_iff i').mpr (Or.inr hgt)⟩, hne⟩
               · exact Or.inl hi0
 
-/-- Case 2 (`b0 = c = 1`, `A1 = B1 = ∅`): `G ≅ (B_krt k r t).rev`. -/
+/-- Case 2 (`b0 = c = 1`, `A1 = B1 = ∅`). The proof uses `(B_krt k r S_in.card).rev` to exhibit an index `idx` with `G ≅ extremalDigraph k r idx`. -/
 private lemma case2_iso_B_rev [Fintype V] [DecidableEq V] {G : Digraph V} {k r : ℕ}
     (hk : 2 ≤ k) (hr : 4 ≤ r) (hcard : Fintype.card V = k * r + 1)
     {E : CleanEndpointData G k} (P : MinPathPacking G k E) (w : V) (hw_mem : w ∈ remSet P)
@@ -1340,7 +1340,7 @@ private lemma case2_iso_B_rev [Fintype V] [DecidableEq V] {G : Digraph V} {k r :
   }
   exact exists_idx_of_iso_B_rev hk (by omega) ht_lt hiso.symm
 
-/-- Case 2 (`a0 = b0 = c = 2`, `A1 = B1 = ∅`): `G ≅ D_kr k r`. -/
+/-- Case 2 (`a0 = b0 = c = 2`, `A1 = B1 = ∅`). The proof uses `D_kr k r` to exhibit an index `idx` with `G ≅ extremalDigraph k r idx`. -/
 private lemma case2_iso_D [Fintype V] [DecidableEq V] {G : Digraph V} {k r : ℕ}
     (hk : 2 ≤ k) (hr : 4 ≤ r) (hcard : Fintype.card V = k * r + 1)
     {E : CleanEndpointData G k} (P : MinPathPacking G k E) (w : V) (hw_mem : w ∈ remSet P)

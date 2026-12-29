@@ -1,6 +1,6 @@
 # KGeodeticTuran: Effective Thresholds, Source-and-Sink-Free Extremal Theory, `n = kr + 1` Classification, and `n = 3k` Non-Uniqueness for `k`-Geodetic Digraphs
 
-Unconditional pure-kernel Lean 4 formalization (`v4.35.0`, Mathlib `v4.35.0`, targeted imports) resolving Conjecture 10 of James Tuite, Grahame Erskine, and Nika Salia (*Turán problems for k-geodetic digraphs*, [arXiv:2102.04957v2](https://arxiv.org/abs/2102.04957); *Graphs and Combinatorics* **39**:25, 2023, `doi:10.1007/s00373-023-02619-x`), together with a universal linear-error upper bound, the exact `n = kr + 1` extremal classification for all `k ≥ 2`, and the `n = 3k` non-uniqueness family `H_k` (`k ≥ 3`) refuting the Section 2 Table 1 uniqueness remark.
+Unconditional pure-kernel Lean 4 formalization (`v4.35.0`, Mathlib `v4.35.0`, targeted imports) resolving Conjecture 10 of James Tuite, Grahame Erskine, and Nika Salia (*Turán problems for k-geodetic digraphs*, [arXiv:2102.04957v2](https://arxiv.org/abs/2102.04957); *Graphs and Combinatorics* **39**:25, 2023, `doi:10.1007/s00373-023-02619-x`), together with a universal linear-error upper bound, the exact `n = kr + 1 ≥ 10⁵ k²³` extremal classification for `k ≥ 2`, and the `n = 3k` non-uniqueness family `H_k` (`k ≥ 3`) refuting the Section 2 Table 1 uniqueness remark.
 
 Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis
 
@@ -26,7 +26,7 @@ All 6 compared theorems (`C1`–`C6`) are unconditional pure-kernel results with
 - `KGeodeticTuran/Defs.lean`: Core definitions matching `Challenge.lean` identically.
 - `KGeodeticTuran/Basic.lean`: Walk combinators, reversal, isomorphism invariance, semidegrees, and `1 + k d⁺(u) ≤ n`.
 - `KGeodeticTuran/LowerBound.lean`: Lower-bound family `G(n, k)` (`lower_bound_attained`), `G_kr` size, and full proof of **C6** (`non_uniqueness_three_k`).
-- `KGeodeticTuran/LinearBound.lean`: Distance-to-`V₀` `k`-coloring, heavy-arc counting, Cauchy–Schwarz variance bound, and full proof of **C1** (`linear_error_upper_bound`).
+- `KGeodeticTuran/LinearBound.lean`: Distance-to-`V₀` `k`-coloring, heavy-arc counting, color-class variance bound from counting increasing pairs, and full proof of **C1** (`linear_error_upper_bound`).
 - `KGeodeticTuran/CleanChains.lean`: Quantitative stability of color classes, extraction of `p ≥ R - D₀` clean chains, safe-arc charging, and construction of the `r`-sets `A, B` satisfying `(P1)`–`(P3)`.
 - `KGeodeticTuran/Menger.lean`: Self-contained pure-kernel proof of directed vertex Menger's theorem (Göring's induction on `edgeCount`) and minimum-total-length path packing absorbing all clean chains.
 - `KGeodeticTuran/Routes.lean`: Packing geometry, acyclicity of `G[H]`, route position inequalities `(9)` and `(10)`, low/high points, and prefix/suffix/route uniqueness.
@@ -51,4 +51,4 @@ lake build KGeodeticTuran Challenge Solution
 lake build KGeodeticTuran.Sanity KGeodeticTuran.Verify
 ```
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.

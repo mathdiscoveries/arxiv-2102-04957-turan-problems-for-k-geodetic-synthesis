@@ -1,15 +1,7 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
-    {
-      "path": ".zenodo.json",
-      "source_sha256": "4c3a30253d71059bc81f76b42e6f6d0ebb057a0521db411e368e4987dafaba17",
-      "source_lines": 78,
-      "reader_sha256": "73b5a0e86848efa2940178cb2d9559c539e3535c9d45a69430e175eceaf45cea",
-      "reader_lines": 98,
-      "summary": "standalone reader metadata export"
-    },
     {
       "path": "CITATION.cff",
       "source_sha256": "9d589c36bfa60e11e4f2e01978b2a64035d2519d287a915b9bd714550bbd6797",
@@ -19,13 +11,762 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "6537957227c1d1e6cb93f9b32d3d6c089bb2a27087511a9859f40c604566e8bf",
+      "source_lines": 237,
+      "reader_sha256": "6537957227c1d1e6cb93f9b32d3d6c089bb2a27087511a9859f40c604566e8bf",
+      "reader_lines": 237,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "159da04f3d0f32cf96f4e7289bebaff6dccbe10ca632381a44a03ae24f33ddc3",
+      "dossier_code_sha256": "1da0f5e914533931b590a1752ffb5c2be1d5ab1cd7ac3f2f7c02fce72a734564",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KGeodeticTuran/Classify.lean",
+      "source_sha256": "dcfab6e16d781684bcbf75c9951ddbc9369c49624fa48bb1eb17198dd88898c5",
+      "source_lines": 2411,
+      "reader_sha256": "dcfab6e16d781684bcbf75c9951ddbc9369c49624fa48bb1eb17198dd88898c5",
+      "reader_lines": 2411,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "30015b9016f2094bbeefc8bce2ce8f87d3b2e31cece78cdfd771b0db5a9feb6e",
+      "dossier_code_sha256": "e1f5e4f4cefc3d016318ffe569889750453128528d9d6d0ada19124f71a1ea5c",
+      "dossier_doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          894,
+          false,
+          "decl_doc"
+        ],
+        [
+          936,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "decl_doc"
+        ],
+        [
+          1134,
+          false,
+          "decl_doc"
+        ],
+        [
+          1295,
+          false,
+          "decl_doc"
+        ],
+        [
+          1425,
+          false,
+          "decl_doc"
+        ],
+        [
+          1545,
+          false,
+          "decl_doc"
+        ],
+        [
+          2201,
+          false,
+          "mod_doc"
+        ],
+        [
+          2201,
+          false,
+          "decl_doc"
+        ],
+        [
+          2264,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KGeodeticTuran/ClassifyModels.lean",
+      "source_sha256": "6746fe92c6d0a0ac4bf893c6028c40112897773c03a7995f57d434bd540fb45f",
+      "source_lines": 2716,
+      "reader_sha256": "6746fe92c6d0a0ac4bf893c6028c40112897773c03a7995f57d434bd540fb45f",
+      "reader_lines": 2716,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7d864a13a882e920c48a43cabe8f08fd912c89aff9f01637bb24599486b94cfb",
+      "dossier_code_sha256": "f392784a5af00753d5af34bfe07330122ee4c643090aaa77009dc07f3ef65e17",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          679,
+          false,
+          "decl_doc"
+        ],
+        [
+          796,
+          false,
+          "decl_doc"
+        ],
+        [
+          904,
+          false,
+          "mod_doc"
+        ],
+        [
+          906,
+          false,
+          "decl_doc"
+        ],
+        [
+          931,
+          false,
+          "decl_doc"
+        ],
+        [
+          1231,
+          false,
+          "mod_doc"
+        ],
+        [
+          1231,
+          false,
+          "decl_doc"
+        ],
+        [
+          1430,
+          false,
+          "mod_doc"
+        ],
+        [
+          1430,
+          false,
+          "decl_doc"
+        ],
+        [
+          1433,
+          false,
+          "decl_doc"
+        ],
+        [
+          1449,
+          false,
+          "decl_doc"
+        ],
+        [
+          1466,
+          false,
+          "decl_doc"
+        ],
+        [
+          1492,
+          false,
+          "decl_doc"
+        ],
+        [
+          2227,
+          false,
+          "mod_doc"
+        ],
+        [
+          2227,
+          false,
+          "decl_doc"
+        ],
+        [
+          2273,
+          false,
+          "decl_doc"
+        ],
+        [
+          2350,
+          false,
+          "decl_doc"
+        ],
+        [
+          2545,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KGeodeticTuran/CleanChains.lean",
+      "source_sha256": "36b2e606dab9253f03aa69c9f2059852e6a66194e64eaf5d6cae4ca3059f6041",
+      "source_lines": 2097,
+      "reader_sha256": "36b2e606dab9253f03aa69c9f2059852e6a66194e64eaf5d6cae4ca3059f6041",
+      "reader_lines": 2097,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3b946459e346879623c793084ffd6f40ae9989296c0a2925446139abe930fffb",
+      "dossier_code_sha256": "1f6e56f4d3c5d3775106423bf698dd22b07ab5b0c2098739b356f65b54b5d4af",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          585,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          805,
+          false,
+          "mod_doc"
+        ],
+        [
+          1343,
+          false,
+          "mod_doc"
+        ],
+        [
+          1343,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KGeodeticTuran/Defs.lean",
+      "source_sha256": "857bb52059ee11523b6b3b05f9e892fcedc3cbcfac2ea39153af6ee1d81fda0c",
+      "source_lines": 166,
+      "reader_sha256": "857bb52059ee11523b6b3b05f9e892fcedc3cbcfac2ea39153af6ee1d81fda0c",
+      "reader_lines": 166,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0ddf7702f09a0cd6e175c6befb516cb9cf9dd21b06c3cbd9599e34553865f4e2",
+      "dossier_code_sha256": "8ebd19c77510ce45ed1e199b0a9e12ec4ec8ff0173bfc77e0f53603a99abaaae",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KGeodeticTuran/LinearBound.lean",
+      "source_sha256": "b222dff04badf3c0c7b1d44098f2868e239dd6dabc6bd098a9239a836d2f1b3a",
+      "source_lines": 1143,
+      "reader_sha256": "b222dff04badf3c0c7b1d44098f2868e239dd6dabc6bd098a9239a836d2f1b3a",
+      "reader_lines": 1143,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "dfbe23a3a019a6b060465779b457739ee30b2824208aa5da7ed8db1ab5d79527",
+      "dossier_code_sha256": "f77d4d19ec8c1e28a00d29662a4d474e8c3688cec793211299dda6ad4744d734",
+      "dossier_doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          427,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "mod_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          950,
+          false,
+          "decl_doc"
+        ],
+        [
+          989,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "KGeodeticTuran/Menger.lean",
+      "source_sha256": "7a883f5e3f06f3a59c3ad827f0545db14383b229d5e9c2076c7af3c182539f12",
+      "source_lines": 1112,
+      "reader_sha256": "7a883f5e3f06f3a59c3ad827f0545db14383b229d5e9c2076c7af3c182539f12",
+      "reader_lines": 1112,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "26d26c4f52548c7e52e2af534026fb3e50e69ccf9f06538df76a9066decf3002",
+      "dossier_code_sha256": "278cc5b85cc39e8abfb74ddc4a06d0f19a14e0a6fef0824b13bffe108cf024c3",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          627,
+          false,
+          "mod_doc"
+        ],
+        [
+          627,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "KGeodeticTuran/RouteSpace.lean",
-      "source_sha256": "6c71077e7ee89e0feb9886b08c313651988fb56f9fc383bf1aa9c477bace9c78",
-      "source_lines": 1364,
-      "reader_sha256": "6c71077e7ee89e0feb9886b08c313651988fb56f9fc383bf1aa9c477bace9c78",
-      "reader_lines": 1364,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "4ef41c38b9f1dc7c1b29fd54c4205911b238bf18a3d9df9e77f63650c9381503",
+      "source_sha256": "e7b9223a6b95d211b7fdc87775e9a4e76f737d0a6daee712ce82d67ae564e597",
+      "source_lines": 1355,
+      "reader_sha256": "e7b9223a6b95d211b7fdc87775e9a4e76f737d0a6daee712ce82d67ae564e597",
+      "reader_lines": 1355,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6c71077e7ee89e0feb9886b08c313651988fb56f9fc383bf1aa9c477bace9c78",
       "dossier_code_sha256": "dda08645c9440893ab4daeddc3a4158bca5cdd839c9311718a3ba45afe10523b",
       "dossier_doc_slots": [
         [
@@ -158,46 +899,50 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "6c71077e7ee89e0feb9886b08c313651988fb56f9fc383bf1aa9c477bace9c78",
+        "4ef41c38b9f1dc7c1b29fd54c4205911b238bf18a3d9df9e77f63650c9381503"
       ]
     },
     {
       "path": "KGeodeticTuran/fidelity-packet-record.json",
-      "source_sha256": "de14f3dc8499391f0f9a71be039bc6c0824f431f6467c096a8fbe89c3b7810e7",
+      "source_sha256": "1cecd2f449581185fe1cadb1f759959566897b44e953d75b7ac622ad53ed2617",
       "source_lines": 137,
-      "reader_sha256": "e3f590f157c15a36cb366bda3cd09d60c371401ff72b33d415b719b77a43a93c",
+      "reader_sha256": "56b90bdd14112e699f465ec8c34dcd0aee4a681b6a9b394aca1b7da796be8f54",
       "reader_lines": 132,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "KGeodeticTuran/fidelity.json",
-      "source_sha256": "679d18240005158b3e78e49d0680c6e513c27eb9e96b3e5e1087646291765577",
-      "source_lines": 434,
-      "reader_sha256": "b2cf6f2febcbf1c7b839c8e8c09d1e8127071418fa2dafd4d3775e11f50aae99",
-      "reader_lines": 366,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "b0e24762e543556f38b87530efa54bd924a2362e07443d8e587cfb9449eeaccb",
+      "source_lines": 179,
+      "reader_sha256": "73aa9c4ae4991b6e1e08c8c5f9aec6157d4fd373d30f340648e808123246ded9",
+      "reader_lines": 161,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "KGeodeticTuran/receipt.json",
-      "source_sha256": "6b6a0e4f2e15f39bbc7d00466c6eb91bbf985cb58ee92b82e535435f98a7e7d6",
-      "source_lines": 3181,
-      "reader_sha256": "0634102eccf430a7a32d9455d3bc778495f309faff944425876f3225df3c765f",
+      "source_sha256": "d82d887ce1ca7c91d4ef7f558f051f49eae9fe7dd61a208a7d656ebf7ccade40",
+      "source_lines": 3221,
+      "reader_sha256": "9b59210a75f6f7e916bf02ced12664c0adb3c5cf8a671e3771f904cd701db69e",
       "reader_lines": 2920,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "00e0512762ca01ad778f8207b5a9d56cf2267ee0781ac03666769e992bbd9c78",
+      "source_sha256": "f2f6668cbf064693f304861489e8832a292df35a5709f08eaaca1cdbad8b1c6e",
       "source_lines": 52,
-      "reader_sha256": "9d2be7a84a4cf88909565e2f2da9d0ed58848e63ea485e245666611a61229794",
+      "reader_sha256": "345a517ae05eb9ec7c7b05d4c26205e44dae3e5e3869e59584299ffa5ef9ac20",
       "reader_lines": 54,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "b5ea62cf9e9b94fc1d4a0c36fe888414b367bde6d0f8d2918cb7e4c1018b62c6",
-      "source_lines": 230,
-      "reader_sha256": "915f2d1aa2d33f2b8404dd1d6e7e9e45689d7e22f1c77b4bf9119b1d66155534",
-      "reader_lines": 230,
+      "source_sha256": "206d7986a6018ef41d919765368d7196fc74aeacd338138c90e78480480431b3",
+      "source_lines": 219,
+      "reader_sha256": "88a5fc4b105ac476cee23aba184f0cbe38c71c94202dcdf146f0db1212bc2ad8",
+      "reader_lines": 219,
       "summary": "standalone reader metadata export"
     }
   ]

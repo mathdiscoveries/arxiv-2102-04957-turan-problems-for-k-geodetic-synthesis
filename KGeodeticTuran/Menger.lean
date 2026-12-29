@@ -488,8 +488,8 @@ theorem directed_vertex_menger [Fintype V] [DecidableEq V] (G : Digraph V) (A B 
               · exact hstartQ_inj (Subtype.ext (heq.symm.trans hst.symm))
             exact ⟨hmemZ0, ha_last, rfl, hj_eq⟩
           -- Assemble the `r` glued paths in `G`!
-          -- If `(endP i).1 = x`: length is `P.len i + Q.len (matchQ i)`, joining `P_i` to `Q_{matchQ i}` via arc `(x, y)`!
-          -- If `(endP i).1 ∈ Z0`: length is `P.len i + Q.len (matchQ i) - 1`, overlapping at the shared vertex `z ∈ Z0`!
+          -- If `(endP i).1 = x`: the glued path has `P.len i + Q.len (matchQ i)` vertices, joining `P_i` to `Q_{matchQ i}` via arc `(x, y)`.
+          -- If `(endP i).1 ∈ Z0`: it has `P.len i + Q.len (matchQ i) - 1` vertices, overlapping at the shared vertex `z ∈ Z0`.
           let gluedLen : Fin r → ℕ := fun i =>
             if (endP i).1 = x then P.len i + Q.len (matchQ i)
             else P.len i + Q.len (matchQ i) - 1
@@ -682,9 +682,9 @@ structure MinPathPacking [Fintype V] (G : Digraph V) (k : ℕ) (D : CleanEndpoin
   clean_absorbed : ∀ idx : Fin D.p, ∃ i : Fin (Fintype.card V / k),
     ∃ hlen : packing.len i = k, ∀ j : Fin k, packing.vert i ⟨j.val, by omega⟩ = D.Q idx j
 
-/-- Step 4.1 + Observation 4.1: From `CleanEndpointData G k`, prove every `A`-to-`B` vertex cut
-    has size `≥ r`, invoke Menger's theorem, pick a minimum-total-length packing, and verify
-    that every clean chain `Q_idx` is one of the paths `P_1, ..., P_r`. -/
+/-- Step 4.1 + Observation 4.1: For `k ≥ 2` and a source- and sink-free `k`-geodetic `G` with `CleanEndpointData G k`,
+    prove every `A`-to-`B` vertex cut has size `≥ r`, invoke Menger's theorem, pick a minimum-total-length packing,
+    and verify that every clean chain `Q_idx` is one of the paths `P_1, ..., P_r`. -/
 theorem exists_min_path_packing [Fintype V] [DecidableEq V] {G : Digraph V} {k : ℕ}
     (hk : 2 ≤ k) (hgeo : G.IsKGeodetic k) (hdeg : G.NoSourceNoSink)
     (D : CleanEndpointData G k) :
@@ -1051,7 +1051,7 @@ theorem exists_min_path_packing [Fintype V] [DecidableEq V] {G : Digraph V} {k :
     intro P'
     rw [hP_len]
     exact Nat.find_min' hex_len ⟨P', rfl⟩
-  -- Every path has length `≥ k` by (P3).
+  -- By (P3), every packed path has at least `k - 1` arcs and thus at least `k` vertices.
   have hlen_ge_k : ∀ i : Fin r, k ≤ P.len i := by
     intro i
     let w := (P.isChain i).walk ⟨0, P.pos i⟩ ⟨P.len i - 1, Nat.sub_lt (P.pos i) Nat.one_pos⟩ (Nat.zero_le _)
