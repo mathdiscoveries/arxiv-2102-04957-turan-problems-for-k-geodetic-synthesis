@@ -111,7 +111,16 @@ sources:
     location: "Discrete Mathematics 219 (2000), 295-296, doi:10.1016/S0012-365X(00)00088-1"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "directed_vertex_menger in KGeodeticTuran/Menger.lean adapts Göring's edge-deletion induction for Menger's theorem to directed vertex cuts. C2 uses the resulting disjoint paths through exists_min_path_packing (metadata verified via Crossref)."
+    note: "directed_vertex_menger in KGeodeticTuran/Menger.lean proves Menger's theorem for directed vertex cuts by an induction on the number of arcs. That induction follows Göring's short proof, as quoted in Vernitski, Section 5.2. The account there deletes and contracts an edge; the Lean proof only deletes arcs. The 2000 paper itself was not read (bibliographic record checked at Crossref). C2 uses the resulting disjoint paths through exists_min_path_packing."
+  - title: "The Settle proof assistant: we can formalise every lecture"
+    authors:
+      - "Alexei Vernitski"
+    id: "arXiv:2612.05824"
+    type: paper
+    location: "https://arxiv.org/abs/2612.05824v1"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Section 5 read (arXiv v1). Section 5.2 describes Göring's short proof of Menger's theorem, an induction on the number of edges."
   - title: "Extremal oriented graphs avoiding 1-subdivision of an in-star"
     authors:
       - "Zejun Huang"
