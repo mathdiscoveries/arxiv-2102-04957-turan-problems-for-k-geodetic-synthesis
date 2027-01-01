@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs"
-  description: "Unconditional pure-kernel Lean 4 formalization proving 6 compared theorems (C1-C6; 5 core results and 1 supporting bound) resolving Tuite, Erskine, and Salia's Conjecture 10 for k-geodetic digraphs (arXiv:2102.04957v2; Graphs and Combinatorics 39:25, 2023). For k >= 2, C1 proves |E(G)| <= n^2/k^2 + k^4 n for all nonempty finite source- and sink-free k-geodetic digraphs. For n >= N(k) = 10^5 k^23, C2 proves ex(n; k) = ex_{>=1}(n; k) = f(n, k) = floor(n/k)^2 + (k - 2)floor(n/k) + 2(n mod k) via clean-chain extraction, a self-contained directed vertex Menger theorem, and route-space coboundary linear algebra, while C3 proves automatic strong connectivity and uniqueness up to directed isomorphism (G(n, k)) when k divides n. For n = kr + 1 >= N(k), C4 and C5 classify all extremal digraphs into exactly 2r classes (k >= 3) and 2r + 1 classes (k = 2). For k >= 3, C6 constructs the Hamiltonian k-geodetic family H_k of order 3k and size 3k + 3 refuting the Table 1 uniqueness remark. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis"
+  description: "Unconditional pure-kernel Lean 4 formalization proving 6 compared theorems (C1-C6; 5 core results and 1 supporting bound) resolving Tuite, Erskine, and Salia's Conjecture 10 for k-geodetic digraphs (arXiv:2102.04957v2; Graphs and Combinatorics 39:25, 2023). For k >= 2, C1 proves |E(G)| <= n^2/k^2 + k^4 n for all nonempty finite source- and sink-free k-geodetic digraphs. For n >= N(k) = 10^5 k^23, C2 proves ex(n; k) = ex_{>=1}(n; k) = f(n, k) = floor(n/k)^2 + (k - 2)floor(n/k) + 2(n mod k) via clean-chain extraction, the cut-to-paths directed vertex Menger theorem, and route-space coboundary linear algebra, while C3 proves automatic strong connectivity and uniqueness up to directed isomorphism (G(n, k)) when k divides n. For n = kr + 1 >= N(k), C4 and C5 classify all finite source- and sink-free extremal k-geodetic digraphs into exactly 2r classes (k >= 3) and 2r + 1 classes (k = 2). For k >= 3, C6 constructs the Hamiltonian k-geodetic family H_k of order 3k and size 3k + 3 refuting the Table 1 uniqueness remark. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -111,16 +111,16 @@ sources:
     location: "Discrete Mathematics 219 (2000), 295-296, doi:10.1016/S0012-365X(00)00088-1"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "directed_vertex_menger in KGeodeticTuran/Menger.lean proves Menger's theorem for directed vertex cuts by an induction on the number of arcs. That induction follows Göring's short proof, as quoted in Vernitski, Section 5.2. The account there deletes and contracts an edge; the Lean proof only deletes arcs. The 2000 paper itself was not read (bibliographic record checked at Crossref). C2 uses the resulting disjoint paths through exists_min_path_packing."
+    note: "directed_vertex_menger in KGeodeticTuran/Menger.lean proves the hard (cut-to-paths) direction of Menger's theorem for directed vertex cuts by an induction on the number of arcs. That induction follows Göring's short proof, as quoted in Vernitski, Section 5.2. The account there deletes and contracts an edge; the Lean proof only deletes arcs. The 2000 paper itself was not read (bibliographic record checked at Crossref). C2 uses the resulting disjoint paths through exists_min_path_packing."
   - title: "The Settle proof assistant: we can formalise every lecture"
     authors:
       - "Alexei Vernitski"
     id: "arXiv:2612.05824"
     type: paper
     location: "https://arxiv.org/abs/2612.05824v1"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Section 5 read (arXiv v1). Section 5.2 describes Göring's short proof of Menger's theorem, an induction on the number of edges."
+    note: "Section 5 read (arXiv v1). directed_vertex_menger in KGeodeticTuran/Menger.lean proves the hard (cut-to-paths) direction of Menger's theorem for directed vertex cuts by adapting the account of Göring's short proof in Section 5.2 (which deletes and contracts an edge) using arc deletion only; C2 (extremal_size_exact) uses the resulting disjoint paths through exists_min_path_packing."
   - title: "Extremal oriented graphs avoiding 1-subdivision of an in-star"
     authors:
       - "Zejun Huang"
@@ -219,9 +219,9 @@ alignment:
     - name: "extremal_strongly_connected_and_div_unique"
       informal: "For every k >= 2 and n >= N(k) = 10^5 k^23, every source- and sink-free k-geodetic digraph of order n and size f(n, k) is strongly connected, and if k divides n then it is isomorphic to G(n, k)."
     - name: "classification_kr_plus_one_ge_three"
-      informal: "For every k >= 3 and r with kr + 1 >= N(k), there are exactly 2r pairwise non-isomorphic extremal k-geodetic digraphs of order kr + 1 and size f(kr + 1, k) (B_{k;r,t}, B'_{k;r,t}, C_{k;r}, D_{k;r}), all strongly connected, with B_{k;r,0}, B_{k;r,r-1}, C_{k;r}, D_{k;r} self-converse."
+      informal: "For every k >= 3 and r with kr + 1 >= N(k), there are exactly 2r pairwise non-isomorphic finite source- and sink-free (equivalently strongly connected) k-geodetic digraphs of order kr + 1 and size f(kr + 1, k) (B_{k;r,t}, B'_{k;r,t}, C_{k;r}, D_{k;r}), all strongly connected, with B_{k;r,0}, B_{k;r,r-1}, C_{k;r}, D_{k;r} self-converse."
     - name: "classification_kr_plus_one_eq_two"
-      informal: "For k = 2 and r with 2r + 1 >= N(2), there are exactly 2r + 1 pairwise non-isomorphic extremal 2-geodetic digraphs of order 2r + 1 and size r^2 + 2 (the 2r families above plus the self-converse digraph A_{2;r}), all strongly connected."
+      informal: "For k = 2 and r with 2r + 1 >= N(2), there are exactly 2r + 1 pairwise non-isomorphic finite source- and sink-free (equivalently strongly connected) 2-geodetic digraphs of order 2r + 1 and size r^2 + 2 (the 2r families above plus the self-converse digraph A_{2;r}), all strongly connected."
     - name: "non_uniqueness_three_k"
       informal: "For every k >= 3, the digraph H_k has order 3k, size 3k + 3 = |E(G(3k, k))| = f(3k, k), is Hamiltonian, strongly connected, and k-geodetic, while its underlying undirected graph is not isomorphic to that of G(3k, k) (hence H_k is not isomorphic to G(3k, k))."
 

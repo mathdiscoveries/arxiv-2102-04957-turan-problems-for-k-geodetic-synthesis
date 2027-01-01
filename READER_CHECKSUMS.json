@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "4f125f47b2072113400d686bc23f57f8651e2e66554d1e0c1ad129f07c16efdf",
+      "source_lines": 93,
+      "reader_sha256": "212ee479b797af769277d354d9927d5029636d440c97abf2ee9b605b11d26897",
+      "reader_lines": 103,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "CITATION.cff",
       "source_sha256": "9d589c36bfa60e11e4f2e01978b2a64035d2519d287a915b9bd714550bbd6797",
       "source_lines": 11,
@@ -923,25 +931,25 @@
     },
     {
       "path": "KGeodeticTuran/receipt.json",
-      "source_sha256": "d82d887ce1ca7c91d4ef7f558f051f49eae9fe7dd61a208a7d656ebf7ccade40",
-      "source_lines": 3221,
-      "reader_sha256": "9b59210a75f6f7e916bf02ced12664c0adb3c5cf8a671e3771f904cd701db69e",
-      "reader_lines": 2920,
+      "source_sha256": "eac31584b6fecb8388802b2a7e503eb09551cf44eb32cdfe85d1b420a4428d20",
+      "source_lines": 3224,
+      "reader_sha256": "c574608d82e821e148bfdcf9230ea535f12bc375637c4240fa76c9e18f66d95e",
+      "reader_lines": 2921,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "1fdb79601e304310bdcc1d45f03961df2334dc07a14b9d0196d2c61500cc8a1b",
+      "source_sha256": "2e0f7e923d588f9b18aad2195b2724a3961131cb83c0f99bb4cf5784c748be4d",
       "source_lines": 53,
-      "reader_sha256": "ed197877f49fb4c6679b6643f9cfe9ee69e44f1f280f2db93cd1c9ea7e098ff3",
+      "reader_sha256": "a6e5818204793686d1f6ee35231e1c20e8dee47bedbb13b9cfbd3e6ac7f7c4a4",
       "reader_lines": 55,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "86e54ab2cd82b25ae7d754b331701d26afa3264629df1b6456f1d0031eff4b28",
+      "source_sha256": "383279a1ff6bc669c521856008684d9471060da4b701704117c9caee22704624",
       "source_lines": 228,
-      "reader_sha256": "b2b9db582fcd4211eab3f7a8eebeb5204b66851387ac323fc5df48d31acc1fa0",
+      "reader_sha256": "3fbd4c7a66213a17a3db9675e048d310062f9ba25a0db08ef215dfa3e1bb6eb4",
       "reader_lines": 228,
       "summary": "standalone reader metadata export"
     }

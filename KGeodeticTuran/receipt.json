@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "KGeodeticTuran/Verify.lean",
-  "declarations_verified": 196,
-  "axioms_stdout_sha256": "cfc6b9454fb548305a35958d6806b6ff57e7bb3d016e5bc04fb33065f7be6d7d",
+  "print_axioms_statements": 196,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -206,6 +205,1341 @@
     },
     "errors": []
   },
+  "target": "KGeodeticTuran",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "KGeodeticTuran/Sanity.lean",
+  "source_files": 13,
+  "sources_sha256": "9cd132474471a45f290aff35cc3eef8b5aea96b0fb510345aca552863a747c9a",
+  "per_file_sha256": {
+    "KGeodeticTuran.lean": "ec4b8c2aecbf5a4f9ea11763cd3a420cbe8cba1b34b909af3c55e855017146de",
+    "KGeodeticTuran/Basic.lean": "b1ef646cbaade5537cd518a1653c4131c970f2061b471d52bfa540be16f6cf3e",
+    "KGeodeticTuran/Classify.lean": "dcfab6e16d781684bcbf75c9951ddbc9369c49624fa48bb1eb17198dd88898c5",
+    "KGeodeticTuran/ClassifyModels.lean": "6746fe92c6d0a0ac4bf893c6028c40112897773c03a7995f57d434bd540fb45f",
+    "KGeodeticTuran/CleanChains.lean": "36b2e606dab9253f03aa69c9f2059852e6a66194e64eaf5d6cae4ca3059f6041",
+    "KGeodeticTuran/Defs.lean": "857bb52059ee11523b6b3b05f9e892fcedc3cbcfac2ea39153af6ee1d81fda0c",
+    "KGeodeticTuran/LinearBound.lean": "b222dff04badf3c0c7b1d44098f2868e239dd6dabc6bd098a9239a836d2f1b3a",
+    "KGeodeticTuran/LowerBound.lean": "b5b565a47806a9d40dab917062b921547f3478e8fe4955dcce67c66403bd7af5",
+    "KGeodeticTuran/Menger.lean": "7a883f5e3f06f3a59c3ad827f0545db14383b229d5e9c2076c7af3c182539f12",
+    "KGeodeticTuran/RouteSpace.lean": "e7b9223a6b95d211b7fdc87775e9a4e76f737d0a6daee712ce82d67ae564e597",
+    "KGeodeticTuran/Routes.lean": "c83cc6af182c6e208d413ee1547143ad4c1c4aff7aa8a650d1aacf9c9c85eeb0",
+    "KGeodeticTuran/Sanity.lean": "cc423156f5ba1ceaf5a0d52a1c7d3c0b4cd3ed44dffaf9d8c495f8f7e6714426",
+    "KGeodeticTuran/Verify.lean": "bb7b63c2c887e7a1980f9a5a642d58d497dfb23db478247dfb5306ef423c61fd"
+  },
+  "inputs_sha256": {
+    "KGeodeticTuran/Verify.lean": "bb7b63c2c887e7a1980f9a5a642d58d497dfb23db478247dfb5306ef423c61fd",
+    "KGeodeticTuran.lean": "ec4b8c2aecbf5a4f9ea11763cd3a420cbe8cba1b34b909af3c55e855017146de",
+    "KGeodeticTuran/Basic.lean": "b1ef646cbaade5537cd518a1653c4131c970f2061b471d52bfa540be16f6cf3e",
+    "KGeodeticTuran/Classify.lean": "dcfab6e16d781684bcbf75c9951ddbc9369c49624fa48bb1eb17198dd88898c5",
+    "KGeodeticTuran/ClassifyModels.lean": "6746fe92c6d0a0ac4bf893c6028c40112897773c03a7995f57d434bd540fb45f",
+    "KGeodeticTuran/CleanChains.lean": "36b2e606dab9253f03aa69c9f2059852e6a66194e64eaf5d6cae4ca3059f6041",
+    "KGeodeticTuran/Defs.lean": "857bb52059ee11523b6b3b05f9e892fcedc3cbcfac2ea39153af6ee1d81fda0c",
+    "KGeodeticTuran/LinearBound.lean": "b222dff04badf3c0c7b1d44098f2868e239dd6dabc6bd098a9239a836d2f1b3a",
+    "KGeodeticTuran/LowerBound.lean": "b5b565a47806a9d40dab917062b921547f3478e8fe4955dcce67c66403bd7af5",
+    "KGeodeticTuran/Menger.lean": "7a883f5e3f06f3a59c3ad827f0545db14383b229d5e9c2076c7af3c182539f12",
+    "KGeodeticTuran/RouteSpace.lean": "e7b9223a6b95d211b7fdc87775e9a4e76f737d0a6daee712ce82d67ae564e597",
+    "KGeodeticTuran/Routes.lean": "c83cc6af182c6e208d413ee1547143ad4c1c4aff7aa8a650d1aacf9c9c85eeb0",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05"
+  },
+  "per_file_code_signatures": {
+    "KGeodeticTuran.lean": {
+      "code_sha256": "525a3bb0e17cf60c96b006d2c9f1921198656d5f4d9b45e36f271e4b4ac8a324",
+      "code_lines": 11,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Basic.lean": {
+      "code_sha256": "e8134c84f4ecf49550fd4edc48fa607aab401c1f0cfab4257d1523614620b291",
+      "code_lines": 410,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Classify.lean": {
+      "code_sha256": "e1f5e4f4cefc3d016318ffe569889750453128528d9d6d0ada19124f71a1ea5c",
+      "code_lines": 2336,
+      "doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          894,
+          false,
+          "decl_doc"
+        ],
+        [
+          936,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "decl_doc"
+        ],
+        [
+          1134,
+          false,
+          "decl_doc"
+        ],
+        [
+          1295,
+          false,
+          "decl_doc"
+        ],
+        [
+          1425,
+          false,
+          "decl_doc"
+        ],
+        [
+          1545,
+          false,
+          "decl_doc"
+        ],
+        [
+          2201,
+          false,
+          "mod_doc"
+        ],
+        [
+          2201,
+          false,
+          "decl_doc"
+        ],
+        [
+          2264,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/ClassifyModels.lean": {
+      "code_sha256": "f392784a5af00753d5af34bfe07330122ee4c643090aaa77009dc07f3ef65e17",
+      "code_lines": 2600,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          679,
+          false,
+          "decl_doc"
+        ],
+        [
+          796,
+          false,
+          "decl_doc"
+        ],
+        [
+          904,
+          false,
+          "mod_doc"
+        ],
+        [
+          906,
+          false,
+          "decl_doc"
+        ],
+        [
+          931,
+          false,
+          "decl_doc"
+        ],
+        [
+          1231,
+          false,
+          "mod_doc"
+        ],
+        [
+          1231,
+          false,
+          "decl_doc"
+        ],
+        [
+          1430,
+          false,
+          "mod_doc"
+        ],
+        [
+          1430,
+          false,
+          "decl_doc"
+        ],
+        [
+          1433,
+          false,
+          "decl_doc"
+        ],
+        [
+          1449,
+          false,
+          "decl_doc"
+        ],
+        [
+          1466,
+          false,
+          "decl_doc"
+        ],
+        [
+          1492,
+          false,
+          "decl_doc"
+        ],
+        [
+          2227,
+          false,
+          "mod_doc"
+        ],
+        [
+          2227,
+          false,
+          "decl_doc"
+        ],
+        [
+          2273,
+          false,
+          "decl_doc"
+        ],
+        [
+          2350,
+          false,
+          "decl_doc"
+        ],
+        [
+          2545,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/CleanChains.lean": {
+      "code_sha256": "1f6e56f4d3c5d3775106423bf698dd22b07ab5b0c2098739b356f65b54b5d4af",
+      "code_lines": 2029,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          585,
+          false,
+          "decl_doc"
+        ],
+        [
+          603,
+          false,
+          "decl_doc"
+        ],
+        [
+          805,
+          false,
+          "mod_doc"
+        ],
+        [
+          1343,
+          false,
+          "mod_doc"
+        ],
+        [
+          1343,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Defs.lean": {
+      "code_sha256": "8ebd19c77510ce45ed1e199b0a9e12ec4ec8ff0173bfc77e0f53603a99abaaae",
+      "code_lines": 106,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/LinearBound.lean": {
+      "code_sha256": "f77d4d19ec8c1e28a00d29662a4d474e8c3688cec793211299dda6ad4744d734",
+      "code_lines": 1072,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          261,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          427,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          552,
+          false,
+          "mod_doc"
+        ],
+        [
+          552,
+          false,
+          "decl_doc"
+        ],
+        [
+          950,
+          false,
+          "decl_doc"
+        ],
+        [
+          989,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/LowerBound.lean": {
+      "code_sha256": "b123913e22b487c857bb1c06bddcc6ce2bd6bc88ba66614d76e2a2b3f94c3576",
+      "code_lines": 1408,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          426,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          613,
+          false,
+          "decl_doc"
+        ],
+        [
+          789,
+          false,
+          "decl_doc"
+        ],
+        [
+          923,
+          false,
+          "decl_doc"
+        ],
+        [
+          1219,
+          false,
+          "decl_doc"
+        ],
+        [
+          1380,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Menger.lean": {
+      "code_sha256": "278cc5b85cc39e8abfb74ddc4a06d0f19a14e0a6fef0824b13bffe108cf024c3",
+      "code_lines": 1034,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          627,
+          false,
+          "mod_doc"
+        ],
+        [
+          627,
+          false,
+          "decl_doc"
+        ],
+        [
+          634,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/RouteSpace.lean": {
+      "code_sha256": "dda08645c9440893ab4daeddc3a4158bca5cdd839c9311718a3ba45afe10523b",
+      "code_lines": 1231,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "mod_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ],
+        [
+          707,
+          false,
+          "decl_doc"
+        ],
+        [
+          782,
+          false,
+          "mod_doc"
+        ],
+        [
+          802,
+          false,
+          "mod_doc"
+        ],
+        [
+          802,
+          false,
+          "decl_doc"
+        ],
+        [
+          1075,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Routes.lean": {
+      "code_sha256": "c6a4e7179636d69c49c0189bc363417940cdee23c6b35f94419f5b3a3cf00b65",
+      "code_lines": 1666,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "mod_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "mod_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ],
+        [
+          493,
+          false,
+          "mod_doc"
+        ],
+        [
+          493,
+          false,
+          "decl_doc"
+        ],
+        [
+          531,
+          false,
+          "decl_doc"
+        ],
+        [
+          570,
+          false,
+          "decl_doc"
+        ],
+        [
+          587,
+          false,
+          "mod_doc"
+        ],
+        [
+          587,
+          false,
+          "decl_doc"
+        ],
+        [
+          597,
+          false,
+          "decl_doc"
+        ],
+        [
+          660,
+          false,
+          "decl_doc"
+        ],
+        [
+          699,
+          false,
+          "decl_doc"
+        ],
+        [
+          731,
+          false,
+          "decl_doc"
+        ],
+        [
+          1001,
+          false,
+          "decl_doc"
+        ],
+        [
+          1003,
+          false,
+          "decl_doc"
+        ],
+        [
+          1005,
+          false,
+          "decl_doc"
+        ],
+        [
+          1048,
+          false,
+          "decl_doc"
+        ],
+        [
+          1055,
+          false,
+          "decl_doc"
+        ],
+        [
+          1077,
+          false,
+          "mod_doc"
+        ],
+        [
+          1077,
+          false,
+          "decl_doc"
+        ],
+        [
+          1329,
+          false,
+          "decl_doc"
+        ],
+        [
+          1374,
+          false,
+          "decl_doc"
+        ],
+        [
+          1422,
+          false,
+          "decl_doc"
+        ],
+        [
+          1474,
+          false,
+          "decl_doc"
+        ],
+        [
+          1569,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Sanity.lean": {
+      "code_sha256": "63488aef7c14b9ad77b2a34bde8af6430f12b6e41292f6f588dd411b853e554d",
+      "code_lines": 289,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "KGeodeticTuran/Verify.lean": {
+      "code_sha256": "0b7fb63b4a6e89d1476c2cd161083db42080e03de812f0f5b3af8b0c42035de4",
+      "code_lines": 198,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05",
+    "lakefile.toml": "6bfd2a5672c8d1105dc6a4cf29dcab1ba76302ae7437e6b3d30dd6b76a013602"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "KGeodeticTuran.sanity_thresholdN_pos",
+      "KGeodeticTuran.sanity_D_kr_neg",
+      "KGeodeticTuran.sanity_extremalIdx_and_digraphs_pos",
+      "KGeodeticTuran.sanity_stronglyConnected_neg",
+      "KGeodeticTuran.sanity_G_kr_pos",
+      "KGeodeticTuran.sanity_hyp_satisfiable_C4",
+      "KGeodeticTuran.sanity_underlying_pos",
+      "KGeodeticTuran.sanity_edgeCount_neg",
+      "KGeodeticTuran.sanity_B_krt_pos",
+      "KGeodeticTuran.sanity_C_kr_neg",
+      "KGeodeticTuran.classification_kr_plus_one_ge_three_nonvacuous",
+      "KGeodeticTuran.sanity_underlying_neg",
+      "KGeodeticTuran.sanity_C_kr_pos",
+      "KGeodeticTuran.sanity_targetSize_neg",
+      "KGeodeticTuran.sanity_A_2r_neg",
+      "KGeodeticTuran.sanity_vertH_and_H_k_pos",
+      "KGeodeticTuran.sanity_A_2r_pos",
+      "KGeodeticTuran.sanity_thresholdN_neg",
+      "KGeodeticTuran.sanity_walk_length_neg",
+      "KGeodeticTuran.sanity_isKGeodetic_neg",
+      "KGeodeticTuran.sanity_extremalDigraph_neg",
+      "KGeodeticTuran.sanity_targetSize_pos",
+      "KGeodeticTuran.sanity_iso_neg",
+      "KGeodeticTuran.sanity_edgeCount_pos",
+      "KGeodeticTuran.non_uniqueness_three_k_nonvacuous",
+      "KGeodeticTuran.sanity_D_kr_pos",
+      "KGeodeticTuran.extremal_size_exact_nonvacuous",
+      "KGeodeticTuran.sanity_noSourceNoSink_neg",
+      "KGeodeticTuran.sanity_rev_neg",
+      "KGeodeticTuran.sanity_walk_length_pos",
+      "KGeodeticTuran.sanity_isHamiltonian_pos",
+      "KGeodeticTuran.sanity_hyp_satisfiable_C5",
+      "KGeodeticTuran.sanity_extremalDigraph2_neg",
+      "KGeodeticTuran.sanity_G_kr_neg",
+      "KGeodeticTuran.sanity_noSourceNoSink_pos",
+      "KGeodeticTuran.sanity_iso_pos",
+      "KGeodeticTuran.extremal_strongly_connected_and_div_unique_nonvacuous",
+      "KGeodeticTuran.sanity_stronglyConnected_pos",
+      "KGeodeticTuran.sanity_B_krt_neg",
+      "KGeodeticTuran.sanity_rev_pos",
+      "KGeodeticTuran.sanity_H_k_neg",
+      "KGeodeticTuran.sanity_isKGeodetic_pos",
+      "KGeodeticTuran.sanity_isHamiltonian_neg",
+      "KGeodeticTuran.classification_kr_plus_one_eq_two_nonvacuous",
+      "KGeodeticTuran.linear_error_upper_bound_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 20,
+    "negative_tests": 19,
+    "errors": []
+  },
+  "declarations_verified": 196,
+  "axioms_stdout_sha256": "cfc6b9454fb548305a35958d6806b6ff57e7bb3d016e5bc04fb33065f7be6d7d",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1583,1338 +2917,5 @@
         "KGeodeticTuran.sanity_walk_length_neg"
       ]
     }
-  },
-  "target": "KGeodeticTuran",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "KGeodeticTuran/Sanity.lean",
-  "source_files": 13,
-  "sources_sha256": "9cd132474471a45f290aff35cc3eef8b5aea96b0fb510345aca552863a747c9a",
-  "per_file_sha256": {
-    "KGeodeticTuran.lean": "ec4b8c2aecbf5a4f9ea11763cd3a420cbe8cba1b34b909af3c55e855017146de",
-    "KGeodeticTuran/Basic.lean": "b1ef646cbaade5537cd518a1653c4131c970f2061b471d52bfa540be16f6cf3e",
-    "KGeodeticTuran/Classify.lean": "dcfab6e16d781684bcbf75c9951ddbc9369c49624fa48bb1eb17198dd88898c5",
-    "KGeodeticTuran/ClassifyModels.lean": "6746fe92c6d0a0ac4bf893c6028c40112897773c03a7995f57d434bd540fb45f",
-    "KGeodeticTuran/CleanChains.lean": "36b2e606dab9253f03aa69c9f2059852e6a66194e64eaf5d6cae4ca3059f6041",
-    "KGeodeticTuran/Defs.lean": "857bb52059ee11523b6b3b05f9e892fcedc3cbcfac2ea39153af6ee1d81fda0c",
-    "KGeodeticTuran/LinearBound.lean": "b222dff04badf3c0c7b1d44098f2868e239dd6dabc6bd098a9239a836d2f1b3a",
-    "KGeodeticTuran/LowerBound.lean": "b5b565a47806a9d40dab917062b921547f3478e8fe4955dcce67c66403bd7af5",
-    "KGeodeticTuran/Menger.lean": "7a883f5e3f06f3a59c3ad827f0545db14383b229d5e9c2076c7af3c182539f12",
-    "KGeodeticTuran/RouteSpace.lean": "e7b9223a6b95d211b7fdc87775e9a4e76f737d0a6daee712ce82d67ae564e597",
-    "KGeodeticTuran/Routes.lean": "c83cc6af182c6e208d413ee1547143ad4c1c4aff7aa8a650d1aacf9c9c85eeb0",
-    "KGeodeticTuran/Sanity.lean": "cc423156f5ba1ceaf5a0d52a1c7d3c0b4cd3ed44dffaf9d8c495f8f7e6714426",
-    "KGeodeticTuran/Verify.lean": "bb7b63c2c887e7a1980f9a5a642d58d497dfb23db478247dfb5306ef423c61fd"
-  },
-  "inputs_sha256": {
-    "KGeodeticTuran/Verify.lean": "bb7b63c2c887e7a1980f9a5a642d58d497dfb23db478247dfb5306ef423c61fd",
-    "KGeodeticTuran.lean": "ec4b8c2aecbf5a4f9ea11763cd3a420cbe8cba1b34b909af3c55e855017146de",
-    "KGeodeticTuran/Basic.lean": "b1ef646cbaade5537cd518a1653c4131c970f2061b471d52bfa540be16f6cf3e",
-    "KGeodeticTuran/Classify.lean": "dcfab6e16d781684bcbf75c9951ddbc9369c49624fa48bb1eb17198dd88898c5",
-    "KGeodeticTuran/ClassifyModels.lean": "6746fe92c6d0a0ac4bf893c6028c40112897773c03a7995f57d434bd540fb45f",
-    "KGeodeticTuran/CleanChains.lean": "36b2e606dab9253f03aa69c9f2059852e6a66194e64eaf5d6cae4ca3059f6041",
-    "KGeodeticTuran/Defs.lean": "857bb52059ee11523b6b3b05f9e892fcedc3cbcfac2ea39153af6ee1d81fda0c",
-    "KGeodeticTuran/LinearBound.lean": "b222dff04badf3c0c7b1d44098f2868e239dd6dabc6bd098a9239a836d2f1b3a",
-    "KGeodeticTuran/LowerBound.lean": "b5b565a47806a9d40dab917062b921547f3478e8fe4955dcce67c66403bd7af5",
-    "KGeodeticTuran/Menger.lean": "7a883f5e3f06f3a59c3ad827f0545db14383b229d5e9c2076c7af3c182539f12",
-    "KGeodeticTuran/RouteSpace.lean": "e7b9223a6b95d211b7fdc87775e9a4e76f737d0a6daee712ce82d67ae564e597",
-    "KGeodeticTuran/Routes.lean": "c83cc6af182c6e208d413ee1547143ad4c1c4aff7aa8a650d1aacf9c9c85eeb0",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05"
-  },
-  "per_file_code_signatures": {
-    "KGeodeticTuran.lean": {
-      "code_sha256": "525a3bb0e17cf60c96b006d2c9f1921198656d5f4d9b45e36f271e4b4ac8a324",
-      "code_lines": 11,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Basic.lean": {
-      "code_sha256": "e8134c84f4ecf49550fd4edc48fa607aab401c1f0cfab4257d1523614620b291",
-      "code_lines": 410,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          39,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ],
-        [
-          163,
-          false,
-          "decl_doc"
-        ],
-        [
-          166,
-          false,
-          "decl_doc"
-        ],
-        [
-          169,
-          false,
-          "mod_doc"
-        ],
-        [
-          258,
-          false,
-          "mod_doc"
-        ],
-        [
-          258,
-          false,
-          "decl_doc"
-        ],
-        [
-          260,
-          false,
-          "decl_doc"
-        ],
-        [
-          262,
-          false,
-          "decl_doc"
-        ],
-        [
-          263,
-          false,
-          "decl_doc"
-        ],
-        [
-          335,
-          false,
-          "decl_doc"
-        ],
-        [
-          353,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Classify.lean": {
-      "code_sha256": "e1f5e4f4cefc3d016318ffe569889750453128528d9d6d0ada19124f71a1ea5c",
-      "code_lines": 2336,
-      "doc_slots": [
-        [
-          20,
-          false,
-          "mod_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          894,
-          false,
-          "decl_doc"
-        ],
-        [
-          936,
-          false,
-          "decl_doc"
-        ],
-        [
-          980,
-          false,
-          "decl_doc"
-        ],
-        [
-          1134,
-          false,
-          "decl_doc"
-        ],
-        [
-          1295,
-          false,
-          "decl_doc"
-        ],
-        [
-          1425,
-          false,
-          "decl_doc"
-        ],
-        [
-          1545,
-          false,
-          "decl_doc"
-        ],
-        [
-          2201,
-          false,
-          "mod_doc"
-        ],
-        [
-          2201,
-          false,
-          "decl_doc"
-        ],
-        [
-          2264,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/ClassifyModels.lean": {
-      "code_sha256": "f392784a5af00753d5af34bfe07330122ee4c643090aaa77009dc07f3ef65e17",
-      "code_lines": 2600,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          24,
-          false,
-          "mod_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          169,
-          false,
-          "decl_doc"
-        ],
-        [
-          337,
-          false,
-          "decl_doc"
-        ],
-        [
-          455,
-          false,
-          "decl_doc"
-        ],
-        [
-          679,
-          false,
-          "decl_doc"
-        ],
-        [
-          796,
-          false,
-          "decl_doc"
-        ],
-        [
-          904,
-          false,
-          "mod_doc"
-        ],
-        [
-          906,
-          false,
-          "decl_doc"
-        ],
-        [
-          931,
-          false,
-          "decl_doc"
-        ],
-        [
-          1231,
-          false,
-          "mod_doc"
-        ],
-        [
-          1231,
-          false,
-          "decl_doc"
-        ],
-        [
-          1430,
-          false,
-          "mod_doc"
-        ],
-        [
-          1430,
-          false,
-          "decl_doc"
-        ],
-        [
-          1433,
-          false,
-          "decl_doc"
-        ],
-        [
-          1449,
-          false,
-          "decl_doc"
-        ],
-        [
-          1466,
-          false,
-          "decl_doc"
-        ],
-        [
-          1492,
-          false,
-          "decl_doc"
-        ],
-        [
-          2227,
-          false,
-          "mod_doc"
-        ],
-        [
-          2227,
-          false,
-          "decl_doc"
-        ],
-        [
-          2273,
-          false,
-          "decl_doc"
-        ],
-        [
-          2350,
-          false,
-          "decl_doc"
-        ],
-        [
-          2545,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/CleanChains.lean": {
-      "code_sha256": "1f6e56f4d3c5d3775106423bf698dd22b07ab5b0c2098739b356f65b54b5d4af",
-      "code_lines": 2029,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "mod_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          143,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ],
-        [
-          190,
-          false,
-          "decl_doc"
-        ],
-        [
-          432,
-          false,
-          "decl_doc"
-        ],
-        [
-          443,
-          false,
-          "decl_doc"
-        ],
-        [
-          585,
-          false,
-          "decl_doc"
-        ],
-        [
-          603,
-          false,
-          "decl_doc"
-        ],
-        [
-          805,
-          false,
-          "mod_doc"
-        ],
-        [
-          1343,
-          false,
-          "mod_doc"
-        ],
-        [
-          1343,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Defs.lean": {
-      "code_sha256": "8ebd19c77510ce45ed1e199b0a9e12ec4ec8ff0173bfc77e0f53603a99abaaae",
-      "code_lines": 106,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/LinearBound.lean": {
-      "code_sha256": "f77d4d19ec8c1e28a00d29662a4d474e8c3688cec793211299dda6ad4744d734",
-      "code_lines": 1072,
-      "doc_slots": [
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          99,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "decl_doc"
-        ],
-        [
-          177,
-          false,
-          "mod_doc"
-        ],
-        [
-          177,
-          false,
-          "decl_doc"
-        ],
-        [
-          179,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ],
-        [
-          257,
-          false,
-          "decl_doc"
-        ],
-        [
-          261,
-          false,
-          "decl_doc"
-        ],
-        [
-          272,
-          false,
-          "decl_doc"
-        ],
-        [
-          335,
-          false,
-          "decl_doc"
-        ],
-        [
-          376,
-          false,
-          "decl_doc"
-        ],
-        [
-          427,
-          false,
-          "decl_doc"
-        ],
-        [
-          495,
-          false,
-          "decl_doc"
-        ],
-        [
-          552,
-          false,
-          "mod_doc"
-        ],
-        [
-          552,
-          false,
-          "decl_doc"
-        ],
-        [
-          950,
-          false,
-          "decl_doc"
-        ],
-        [
-          989,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/LowerBound.lean": {
-      "code_sha256": "b123913e22b487c857bb1c06bddcc6ce2bd6bc88ba66614d76e2a2b3f94c3576",
-      "code_lines": 1408,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "decl_doc"
-        ],
-        [
-          405,
-          false,
-          "decl_doc"
-        ],
-        [
-          426,
-          false,
-          "mod_doc"
-        ],
-        [
-          492,
-          false,
-          "mod_doc"
-        ],
-        [
-          495,
-          false,
-          "decl_doc"
-        ],
-        [
-          613,
-          false,
-          "decl_doc"
-        ],
-        [
-          789,
-          false,
-          "decl_doc"
-        ],
-        [
-          923,
-          false,
-          "decl_doc"
-        ],
-        [
-          1219,
-          false,
-          "decl_doc"
-        ],
-        [
-          1380,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Menger.lean": {
-      "code_sha256": "278cc5b85cc39e8abfb74ddc4a06d0f19a14e0a6fef0824b13bffe108cf024c3",
-      "code_lines": 1034,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          104,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ],
-        [
-          627,
-          false,
-          "mod_doc"
-        ],
-        [
-          627,
-          false,
-          "decl_doc"
-        ],
-        [
-          634,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/RouteSpace.lean": {
-      "code_sha256": "dda08645c9440893ab4daeddc3a4158bca5cdd839c9311718a3ba45afe10523b",
-      "code_lines": 1231,
-      "doc_slots": [
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          127,
-          false,
-          "decl_doc"
-        ],
-        [
-          129,
-          false,
-          "decl_doc"
-        ],
-        [
-          138,
-          false,
-          "decl_doc"
-        ],
-        [
-          291,
-          false,
-          "decl_doc"
-        ],
-        [
-          296,
-          false,
-          "decl_doc"
-        ],
-        [
-          301,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          309,
-          false,
-          "decl_doc"
-        ],
-        [
-          369,
-          false,
-          "decl_doc"
-        ],
-        [
-          699,
-          false,
-          "mod_doc"
-        ],
-        [
-          699,
-          false,
-          "decl_doc"
-        ],
-        [
-          707,
-          false,
-          "decl_doc"
-        ],
-        [
-          782,
-          false,
-          "mod_doc"
-        ],
-        [
-          802,
-          false,
-          "mod_doc"
-        ],
-        [
-          802,
-          false,
-          "decl_doc"
-        ],
-        [
-          1075,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Routes.lean": {
-      "code_sha256": "c6a4e7179636d69c49c0189bc363417940cdee23c6b35f94419f5b3a3cf00b65",
-      "code_lines": 1666,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          140,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ],
-        [
-          176,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "mod_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ],
-        [
-          281,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ],
-        [
-          313,
-          false,
-          "mod_doc"
-        ],
-        [
-          316,
-          false,
-          "decl_doc"
-        ],
-        [
-          317,
-          false,
-          "decl_doc"
-        ],
-        [
-          318,
-          false,
-          "decl_doc"
-        ],
-        [
-          319,
-          false,
-          "decl_doc"
-        ],
-        [
-          321,
-          false,
-          "decl_doc"
-        ],
-        [
-          323,
-          false,
-          "decl_doc"
-        ],
-        [
-          325,
-          false,
-          "decl_doc"
-        ],
-        [
-          328,
-          false,
-          "decl_doc"
-        ],
-        [
-          330,
-          false,
-          "decl_doc"
-        ],
-        [
-          434,
-          false,
-          "decl_doc"
-        ],
-        [
-          493,
-          false,
-          "mod_doc"
-        ],
-        [
-          493,
-          false,
-          "decl_doc"
-        ],
-        [
-          531,
-          false,
-          "decl_doc"
-        ],
-        [
-          570,
-          false,
-          "decl_doc"
-        ],
-        [
-          587,
-          false,
-          "mod_doc"
-        ],
-        [
-          587,
-          false,
-          "decl_doc"
-        ],
-        [
-          597,
-          false,
-          "decl_doc"
-        ],
-        [
-          660,
-          false,
-          "decl_doc"
-        ],
-        [
-          699,
-          false,
-          "decl_doc"
-        ],
-        [
-          731,
-          false,
-          "decl_doc"
-        ],
-        [
-          1001,
-          false,
-          "decl_doc"
-        ],
-        [
-          1003,
-          false,
-          "decl_doc"
-        ],
-        [
-          1005,
-          false,
-          "decl_doc"
-        ],
-        [
-          1048,
-          false,
-          "decl_doc"
-        ],
-        [
-          1055,
-          false,
-          "decl_doc"
-        ],
-        [
-          1077,
-          false,
-          "mod_doc"
-        ],
-        [
-          1077,
-          false,
-          "decl_doc"
-        ],
-        [
-          1329,
-          false,
-          "decl_doc"
-        ],
-        [
-          1374,
-          false,
-          "decl_doc"
-        ],
-        [
-          1422,
-          false,
-          "decl_doc"
-        ],
-        [
-          1474,
-          false,
-          "decl_doc"
-        ],
-        [
-          1569,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Sanity.lean": {
-      "code_sha256": "63488aef7c14b9ad77b2a34bde8af6430f12b6e41292f6f588dd411b853e554d",
-      "code_lines": 289,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          186,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "KGeodeticTuran/Verify.lean": {
-      "code_sha256": "0b7fb63b4a6e89d1476c2cd161083db42080e03de812f0f5b3af8b0c42035de4",
-      "code_lines": 198,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "73aa68dee2fd7e7f8bdb4fc102a0cdb7354d63678b9c95614db16c355c783a05",
-    "lakefile.toml": "6bfd2a5672c8d1105dc6a4cf29dcab1ba76302ae7437e6b3d30dd6b76a013602"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "KGeodeticTuran.sanity_thresholdN_pos",
-      "KGeodeticTuran.sanity_D_kr_neg",
-      "KGeodeticTuran.sanity_extremalIdx_and_digraphs_pos",
-      "KGeodeticTuran.sanity_stronglyConnected_neg",
-      "KGeodeticTuran.sanity_G_kr_pos",
-      "KGeodeticTuran.sanity_hyp_satisfiable_C4",
-      "KGeodeticTuran.sanity_underlying_pos",
-      "KGeodeticTuran.sanity_edgeCount_neg",
-      "KGeodeticTuran.sanity_B_krt_pos",
-      "KGeodeticTuran.sanity_C_kr_neg",
-      "KGeodeticTuran.classification_kr_plus_one_ge_three_nonvacuous",
-      "KGeodeticTuran.sanity_underlying_neg",
-      "KGeodeticTuran.sanity_C_kr_pos",
-      "KGeodeticTuran.sanity_targetSize_neg",
-      "KGeodeticTuran.sanity_A_2r_neg",
-      "KGeodeticTuran.sanity_vertH_and_H_k_pos",
-      "KGeodeticTuran.sanity_A_2r_pos",
-      "KGeodeticTuran.sanity_thresholdN_neg",
-      "KGeodeticTuran.sanity_walk_length_neg",
-      "KGeodeticTuran.sanity_isKGeodetic_neg",
-      "KGeodeticTuran.sanity_extremalDigraph_neg",
-      "KGeodeticTuran.sanity_targetSize_pos",
-      "KGeodeticTuran.sanity_iso_neg",
-      "KGeodeticTuran.sanity_edgeCount_pos",
-      "KGeodeticTuran.non_uniqueness_three_k_nonvacuous",
-      "KGeodeticTuran.sanity_D_kr_pos",
-      "KGeodeticTuran.extremal_size_exact_nonvacuous",
-      "KGeodeticTuran.sanity_noSourceNoSink_neg",
-      "KGeodeticTuran.sanity_rev_neg",
-      "KGeodeticTuran.sanity_walk_length_pos",
-      "KGeodeticTuran.sanity_isHamiltonian_pos",
-      "KGeodeticTuran.sanity_hyp_satisfiable_C5",
-      "KGeodeticTuran.sanity_extremalDigraph2_neg",
-      "KGeodeticTuran.sanity_G_kr_neg",
-      "KGeodeticTuran.sanity_noSourceNoSink_pos",
-      "KGeodeticTuran.sanity_iso_pos",
-      "KGeodeticTuran.extremal_strongly_connected_and_div_unique_nonvacuous",
-      "KGeodeticTuran.sanity_stronglyConnected_pos",
-      "KGeodeticTuran.sanity_B_krt_neg",
-      "KGeodeticTuran.sanity_rev_pos",
-      "KGeodeticTuran.sanity_H_k_neg",
-      "KGeodeticTuran.sanity_isKGeodetic_pos",
-      "KGeodeticTuran.sanity_isHamiltonian_neg",
-      "KGeodeticTuran.classification_kr_plus_one_eq_two_nonvacuous",
-      "KGeodeticTuran.linear_error_upper_bound_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 6,
-    "positive_tests": 20,
-    "negative_tests": 19,
-    "errors": []
   }
 }

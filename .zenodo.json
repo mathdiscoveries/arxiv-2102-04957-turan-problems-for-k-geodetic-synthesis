@@ -1,7 +1,7 @@
 {
   "title": "Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-Geodetic Digraphs (Lean 4 Formalization)",
   "upload_type": "software",
-  "description": "Pure-kernel Lean 4 (v4.35.0, targeted Mathlib imports) formalization proving all 6 unconditional compared theorems (C1-C6) resolving Tuite, Erskine, and Salia's Conjecture 10 for k-geodetic digraphs (arXiv:2102.04957v2; Graphs and Combinatorics 39:25, 2023). C1 proves the universal linear-error bound |E(G)| <= n^2/k^2 + k^4 n for all nonempty finite source- and sink-free k-geodetic digraphs (k >= 2). For n >= N(k) = 10^5 k^23, C2 proves ex(n; k) = ex_{>=1}(n; k) = f(n, k) = floor(n/k)^2 + (k - 2)floor(n/k) + 2(n mod k) via clean-chain extraction, a self-contained directed vertex Menger theorem, and route-space coboundary linear algebra, while C3 proves automatic strong connectivity and uniqueness up to directed isomorphism (G(n, k)) whenever k divides n. For n = kr + 1 >= N(k), C4 and C5 classify all extremal digraphs up to isomorphism into exactly 2r classes for k >= 3 and 2r + 1 classes for k = 2. For every k >= 3, C6 constructs the Hamiltonian k-geodetic family H_k of order 3k and size 3k + 3 whose underlying undirected graph is not isomorphic to that of G(3k, k), refuting the Section 2 Table 1 uniqueness remark. Zero external hypotheses, zero sorry outside Challenge.lean stubs, zero native_decide, standard axioms only across all explicitly listed theorem and lemma declarations in Verify.lean. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
+  "description": "Pure-kernel Lean 4 (v4.35.0, targeted Mathlib imports) formalization proving all 6 unconditional compared theorems (C1-C6) resolving Tuite, Erskine, and Salia's Conjecture 10 for k-geodetic digraphs (arXiv:2102.04957v2; Graphs and Combinatorics 39:25, 2023). C1 proves the universal linear-error bound |E(G)| <= n^2/k^2 + k^4 n for all nonempty finite source- and sink-free k-geodetic digraphs (k >= 2). For n >= N(k) = 10^5 k^23, C2 proves ex(n; k) = ex_{>=1}(n; k) = f(n, k) = floor(n/k)^2 + (k - 2)floor(n/k) + 2(n mod k) via clean-chain extraction, a self-contained proof of the cut-to-paths direction of directed vertex Menger's theorem, and route-space coboundary linear algebra, while C3 proves automatic strong connectivity and uniqueness up to directed isomorphism (G(n, k)) whenever k divides n. For n = kr + 1 >= N(k), C4 and C5 classify all finite source- and sink-free (equivalently strongly connected) extremal k-geodetic digraphs up to isomorphism into exactly 2r classes for k >= 3 and 2r + 1 classes for k = 2. For every k >= 3, C6 constructs the Hamiltonian k-geodetic family H_k of order 3k and size 3k + 3 whose underlying undirected graph is not isomorphic to that of G(3k, k), refuting the Section 2 Table 1 uniqueness remark. Zero external hypotheses, zero sorry outside Challenge.lean stubs, zero native_decide, standard axioms only across all explicitly listed theorem and lemma declarations in Verify.lean. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -93,6 +93,11 @@
       "identifier": "10.1016/j.laa.2009.12.033",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.05824",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ]
 }
